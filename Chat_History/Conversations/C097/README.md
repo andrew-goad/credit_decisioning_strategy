@@ -1,10 +1,10 @@
-# Interview Prep - Wells Fargo R-558635 Senior Lead Analytics Consultant - Auto Pricing
+# Selected project references from a mixed conversation
 
 [Archive home](../../README.md) · [Message-by-message reading index](MESSAGE_INDEX.md) · [Machine-readable text](../../Machine_Readable/C097.jsonl)
 
 | Field | Value |
 |---|---|
-| Original title | Interview Prep - Wells Fargo R-558635 Senior Lead Analytics Consultant - Auto Pricing |
+| Original title | Selected project references from a mixed conversation |
 | Conversation reference | C097 |
 | Created / updated | 2026-08-15T23:08:44.373724-04:00 / 2026-08-18T16:52:54.741095-04:00 |
 | Scope | CDS-related exchanges from a mixed-purpose conversation |

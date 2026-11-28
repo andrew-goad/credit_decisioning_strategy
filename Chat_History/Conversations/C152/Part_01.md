@@ -19,7 +19,7 @@ No ZIP is needed for this handoff. If one of the individual files is missing, id
 <!-- END_MESSAGE C152-M00005 -->
 
 
-**Attachments in export:** `11_Baselines_Controls_Audit_and_Profile_Sources.json`, `12_Prior_Application_Artifacts_and_Revision_Map.json`, `13_Resume_Evolution_and_Application_Comparison_Reader.pdf`, `14_LinkedIn_Working_Materials_and_Open_Items.json`, `15_Career_Artifact_Catalog.csv`, `16_Enterprise_Leap12_Baseline.docx`, `17_Enterprise_Leap12_Baseline.pdf`, `18_Credit_Risk_Leap12_Baseline.docx`, `19_Credit_Risk_Leap12_Baseline.pdf`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
+**Attachments in export:** `11_Baselines_Controls_Audit_and_Profile_Sources.json`, `12_Prior_Application_Artifacts_and_Revision_Map.json`, `[Private attachment name omitted]`, `14_LinkedIn_Working_Materials_and_Open_Items.json`, `15_Career_Artifact_Catalog.csv`, `16_Enterprise_Leap12_Baseline.docx`, `17_Enterprise_Leap12_Baseline.pdf`, `18_Credit_Risk_Leap12_Baseline.docx`, `19_Credit_Risk_Leap12_Baseline.pdf`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
 
 ---
 
@@ -118,7 +118,7 @@ Coverage spans the first 30 boards: **8 complete and 22 partial**. These grades 
 
 The five Batch 3 MSBF letter corrections are completed, localized corrections to compressed explanations. All 24 final letter texts explain repayment through daily merchant sales. The separate Affirm wording correction is also closed. **Making the existing business-mechanism requirement an explicit recorded check remains a proposal—not an adopted addendum or Leap 14.** [Recovered batch evidence](sandbox:/workspace/scratch/8ff6cecc6eb3/upload/02_Recovered_Batches_01_03.json)
 
-**The LinkedIn comparison evidence is recovered; the finished résumé-evolution post draft is not.** The comparison reader contains six reports, including the final Leap 12 → Leap 13 R2 comparison and the eight-application progression from recorded means of 92.9 → 94.5 → 95.5. Any future post prose must be labeled a new draft. The reader contains private working material and is not blanket-approved for public attachment: :codex-file-citation{path="sandbox:/workspace/scratch/8ff6cecc6eb3/upload/13_Resume_Evolution_and_Application_Comparison_Reader.pdf" purpose="source"}.
+**The LinkedIn comparison evidence is recovered; the finished résumé-evolution post draft is not.** The comparison reader contains six reports, including the final Leap 12 → Leap 13 R2 comparison and the eight-application progression from recorded means of 92.9 → 94.5 → 95.5. Any future post prose must be labeled a new draft. The reader contains private working material and is not blanket-approved for public attachment: :codex-file-citation{path="sandbox:/workspace/scratch/8ff6cecc6eb3/upload/[Private attachment name omitted]" purpose="source"}.
 
 The remaining gaps and open items are:
 

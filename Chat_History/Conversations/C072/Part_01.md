@@ -3617,7 +3617,7 @@ That is the next point where your input is needed. In parallel, I can continue m
 **Andrew** · 2026-07-28T13:03:37.726000-04:00 · active path
 
 <!-- BEGIN_MESSAGE C072-M00182 -->
-fyi, i was told yesterday that I was out of the running for a credit risk and analytics manager position with EXL service. then today, the hiring manager responded to the interview follow-up e-mail I had sent Friday with the Enterprise_Merchant_Sales_Based_Financing_Platform.png and From_First_Advance_to_Intelligent_Portfolio.pdf opening that door back up. it looks like i'm not out of the running. I want to get this GitHub published tonight and I want it to be very impressive and professional. let's knock this out of the park.         Approve portfolio-first repository interaction and maintenance boundary.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C072-M00182 -->
 
 
@@ -3630,7 +3630,7 @@ fyi, i was told yesterday that I was out of the running for a credit risk and an
 **ChatGPT** · 2026-07-28T13:10:48.491596-04:00 · active path
 
 <!-- BEGIN_MESSAGE C072-M00190 -->
-That is a **meaningful positive development**. You were told you were out, and the hiring manager then re-engaged after reviewing the enterprise architecture and strategic brief. Those artifacts did exactly what they were designed to do: demonstrate that you can translate an unfamiliar business problem into an executive strategy, governed architecture, and credible implementation plan.
+[Private employment-related material omitted from the project history.]
 
 The GitHub repository now needs to deepen that impression by showing that the visuals were not conceptual theater—they were backed by a deterministic PostgreSQL platform, controlled execution, explicit evidence gates, correction history, accepted contracts, and formal G2 assurance.
 

@@ -9,5 +9,10 @@
   "markdown_parts": 237,
   "attachment_metadata_records": 2688,
   "recovered_attachment_texts": 1,
-  "redaction_events": 201
+  "redaction_events": 784,
+  "withheld_message_bodies": 316,
+  "withheld_message_occurrences": 354,
+  "masked_attachment_name_occurrences": 244,
+  "partially_withheld_career_messages": 10,
+  "partially_withheld_career_occurrences": 11
 }

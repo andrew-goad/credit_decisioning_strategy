@@ -529,124 +529,7 @@ My recommended application rule is:
 **Andrew** · 2026-09-29T20:29:28.569000-04:00 · active path
 
 <!-- BEGIN_MESSAGE C146-M01439 -->
-tailor a resume and cover letter for below Microsoft role. Use the framework we established in the Airbnb gold standard cover letter, but make a point to include detail in my cover letter about the power bi examples in my portfolio - if you need experience about my power bi, let's spend a few interactions with me feeding you information about them. role description: Senior Business Analytics Specialist
-
-svg
-
-**United States, Multiple Locations, Multiple Locations**
-
-[**Apply now**](https://apply.careers.microsoft.com/careers/apply?pid=1970393557002690)
-
-**Add to cart**
-
-svg
-
-svg
-
-[image](https://static.vscdn.net/images/good_match.svg)**Good match**
-
-**5-10 years of relevant experience**
-
-svg**Statistics**
-
-svg**Project Management**
-
-svg**Research**
-
-svg**Analytics**
-
-svg**Engineering**
-
-svg**Science**
-
-**Is this a right match?**
-
-svgsvg
-
-**Job description**
-
-**Company and benefits**
-
-**Job number**
-
-**200057078**
-
-**Date posted**
-
-**Sep 22, 2026**
-
-**Work site**
-
-**3 days / week in-office**
-
-**Travel**
-
-**Less than 25%**
-
-**Profession**
-
-**Analytics**
-
-**Discipline**
-
-**Business Analytics**
-
-**Role type**
-
-**Individual Contributor**
-
-**Employment type**
-
-**Full-Time**
-
-**Overview**\
-
-
-Turn complex business questions into trusted insights and scalable analytics. As a Senior Business Analytics Specialist, you will combine planning business intelligence (BI), rapid executive decision support, and semantic model ownership to strengthen commercial planning and performance. You will develop executive dashboards, investigate urgent business questions, and build governed data foundations for artificial intelligence (AI), self-service analytics, and Copilot-enabled experiences. 
-
-You will work across business and technical teams to connect analytical rigor with practical recommendations, balancing immediate decisions with long-term improvements to data quality, architecture, and usability. We're looking for someone who combines business acumen with technical analytics expertise, thrives in ambiguity, and naturally leads with solutions and recommendations. The ideal candidate is hands on, curious, collaborative, and driven by a growth mindset with a passion for helping organizations make smarter, faster decisions through data.  Apply today! 
-
-\
-\
-**Responsibilities**\
-
-
-- Lead the design, development, and continuous improvement of planning BI, executive scorecards, dashboards, and performance reports. Partner with stakeholders to define reporting requirements, key performance indicators (KPIs), business rules, and success measures. 
-
-* Deliver scalable analytics for start-of-year business readiness, segmentation, quota planning, territory performance, coverage and resource planning, and investment allocation. Drive adoption through accurate, accessible, and actionable insights. 
-
-- Respond to executive requests and emerging strategic questions. Frame ambiguous problems, select appropriate methods, and conduct root-cause analysis, diagnostics, trend and opportunity analysis, experimentation assessments, and scenario modeling while balancing speed with rigor. 
-
-* Translate findings into concise executive narratives with clear implications and recommended actions. Support leadership, planning, investment, and performance reviews; evaluate programs and operational decisions, identify growth drivers and risks, and measure outcomes using reusable analytical frameworks. 
-
-- Own semantic models, analytical data products, and reporting architecture in Power BI and Microsoft Fabric. Establish consistent enterprise metrics, business logic, data quality, governance, and lineage to support trusted, scalable self-service analytics. 
-
-* Partner with engineering and analytics teams to consolidate models, simplify reporting, and reduce technical debt. Optimize model performance, user experience, scalability, and platform efficiency through sound architecture practices. 
-
-- Prepare and certify trusted, governed, discoverable data assets against enterprise standards. Build AI-ready semantic foundations for natural language querying, Copilot, and agent-based analytics. 
-
-* Partner with planning, finance, strategy, sales excellence, operations, engineering, and analytics teams to translate business questions into analytical requirements. Act as a proactive advisor, using evidence and business judgment to influence decisions across technical and executive audiences. 
-
-- Apply advanced analytical techniques across systems and processes, uphold reporting standards and quality assurance, and automate recurring analyses. Explore new analytics, visualization, and AI capabilities, creating reusable assets that expand self-service and agent-powered insights. 
-
-\
-\
-**Qualifications**\
-
-
-### Required/minimum qualifications
-
-- Master's Degree in Mathematics, Analytics, Engineering, Computer Science, Marketing, Business, Economics or related field AND 3+ years experience in data analysis and reporting, business intelligence, or business and financial analysis OR Bachelor's Degree in Statistics, Finance, Mathematics, Analytics, Engineering, Computer Science, Marketing, Business, Economics or related field AND 4+ years experience in data analysis and reporting, business intelligence, or business and financial analysis OR equivalent experience.
-
-###  
-
-### Additional or preferred qualifications
-
-- Master's Degree in Mathematics, Analytics, Engineering, Computer Science, Marketing, Business, Economics or related field AND 6+ years experience in data analysis and reporting, business intelligence, or business and financial analysis OR Bachelor's Degree in Statistics, Finance, Mathematics, Analytics, Engineering, Computer Science, Marketing, Business, Economics or related field AND 8+ years experience in data analysis and reporting, business intelligence, or business and financial analysis OR equivalent experience.
-- Experience translating complex, ambiguous business challenges into scalable analytics, reporting, and business intelligence solutions.
-- Hands-on experience with modern analytics platforms, including Microsoft Fabric, PowerBI, semantic models, and enterprise reporting solutions.
-- Knowledge of data architecture concepts, including data modeling, semantic layer design, data governance, and self-service analytics enablement.
-- Analytical problem-solving and judgment in ambiguous, time-sensitive situations, including exploratory analysis, diagnostics, and ad hoc investigations; ability to move quickly from a question to an evidence-based recommendation.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C146-M01439 -->
 
 
@@ -659,7 +542,7 @@ You will work across business and technical teams to connect analytical rigor wi
 **ChatGPT** · 2026-09-29T20:29:49.538532-04:00 · active path
 
 <!-- BEGIN_MESSAGE C146-M01441 -->
-I’ll review the adopted Leap 11 résumé, the Airbnb letter and your portfolio evidence, then tailor the package around Microsoft’s BI, semantic-model and executive decision-support needs. If the Power BI evidence leaves material gaps, I’ll ask focused questions before drafting those claims.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C146-M01441 -->
 
 
@@ -672,7 +555,7 @@ I’ll review the adopted Leap 11 résumé, the Airbnb letter and your portfolio
 **ChatGPT** · 2026-09-29T20:34:50.261997-04:00 · active path
 
 <!-- BEGIN_MESSAGE C146-M01443 -->
-The strongest Microsoft story is already visible: your portfolio connects executive views to the underlying evidence and business rules, while your Wells Fargo and Census work shows how you make that analysis useful operationally. I’m checking the Power BI model details so the letter can demonstrate that connection precisely.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C146-M01443 -->
 
 
@@ -685,26 +568,7 @@ The strongest Microsoft story is already visible: your portfolio connects execut
 **ChatGPT** · 2026-09-29T20:36:35.494067-04:00 · active path
 
 <!-- BEGIN_MESSAGE C146-M01446 -->
-**Your Power BI work deserves a central place in this application.** I reviewed the adopted Leap 11 material, the Airbnb letter, and both projects’ published documentation. There is substantially more relevant evidence than “built dashboards” would communicate.
-
-I’ll use the **two-page résumé** and preserve the Airbnb letter’s structure: a meaningful opening, consequential career achievements, current portfolio evidence, and a specific picture of what you would deliver next.
-
-The central theme will be **making complex business decisions understandable, traceable, and ready to act on.**
-
-Two portfolio examples will anchor that story:
-
-- **[Credit Decisioning Strategy](https://github.com/andrew-goad/credit_decisioning_strategy): trusted metrics and semantic modeling.** Power Query prepares and joins the release data; the model connects 50,000 matched applications to 58,382 variable-level differences. Centralized DAX distinguishes affected applications from individual changes, while executive and application-level views connect the headline to its evidence. Reconciliation against SAS controls demonstrates the judgment behind trustworthy reporting.
-- **[Merchant Credit Intelligence](https://github.com/andrew-goad/merchant-sales-based-financing-strategy-simulator): executive decision support and operational follow-through.** Four Power BI pages connect portfolio performance, lifecycle trends, application explanations, and servicing attention. Defined data grains, scenario-specific keys, shared measures, and controlled filter behavior make this particularly relevant to Microsoft’s semantic-model and reusable analytics responsibilities.
-
-Your career supplies the operating credibility behind those examples: **CPI for consequential delivery and senior advisement; Census for prioritization and workforce deployment; OCC for analytical rigor and research support.** Human-in-the-Loop will show how you direct AI-assisted work while retaining responsibility for evidence and acceptance.
-
-Before I finalize the technical ownership language, **two focused questions**:
-
-1. **For the Power BI projects, what did you personally design, configure, troubleshoot, and validate in Desktop, and what implementation did you direct through AI assistance?** Start with Merchant Credit Intelligence. One difficult modeling, DAX, filtering, or report-design decision—and how you resolved it—would be especially useful. I already have the published project descriptions; no need to repeat those.
-
-2. **Have you used Power BI Service, Microsoft Fabric, or Copilot within Power BI beyond these published projects?** Please distinguish work/project experience from training or exploration. Also mention any earlier Power BI experience that the portfolio does not capture.
-
-These answers will let me make your contribution specific and confident, and connect your demonstrated foundations to Microsoft’s platform requirements accurately.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C146-M01446 -->
 
 

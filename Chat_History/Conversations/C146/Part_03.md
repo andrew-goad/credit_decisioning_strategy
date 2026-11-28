@@ -42,7 +42,7 @@ I’ve completed the **two-page résumé refinements**, strengthening the openin
 **Andrew** · 2026-09-30T10:14:13.480000-04:00 · active path
 
 <!-- BEGIN_MESSAGE C146-M01636 -->
-Beyond the opening, Census and OCC are given such a short section where as we spend time on another tier 3 story in the Standard Data Format / Teradata upload logic. This should almost be along the lines of the prior week's Wells Fargo cover letter but with learnings from the Microsoft letter. We want to showcase 1 grand slam story from Wells followed by the Census / OCC home runs followed by portfolio work followed by HITL mindset followed by what I'd bring to tomorrow.  Come on. This needs to be at the level we've been operating.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C146-M01636 -->
 
 
@@ -96,41 +96,7 @@ The rebuilt letter now gives Census and OCC a full paragraph each and explains e
 **ChatGPT** · 2026-09-30T10:20:45.148516-04:00 · active path
 
 <!-- BEGIN_MESSAGE C146-M01645 -->
-Microsoft’s opening explained **how you create value for people**. I’ve restored that sentence and rebuilt the letter around your strongest accomplishments in the order you specified.
-
-:::writing{variant="standard" id="39168"}
-Dear Wells Fargo Hiring Team,
-
-I build analytical products around the people who use them: what they need to understand and what they need to do next. That approach draws me to the Data & AI Enablement team within Wealth and Investment Management (WIM).
-
-At Wells Fargo, I advanced from Vice President to Executive Director while leading Consumer Auto remediation analytics across programs representing $1B+ in exposure and customer impact. Collateral Protection Insurance (CPI) was the centerpiece. Across seven years, I led development, production, and regulatory response for proof-of-insurance intake, Direct and Indirect Auto redress recalculation, credit-reporting corrections, and tax reporting, supporting consent-order clearance efforts. Independent Audit confirmed 100% alignment between retained proof-of-insurance evidence and reviewed third-party vendor inputs.
-
-I brought recommendations to senior Decision Forums, connected complaint handlers and Audit investigators to remediation decisions through validated SAS feeds, and strengthened team delivery through peer review, mentoring, training, and reusable guidance.¹
-
-At the U.S. Census Bureau, I built analytical tools that optimized the Annual Capital Expenditures Survey and Annual Retail Trade Survey cycles. They directed analysts toward nonresponse and data validation with the greatest impact on results, while giving managers visibility to monitor progress and reallocate resources.
-
-At the OCC, I built and validated longitudinal data covering 875,516 loans and 2.36 million loan-year observations for economist-led research on long-term auto-loan risk. The authors acknowledged my research support in the Journal of Credit Risk. My Tableau views also supported model review and stress-testing analysis.
-
-My personal portfolio makes that experience explicit using synthetic data. The Enterprise Credit Decisioning Strategy Simulator tests credit-risk strategies before production. I revised its application engine across mortgage affordability, risk differentiation, repeatable scenarios, and interest-sensitive revolving payments. Power BI and DAX narratives explain overall reconciliation and connect individual application changes to those workstreams.
-
-Merchant-Sales-Based-Financing models short-term merchant financing repaid through a fixed percentage of daily sales. Power BI connects portfolio trends to merchant sales, liquidity, proposed terms, and DAX-generated decision explanations.
-
-I think of this work as TRUTH made visible: tangible evidence of how I think, challenge assumptions, and decide whether a result is ready to use. My Human-in-the-Loop case study shows how I directed parallel AI-assisted workstreams and separate review while retaining responsibility for requirements, evidence, and final acceptance.
-
-At WIM, I would translate business priorities and AI use cases into clear data requirements, shared definitions, and acceptance criteria. I would bring business, technology, and governance partners together to evaluate sources, establish lineage and controls, and carry that work through to solutions people understand and adopt.
-
-I care about the person relying on the answer—and would welcome the opportunity to bring that care back to Wells Fargo.
-
-Warm regards,  
-Andrew R. Goad
-
-¹ [Professional recommendations](https://github.com/andrew-goad/andrew-goad/blob/main/Andrew_R_Goad_Recommendation_Letters.pdf). Reference contact details available upon request.
-:::
-
-Updated one-page files, with portfolio hyperlinks:
-
-- [Andrew_R_Goad_Wells_Fargo_R577802_Cover_Letter_R1.pdf](sandbox:/workspace/scratch/512bfa4a6b6a/output/Wells_Fargo_R577802_R1/Andrew_R_Goad_Wells_Fargo_R577802_Cover_Letter_R1.pdf)
-- [Andrew_R_Goad_Wells_Fargo_R577802_Cover_Letter_R1.docx](sandbox:/workspace/scratch/512bfa4a6b6a/output/Wells_Fargo_R577802_R1/Andrew_R_Goad_Wells_Fargo_R577802_Cover_Letter_R1.docx)
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C146-M01645 -->
 
 
@@ -143,7 +109,7 @@ Updated one-page files, with portfolio hyperlinks:
 **Andrew** · 2026-09-30T10:28:14.293000-04:00 · active path
 
 <!-- BEGIN_MESSAGE C146-M01646 -->
-you are forgetting directives. we are not supposed to say advanced from VP to ED anymore. Also, when I say use last week's cover letter as a guide but learn from Microsoft, I am saying Microsoft's cover letter was preferable. Maybe I should have said use Microsoft's cover letter as the guide, but take note of anything useful from the Wells cover. I still prefer yesterday's Microsoft letter to what you have. The only thing is Microsoft's focus was more on business intelligence and this is more about business requirements, strategy, AI, data, - and yes also business intelligence.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C146-M01646 -->
 
 
@@ -195,43 +161,7 @@ The revised letter now preserves Microsoft’s CPI, Census, and Human-in-the-Loo
 **ChatGPT** · 2026-09-30T10:33:25.924756-04:00 · active path
 
 <!-- BEGIN_MESSAGE C146-M01655 -->
-**Microsoft is now the base.** I preserved its CPI, Census, and Human-in-the-Loop passages and tailored the surrounding language toward requirements, data strategy, and AI enablement. Advancement language is removed from both the letter and résumé profile.
-
-:::writing{variant="standard" id="62491"}
-Dear Wells Fargo Hiring Team,
-
-I build analytical products around the people who use them: what they need to understand and what they need to do next. That approach draws me to the Data & AI Enablement team within Wealth and Investment Management (WIM).
-
-At Wells Fargo, I led analytics for Collateral Protection Insurance (CPI) and other Consumer Auto remediation programs representing $1B+ in exposure and customer impact. Across seven years of CPI work, I led development, recurring production, and regulatory response for proof-of-insurance intake, redress recalculation, credit-reporting corrections, and tax reporting, supporting consent-order clearance efforts. My validated SAS feeds and dashboard evidence connected complaint handlers and Audit investigators to account-level remediation decisions.
-
-I translated treatment requirements into business rules, coordinated project timelines, brought strategy recommendations to senior Decision Forums, and strengthened team delivery through peer review, mentoring, training, and reusable guidance. Getting the answer right mattered. So did making sure it reached the customer correctly and could withstand scrutiny.¹
-
-At the Census Bureau, I built HTML/JavaScript and Excel/VBA tools that optimized the survey cycle by directing analysts toward nonresponse follow-up and data validation with the greatest impact on results. Managers could track progress and reallocate resources as priorities changed.
-
-At the OCC, I evaluated data sources and built validated longitudinal datasets for economist-led research on the risks of long-term auto loans, published in the Journal of Credit Risk, where the authors acknowledged my research support. My Tableau views supported economists’ model review and stress-testing analysis.
-
-My personal portfolio makes that experience explicit. The Enterprise Credit Decisioning Strategy Simulator provides a framework for testing credit-risk strategies before production. I translated policy choices into configurable rules and counteroffer logic using synthetic data, with business requirements and validation evidence available for review. Power BI and DAX narratives explain overall reconciliation and individual application changes.
-
-Merchant-Sales-Based-Financing models a product launch using synthetic data: short-term merchant financing repaid through a fixed percentage of daily sales. I defined requirements for funding decisions and active-account monitoring. Power BI pairs portfolio trends with merchant sales, liquidity, proposed terms, and DAX-generated decision explanations.
-
-I think of this work as TRUTH made visible: tangible evidence of how I think, challenge assumptions, and decide whether a result is ready to use. My Human-in-the-Loop case study demonstrates that process. I directed parallel AI-assisted workstreams, coordinated their progress, and used separate review to challenge the work while retaining responsibility for the questions, evidence, and final acceptance.
-
-At WIM, I would connect business priorities and AI use cases to clear requirements, trusted sources, and reusable semantic models. I would work across business, technology, and governance teams to make definitions, lineage, and controls explicit, then carry that shared understanding through delivery and adoption.
-
-I care about the person relying on the answer—and would welcome the opportunity to bring that care back to Wells Fargo.
-
-Warm regards,  
-Andrew R. Goad
-
-¹ [Professional recommendations](https://github.com/andrew-goad/andrew-goad/blob/main/Andrew_R_Goad_Recommendation_Letters.pdf). Reference contact details available upon request.
-:::
-
-Updated files:
-
-- [Andrew_R_Goad_Wells_Fargo_R577802_Cover_Letter_R1.pdf](sandbox:/workspace/scratch/512bfa4a6b6a/output/Wells_Fargo_R577802_R1/Andrew_R_Goad_Wells_Fargo_R577802_Cover_Letter_R1.pdf)
-- [Andrew_R_Goad_Wells_Fargo_R577802_Cover_Letter_R1.docx](sandbox:/workspace/scratch/512bfa4a6b6a/output/Wells_Fargo_R577802_R1/Andrew_R_Goad_Wells_Fargo_R577802_Cover_Letter_R1.docx)
-- [Andrew_R_Goad_Wells_Fargo_R577802_Resume_R1.pdf](sandbox:/workspace/scratch/512bfa4a6b6a/output/Wells_Fargo_R577802_R1/Andrew_R_Goad_Wells_Fargo_R577802_Resume_R1.pdf)
-- [Andrew_R_Goad_Wells_Fargo_R577802_Resume_R1.docx](sandbox:/workspace/scratch/512bfa4a6b6a/output/Wells_Fargo_R577802_R1/Andrew_R_Goad_Wells_Fargo_R577802_Resume_R1.docx)
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C146-M01655 -->
 
 
@@ -244,19 +174,7 @@ Updated files:
 **Andrew** · 2026-09-30T13:47:44.774000-04:00 · active path
 
 <!-- BEGIN_MESSAGE C146-M01747 -->
-A few edits: Dear GitHub Hiring Team, 
-I build analytical products around the people who use them: what they need to understand and what they need to do next. I lead that work by setting clear priorities and helping colleagues deliver with confidence. That approach draws me to GitHub’s Director, Technical Program Management role. 
-At Wells Fargo, I led analytics for Collateral Protection Insurance (CPI) and other Consumer Auto remediation programs representing $1B+ in exposure and customer impact. Across seven years of CPI work, I led development, recurring production, and regulatory response for proof-of-insurance intake, redress recalculation, credit-reporting corrections, and tax reporting, supporting consent-order clearance efforts. My validated SAS feeds and dashboard evidence connected complaint handlers and Audit investigators to account-level remediation decisions. 
-I also led 15+ additional remediation workstreams, including tier 1 servicemember benefits and disaster relief efforts, coordinating dependencies across business and control partners, and bringing recommendations to senior Decision Forums. I strengthened delivery through peer review, mentoring, training, and reusable guidance. Getting the answer right mattered. So did making sure it reached the customer correctly and could withstand scrutiny.1 
-At the Census Bureau, I coordinated a six-analyst nightly production workflow and built HTML/JavaScript and Excel/VBA tools that optimized the survey cycle. Analysts could focus on high-impact nonresponse and validation; managers could track progress and reallocate resources as priorities changed. 
-At the OCC, I supported 16 Credit Risk Economists and mentored junior colleagues. I built validated histories covering 875,516 loans for economist-led research on the risks of long-term auto loans, published in the Journal of Credit Risk, where the authors acknowledged my research support. My Tableau views supported model review and stress-testing analysis. 
-My personal portfolio makes that experience explicit. The [Enterprise Credit Decisioning Strategy Simulator](https://github.com/andrew-goad/credit_decisioning_strategy) provides a framework for testing credit-risk strategies before production. I directed AI-assisted development of configurable rules and counteroffer logic using synthetic data, with business requirements and validation evidence available for review. The Power BI model supports version control validation, including data-driven DAX narratives that connect application-level changes to the workstreams, such as mortgage affordability, that drove the result. 
-[Merchant-Sales-Based-Financing](https://github.com/andrew-goad/merchant-sales-based-financing-strategy-simulator) models a product launch using synthetic data: short-term financing repaid through a fixed percentage of daily sales. I defined funding and monitoring requirements, challenged results, and coordinated correction and separate review. Power BI connects merchant sales, liquidity, proposed terms, and DAX-generated decision explanations. 
-I think of this work as TRUTH made visible: tangible evidence of how I think, challenge assumptions, and decide whether a result is ready to use. My [Human-in-the-Loop case study](https://github.com/andrew-goad/andrew-goad/blob/main/Human_in_the_Loop_Analytical_Leadership/Human_in_the_Loop_Analytical_Leadership.pdf) documents how I directed parallel AI-assisted workstreams and separate review while retaining responsibility for the questions, evidence, and final acceptance. 
-At GitHub, I would help TPM turn ambiguous priorities into clear plans and measurable outcomes. I would make dependencies and tradeoffs visible, coach colleagues through difficult decisions, and strengthen the practices that help teams deliver. My goal would be to leave teams better equipped for the next program. 
-I would welcome the opportunity to help GitHub’s teams deliver with that same care and accountability. 
-Warm regards, 
-**Andrew R. Goad**
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C146-M01747 -->
 
 

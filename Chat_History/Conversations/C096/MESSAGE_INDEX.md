@@ -1,4 +1,4 @@
-# Job Alignment & Application Triage — message index
+# Selected project references from a mixed conversation — message index
 
 [Conversation guide](README.md) · [Archive home](../../README.md)
 

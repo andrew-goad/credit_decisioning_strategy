@@ -24,278 +24,7 @@ I want to prioritize by how well my application package would connect to their e
 **ChatGPT** · 2026-09-14T08:13:53.807111-04:00 · active path
 
 <!-- BEGIN_MESSAGE C098-M00441 -->
-Yes — that is the right standard for this market.
-
-I would change the USAA screen from **“credible enough to apply”** to **“will a tailored package both clear the likely Workday screen and make a recruiter/hiring manager feel they need to talk to you?”** I cannot know USAA’s internal ranking algorithm or recruiter threshold, and Workday does not expose a universal public “ATS score,” but we can approximate this much more rigorously from the stated minimums, preferred qualifications, role-family language, and your documented evidence.
-
-On that standard, I would **cut the eight-role shortlist down hard**.
-
-| Priority | Role | Likely ATS | “Can’t-miss” recruiter case | Recommendation |
-|---|---|---|---|---|
-| **1** | **Data Quality & Assurance Lead — R0119693** | **Very strong** | **Yes** | **Apply immediately** |
-| **2** | **Senior Decision Science Analyst — Bank Credit Card Analytics — R0119055** | **Very strong** | **Yes / very close** | **Apply immediately** |
-| **3** | **Senior Analyst, Credit Risk Strategy — R0119836** | **Strong** | **Not quite** | Apply only if we want the strategic transition |
-| 4 | Lead Analyst, Credit Risk Strategy | Strong keyword match | No | Skip for now |
-| 5 | Audit Data Analyst — Audit Manager Senior | Mixed | No | Skip |
-| 6 | Data Policy & Regulatory Governance Lead | Moderate/strong | No | Skip |
-| 7 | Business Strategy Analyst Lead | Moderate | No | Skip |
-| 8 | Quantitative Risk Principal | Moderate ATS, weak ownership match | No | Skip |
-
-## 1. Data Quality & Assurance Lead is the one I would call genuinely “can’t miss”
-
-This role is unusually close to the work you have actually done.
-
-USAA requires eight-plus years in information management, business applications, or data delivery; advanced SQL; experience developing information-management strategies/processes; leading data-management projects; solving and escalating complex data issues; synthesizing information into recommendations; indirect leadership; mentoring; and communication to all levels of management. The role itself emphasizes end-to-end lineage, data-quality rules and thresholds, root-cause analysis, corrective-action plans, information governance, metadata, data lifecycle, risk remediation, and regulated financial-services experience. citeturn501998view0
-
-That maps almost line-for-line to your professional record:
-
-- 500+ historical mass-maintenance submissions and 100M+ account-month actions standardized into a governed source of truth.
-- Account-month SQL controls aligning proposed updates with prior activity.
-- Source-to-target mapping and lineage.
-- Data-quality and exception controls.
-- UAT.
-- 20M+ account evaluation.
-- Recurring governed production.
-- Runbooks, operating procedures, controlled archives.
-- Audit/IT&V/regulatory evidence.
-- Mentoring and indirect leadership.
-- Advanced SAS/SQL/Teradata in a regulated bank environment. fileciteturn98file0L62-L79
-
-The posting even says **financial services, banking, or another highly regulated industry** is what sets candidates apart. citeturn501998view0
-
-The only meaningful nonmatches are USAA-specific constructs such as Enterprise Data Repository / Authoritative Data Source certification, plus CDMP as a preference. Those are learnable implementation details, not missing core experience.
-
-### ATS strategy for this one
-
-I would use the **Enterprise Data Strategy & Decision Systems baseline**, not the generic two-page version.
-
-The résumé should use exact supported phrases such as:
-
-**Information Management · Data Quality · Data Lineage · Metadata · Information Governance · Data Lifecycle · Data Validation · Root Cause Analysis · Corrective Action · Source-to-Target Mapping · Data Reconciliation · Advanced SQL · Data Quality Controls · UAT · Regulated Financial Services · Indirect Leadership · Mentoring**
-
-Those are not artificial keyword stuffing; they are accurate descriptions of your professional work.
-
-If we tailor this correctly, a recruiter should see:
-
-> Former Wells Fargo Executive Director + 16 years of governed data systems + deep lineage/reconciliation/quality work + advanced SQL + bank regulatory background + exact kind of indirect leadership the role requests.
-
-**That is a package worth spending real time on.**
-
-## 2. Senior Decision Science Analyst is the other one I would prioritize heavily
-
-USAA requires six years of analytics, advanced mathematical/statistical techniques, SQL/SAS/BI, data-source identification, data wrangling, hygiene, assumptions/methodology/validation documentation, visualization, management communication, and operationalizing recommendations. Preferred qualifications include bank analytics, Python/R, statistical modeling, and experience in a decision-support function. citeturn501998view1
-
-You hit essentially every required category:
-
-- 16+ years analytics.
-- 12 years regulated credit-risk analytics.
-- Economics + Mathematics background.
-- SAS/SQL/Python.
-- Tableau professionally and Power BI in portfolio.
-- Longitudinal model-data engineering.
-- OCC model/validation work.
-- Decision Forums and executive recommendations.
-- Data-source identification and reconciliation.
-- Current CoxPH / validation / scenario analysis.
-- CDS configurable campaign analysis.
-- MSBF decision intelligence.
-
-Your accepted résumé already describes substantial professional model-data engineering and decision support. fileciteturn98file0L83-L103
-
-### Why this could be “can’t miss”
-
-The hiring manager is not looking merely for someone who knows SAS.
-
-They want someone who can:
-
-> take an ambiguous business question → identify quality data → perform sophisticated analysis → validate it → explain it → make an actionable recommendation.
-
-That is almost the literal throughline of your entire career.
-
-The gaps are in the **preferred**, not required, category:
-
-- no advanced quantitative degree;
-- no professional Credit Card specialization;
-- no production GenAI/ML ownership.
-
-Those should not prevent ATS passage.
-
-The more realistic concern is **level perception**. You were an Executive Director. This is a Senior Analyst title. A recruiter may ask why you want the role.
-
-That is manageable if the story is:
-
-> senior hands-on analytical IC who wants to remain close to consequential analysis and decision systems.
-
-The $114K–$218K range also makes that story plausible rather than obviously mismatched. citeturn501998view1
-
-**I would absolutely apply.**
-
-## 3. Senior Analyst, Credit Risk Strategy is where I would draw the line
-
-This is the one where an ATS may like you **more than the hiring manager ultimately does**.
-
-The required qualifications are actually excellent for you:
-
-- Economics degree.
-- 6+ years analytics.
-- Financial analysis.
-- banking regulation/risk/compliance.
-- executive communication.
-- SQL/SAS.
-- FCRA.
-- Reg B / UDAAP / OCC guidance.
-- complex investigations and quantitative analysis. citeturn657381view0
-
-Your résumé can legitimately hit almost all of those terms.
-
-The preferred section also contains Auto, SAS/SQL, complex joins, multi-grain data, senior recommendations, traditional/alternative credit data, champion/challenger concepts, and strategy monitoring. citeturn657381view0
-
-So **I expect a well-tailored application has a good chance of surviving the keyword/qualification screen.**
-
-But the central operating model says:
-
-> develop and deliver live bank credit strategies, manage credit-strategy infrastructure, monitor managed portfolio performance, optimize profitable growth within risk appetite, and work across underwriting/product/pricing. citeturn686936view0
-
-That is exactly where our evidence boundary sits.
-
-You have:
-
-**Direct professional:** Consumer Auto credit risk, remediation strategy, furnishing strategy, analytical challenge, regulatory work, SAS/SQL, credit reporting, OCC modeling.
-
-**Current public portfolio:** configurable credit-strategy simulation, counteroffers, matched campaigns, strategy frontiers.
-
-You do **not** have documented professional ownership of a live underwriting/pricing strategy or managed credit portfolio.
-
-A sophisticated hiring manager will see the distinction.
-
-So this is **credible but not “how did this guy not get an interview?” obvious**.
-
-Given your stated threshold, I would put it in a **second wave**, not invest in it before the first two.
-
-## Why I would now skip the Lead Credit Risk role
-
-The Lead posting intensifies precisely the gaps we have preserved.
-
-USAA explicitly wants:
-
-- ownership of end-to-end credit strategy development, implementation, monitoring, and performance optimization;
-- portfolio-level credit performance management;
-- A/B and champion/challenger credit experiments;
-- risk-reward optimization;
-- strategy infrastructure;
-- possible quantitative model ownership. citeturn657381view1
-
-The ATS would see lots of favorable terms:
-
-`credit risk`, `Consumer Auto`, `FCRA`, `SAS`, `SQL`, `Python`, `strategy`, `champion/challenger`, `regulatory`, `portfolio`, `Executive Director`.
-
-But a human who understands credit strategy will notice that your professional ownership was not live originations strategy.
-
-**That is exactly the type of application I would stop spending time on under your new standard.**
-
-## Audit Data Analyst also fails your “can't miss” threshold
-
-This one looks good at first glance because you have extensive Audit, controls, reconciliation and analytics experience.
-
-But USAA has an unusually explicit hard-looking qualification:
-
-> **3 years experience working on data and analytics in an Audit or Controls functional business area**, plus 2 years building visualization analytics in an Audit or Control function. citeturn686936view2
-
-You worked **with** Audit, IT&V, Legal, Compliance, regulators and controls.
-
-You were not employed in Internal Audit or a formally defined Controls analytics function.
-
-We could probably produce a résumé that keyword-matches very well. I do not think it produces a **can’t-miss human case**.
-
-Skip.
-
-## Quantitative Risk Principal: high salary, wrong threshold
-
-This is exactly the kind of role where compensation and title can tempt us into wasting effort.
-
-They want someone to develop and own **highly sophisticated quantitative risk models**, predictive analytics, stress models, scalable model architectures, model-uncertainty methodologies, tail-risk frameworks and association-wide quantitative standards. citeturn686936view3
-
-You have excellent adjacent evidence:
-
-- OCC modeling/model-data work.
-- DFAST.
-- CECL/lifetime-PD.
-- effective challenge.
-- portfolio CoxPH.
-- stress/scenario work.
-- executive decision evidence.
-
-But you have deliberately and correctly **not** claimed ten years of final-model architecture ownership.
-
-A tuned résumé could get some ATS traction, but the hiring manager would not see an obvious direct-history match.
-
-Under your standard: **do not apply.**
-
-# My revised USAA application strategy
-
-I would use three buckets:
-
-### Invest heavily
-
-**1. Data Quality & Assurance Lead — R0119693**
-
-This is the best USAA opportunity for **ATS alignment + hiring-manager inevitability**.
-
-I would expect us to create an application where nearly every major required competency has direct professional evidence.
-
-**2. Senior Decision Science Analyst — Bank Credit Card Analytics — R0119055**
-
-Also strong enough to justify a complete application.
-
-The job's desired operating model is essentially your longstanding way of working.
-
-### Consider after the first two
-
-**3. Senior Analyst, Credit Risk Strategy — R0119836**
-
-Good ATS fit. Good story. But there is a genuine central-role transfer.
-
-I would only apply after the first two are submitted, unless you specifically want to prioritize a pivot into live credit strategy.
-
-### Stop spending time on
-
-Lead Credit Risk Strategy  
-Audit Data Analyst  
-Data Policy & Regulatory Governance Lead  
-Business Strategy Analyst Lead  
-Quantitative Risk Principal
-
-Those can all be defended.
-
-None clears your **“why would they not interview me?”** standard cleanly enough.
-
-## One more important change to how I would evaluate jobs for you
-
-Going forward, I would use this gate **before** recommending an application:
-
-**Gate 1 — ATS hard-match:**  
-Can we truthfully mirror the major required competencies, years, tools, domains and operating verbs using direct professional evidence?
-
-**Gate 2 — Hiring-manager recognition:**  
-Does your résumé make the central mandate look like something you have already done at comparable complexity?
-
-**Gate 3 — No hidden structural gap:**  
-No formal-management requirement, product-management tenure, production-platform ownership, live portfolio P&L, underwriting authority, Audit-function tenure, advanced degree, or specialist domain sitting at the heart of the role.
-
-**Gate 4 — Differentiator:**  
-Do you have one or two unusual proof points that make you stronger than a generic qualified applicant?
-
-Only if **all four pass** do I recommend a full résumé/cover-letter/Workday-skills build.
-
-For Data Quality & Assurance Lead, I believe **all four pass**.
-
-For Senior Decision Science Analyst, **all four essentially pass**, with the advanced degree/card/GenAI items sitting in preferred qualifications rather than the core gate.
-
-For Senior Credit Risk Strategy, **Gate 2 is only partial**.
-
-That is the line I would use in this market.
-
-If you want to be maximally disciplined, my recommendation is: **build Data Quality & Assurance Lead first, Senior Decision Science Analyst second, and do not work on another USAA application until those two are complete.**
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C098-M00441 -->
 
 
@@ -308,7 +37,7 @@ If you want to be maximally disciplined, my recommendation is: **build Data Qual
 **Andrew** · 2026-09-14T08:26:56.509000-04:00 · active path
 
 <!-- BEGIN_MESSAGE C098-M00445 -->
-prepare resumes, skill list, and cover letters for Data Quality & Assurance Lead — R0119693   ; Senior Decision Science Analyst — Bank Credit Card Analytics — R0119055  ; Senior Analyst, Credit Risk Strategy — R0119836      .  these are working drafts for my approval. for the cover letter, we need to seriously elevate our game. Let's think about the most impressive things about me that connect to these positions and focus on 1-2 at most. In this market, interviewers do not want AI speak. They want something they can trust. I've spent a great amount of time building a portfolio that shouts TRUST from the mountain top. I have a background, reference letters, and performance review results that shout TRUST from the mountain top. Let's think about what makes, not only a good cover letter, but one that will stop the reviewer in their tracks and say this is what I've been looking for.  for the resume, go back to our directive. these should be minimal, tailored edits. provide a change log detailing all before and after changes and the before should be our audit approved baseline.  for the skills list, provide top 50 skills list for each, prioritized by what the ATS scan will want to see and what my background validates.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C098-M00445 -->
 
 
@@ -321,78 +50,7 @@ prepare resumes, skill list, and cover letters for Data Quality & Assurance Lead
 **ChatGPT** · 2026-09-14T08:48:45.835441-04:00 · active path
 
 <!-- BEGIN_MESSAGE C098-M00455 -->
-Completed. I treated these as **working drafts for your approval**, not submission-ready finals.
-
-I also rebuilt the cover-letter approach rather than using the conventional “I am excited to apply / my experience aligns” format. Each letter now makes **one central argument for why your work can be trusted**, supported by one or two unusually strong pieces of evidence. The Data Quality letter deliberately goes furthest: it uses the source-of-truth story, the 100% Independent Audit result, your Exceeds Expectations rating, 2025 Q4 governance recognition, and a short excerpt from your manager's recommendation. Those reputation facts are supported by the career record. fileciteturn104file0L33-L39
-
-### Complete review package
-
-[Download all three USAA working-draft packages](sandbox:/mnt/data/USAA_Application_Working_Drafts_20260914.zip)
-
-Each package contains the two-page résumé in Word/PDF, one-page cover letter in Word/PDF, ranked Top 50 Workday skills in annotated Markdown and copy/paste text, and a detailed résumé change log showing the **audit-approved baseline wording → tailored wording**.
-
-### 1. Data Quality & Assurance Lead — R0119693
-
-This is the most direct “can't-miss” package. The résumé foregrounds data quality, information governance, lineage, metadata, root-cause work, reconciliation and advanced SQL without reinventing the baseline. The letter centers on the **500+ submission / 100M+ account-month source-of-truth problem**, then answers the implied question “Can I trust this person with consequential data?” with independently verifiable professional reputation evidence. The source-of-truth story itself is strongly documented in the career authority. fileciteturn104file5L232-L248
-
-| Artifact | Working draft |
-|---|---|
-| Résumé | [PDF](sandbox:/mnt/data/USAA_Application_Drafts_20260914/Data_Quality_Assurance_Lead_R0119693/Andrew_R_Goad_Data_Quality_Assurance_Lead_R0119693_Resume_DRAFT.pdf) · [Word](sandbox:/mnt/data/USAA_Application_Drafts_20260914/Data_Quality_Assurance_Lead_R0119693/Andrew_R_Goad_Data_Quality_Assurance_Lead_R0119693_Resume_DRAFT.docx) |
-| Cover letter | [PDF](sandbox:/mnt/data/USAA_Application_Drafts_20260914/Data_Quality_Assurance_Lead_R0119693/Andrew_R_Goad_Data_Quality_Assurance_Lead_R0119693_Cover_Letter_DRAFT.pdf) · [Word](sandbox:/mnt/data/USAA_Application_Drafts_20260914/Data_Quality_Assurance_Lead_R0119693/Andrew_R_Goad_Data_Quality_Assurance_Lead_R0119693_Cover_Letter_DRAFT.docx) |
-| Top 50 skills | [Copy/paste TXT](sandbox:/mnt/data/USAA_Application_Drafts_20260914/Data_Quality_Assurance_Lead_R0119693/Andrew_R_Goad_Data_Quality_Assurance_Lead_R0119693_Top50_Workday_Skills.txt) · [Annotated version](sandbox:/mnt/data/USAA_Application_Drafts_20260914/Data_Quality_Assurance_Lead_R0119693/Andrew_R_Goad_Data_Quality_Assurance_Lead_R0119693_Top50_Workday_Skills.md) |
-| Change log | [Baseline → draft](sandbox:/mnt/data/USAA_Application_Drafts_20260914/Data_Quality_Assurance_Lead_R0119693/Andrew_R_Goad_Data_Quality_Assurance_Lead_R0119693_Resume_Change_Log.md) |
-
-**Baseline preservation: 91.8%.**
-
-The line I especially want you to evaluate is the testimonial paragraph. It is intentionally more assertive than our prior cover letters. I think it works here because **trust is the job**, and the endorsement is unusually strong rather than generic praise.
-
-### 2. Senior Decision Science Analyst — Bank Credit Card Analytics — R0119055
-
-This letter takes a different route. It opens with:
-
-> **“Decision science loses value the moment a reviewer cannot trace the result back to the data, assumptions, and validation that produced it. I built my career around preventing that break.”**
-
-The first proof is the **875,516-loan / 2.36M loan-year OCC analytical foundation**, while explicitly respecting the economist-ownership boundary. The second is the Wells Fargo lesson that analytical work has to survive implementation, controls, Audit, regulatory scrutiny and execution. That gives the hiring manager quantitative sophistication **and** institutional reliability without sounding like a method inventory.
-
-| Artifact | Working draft |
-|---|---|
-| Résumé | [PDF](sandbox:/mnt/data/USAA_Application_Drafts_20260914/Senior_Decision_Science_Analyst_R0119055/Andrew_R_Goad_Senior_Decision_Science_Analyst_R0119055_Resume_DRAFT.pdf) · [Word](sandbox:/mnt/data/USAA_Application_Drafts_20260914/Senior_Decision_Science_Analyst_R0119055/Andrew_R_Goad_Senior_Decision_Science_Analyst_R0119055_Resume_DRAFT.docx) |
-| Cover letter | [PDF](sandbox:/mnt/data/USAA_Application_Drafts_20260914/Senior_Decision_Science_Analyst_R0119055/Andrew_R_Goad_Senior_Decision_Science_Analyst_R0119055_Cover_Letter_DRAFT.pdf) · [Word](sandbox:/mnt/data/USAA_Application_Drafts_20260914/Senior_Decision_Science_Analyst_R0119055/Andrew_R_Goad_Senior_Decision_Science_Analyst_R0119055_Cover_Letter_DRAFT.docx) |
-| Top 50 skills | [Copy/paste TXT](sandbox:/mnt/data/USAA_Application_Drafts_20260914/Senior_Decision_Science_Analyst_R0119055/Andrew_R_Goad_Senior_Decision_Science_Analyst_R0119055_Top50_Workday_Skills.txt) · [Annotated version](sandbox:/mnt/data/USAA_Application_Drafts_20260914/Senior_Decision_Science_Analyst_R0119055/Andrew_R_Goad_Senior_Decision_Science_Analyst_R0119055_Top50_Workday_Skills.md) |
-| Change log | [Baseline → draft](sandbox:/mnt/data/USAA_Application_Drafts_20260914/Senior_Decision_Science_Analyst_R0119055/Andrew_R_Goad_Senior_Decision_Science_Analyst_R0119055_Resume_Change_Log.md) |
-
-**Baseline preservation: 96.4%.**
-
-I think this may be the strongest **pure cover letter** of the three. It does not try to convince them you know every analytical technique. It makes the stronger argument that your analysis can be **challenged, reproduced and still used to make a decision**.
-
-### 3. Senior Analyst, Credit Risk Strategy — R0119836
-
-This one required the most judgment because we cannot pretend away the live Card underwriting gap. Rather than hiding it, the letter uses it as evidence of credibility.
-
-It opens:
-
-> **“A credit strategy can be analytically defensible and still be the wrong strategy if it acts more broadly than the evidence supports. I learned that in work where the consequence was not a model metric — it was a customer's credit file.”**
-
-It then tells only the **targeted furnishing strategy** story: challenge the overbroad approach, benchmark alternatives, preserve favorable reporting, reduce cost by approximately $60K per submission, and carry the strategy through governance and implementation. The second move is deliberately candid: your professional credit work is deeper in Consumer Auto/customer treatment than live Card underwriting, and you will not blur that distinction. Then it gives them a way to independently test whether the strategy capability transfers: **the public CDS/MSBF work is there, with code, controls, validation and limitations exposed.**
-
-| Artifact | Working draft |
-|---|---|
-| Résumé | [PDF](sandbox:/mnt/data/USAA_Application_Drafts_20260914/Senior_Analyst_Credit_Risk_Strategy_R0119836/Andrew_R_Goad_Senior_Analyst_Credit_Risk_Strategy_R0119836_Resume_DRAFT.pdf) · [Word](sandbox:/mnt/data/USAA_Application_Drafts_20260914/Senior_Analyst_Credit_Risk_Strategy_R0119836/Andrew_R_Goad_Senior_Analyst_Credit_Risk_Strategy_R0119836_Resume_DRAFT.docx) |
-| Cover letter | [PDF](sandbox:/mnt/data/USAA_Application_Drafts_20260914/Senior_Analyst_Credit_Risk_Strategy_R0119836/Andrew_R_Goad_Senior_Analyst_Credit_Risk_Strategy_R0119836_Cover_Letter_DRAFT.pdf) · [Word](sandbox:/mnt/data/USAA_Application_Drafts_20260914/Senior_Analyst_Credit_Risk_Strategy_R0119836/Andrew_R_Goad_Senior_Analyst_Credit_Risk_Strategy_R0119836_Cover_Letter_DRAFT.docx) |
-| Top 50 skills | [Copy/paste TXT](sandbox:/mnt/data/USAA_Application_Drafts_20260914/Senior_Analyst_Credit_Risk_Strategy_R0119836/Andrew_R_Goad_Senior_Analyst_Credit_Risk_Strategy_R0119836_Top50_Workday_Skills.txt) · [Annotated version](sandbox:/mnt/data/USAA_Application_Drafts_20260914/Senior_Analyst_Credit_Risk_Strategy_R0119836/Andrew_R_Goad_Senior_Analyst_Credit_Risk_Strategy_R0119836_Top50_Workday_Skills.md) |
-| Change log | [Baseline → draft](sandbox:/mnt/data/USAA_Application_Drafts_20260914/Senior_Analyst_Credit_Risk_Strategy_R0119836/Andrew_R_Goad_Senior_Analyst_Credit_Risk_Strategy_R0119836_Resume_Change_Log.md) |
-
-**Baseline preservation: 95.9%.**
-
-I think the candid paragraph is a risk worth testing in this draft. It does something almost no AI-generated application will do: **draw a precise boundary around what you have not done, then invite the reviewer to inspect the evidence for what you have done.** That is consistent with the way your entire portfolio has been constructed.
-
-### Production/QA status
-
-All three résumés remain **exactly two pages**; all three letters are **one page**. I rendered and individually inspected all nine pages after the final edit pass. There is no observed clipping, overlap or broken text. The tailored footers now match each résumé/letter identity. LinkedIn and GitHub are active hyperlinks in every cover-letter PDF, and each résumé PDF retains six active external links—including the role-relevant portfolio project substituted during tailoring.
-
-The change logs also capture the non-visible changes now: tailored footer identity, neutral working-draft document metadata, and—in the Data Quality version—the SSF → Enterprise Reconciliation Reporting hyperlink substitution.
-
-My strongest recommendation for your review is to read the **three cover letters before the résumés**. We have crossed an important line here: they are no longer introductions to the résumé. They are short demonstrations of **why a hiring manager should trust the person behind it**.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C098-M00455 -->
 
 
@@ -753,67 +411,7 @@ scrap the usaa cover letters and try again. you missed the mission on that big t
 **ChatGPT** · 2026-09-14T13:32:20.425219-04:00 · active path
 
 <!-- BEGIN_MESSAGE C098-M00507 -->
-You were right about the miss. The first cover letters **over-centered one furnishing-governance story and made a large career look narrow**. I scrapped that narrative and rebuilt all three from the résumé evidence hierarchy.
-
-The governing story is now: **$1B+ CPI analytical-system leadership + 15+ additional remediations + promotion VP→Executive Director + OCC quantitative/regulatory foundation**, with furnishing governance used only where it is a particularly strong supporting example.
-
-### Rebuilt package
-
-[Download the complete rebuilt USAA working-draft package](sandbox:/mnt/data/USAA_Application_Working_Drafts_REBUILT_20260914.zip)
-
-### R0119693 — Data Quality & Assurance Lead
-
-This letter now leads with the **seven-year CPI assignment and the breadth of your Wells Fargo accountability**, including the independent Audit result. The 500+/100M+ furnishing source-of-truth work is explicitly framed as **one part of the broader record**, not the reason you were hired or the defining accomplishment.
-
-[Rebuilt cover letter — PDF](sandbox:/mnt/data/USAA_Application_Drafts_20260914/Data_Quality_Assurance_Lead_R0119693/Andrew_R_Goad_Data_Quality_Assurance_Lead_R0119693_Cover_Letter_DRAFT.pdf) · [Word](sandbox:/mnt/data/USAA_Application_Drafts_20260914/Data_Quality_Assurance_Lead_R0119693/Andrew_R_Goad_Data_Quality_Assurance_Lead_R0119693_Cover_Letter_DRAFT.docx)
-
-I also made your approved résumé correction. **Enterprise Reconciliation Reporting is gone.** It is replaced by:
-
-> **Forensic Data Integrity (Python):** Published a transparent data-fitness prototype for selected column-level screening, hidden-null and format investigation, scoring assumptions, hypothetical cleanup, and technical/executive reporting methods.
-
-The hyperlink now points to `andrew-goad/forensic-data-integrity`.
-
-[Revised R0119693 résumé — PDF](sandbox:/mnt/data/USAA_Application_Drafts_20260914/Data_Quality_Assurance_Lead_R0119693/Andrew_R_Goad_Data_Quality_Assurance_Lead_R0119693_Resume_DRAFT.pdf) · [Word](sandbox:/mnt/data/USAA_Application_Drafts_20260914/Data_Quality_Assurance_Lead_R0119693/Andrew_R_Goad_Data_Quality_Assurance_Lead_R0119693_Resume_DRAFT.docx) · [Updated change log](sandbox:/mnt/data/USAA_Application_Drafts_20260914/Data_Quality_Assurance_Lead_R0119693/Andrew_R_Goad_Data_Quality_Assurance_Lead_R0119693_Resume_Change_Log.md)
-
-Baseline retention remains **91.6%**. The résumé is still two pages and visually clean.
-
-### R0119055 — Senior Decision Science Analyst
-
-This is now built around the combination that actually differentiates you:
-
-**OCC:** 875,516 loans / 2.36M loan-year observations, model-data engineering, DFAST, CECL/lifetime-PD, independent recalculation and validation.
-
-**Wells Fargo:** $1B+ Consumer Auto responsibility, seven years of CPI analytical systems, 15+ additional remediations, ~850,000-account credit-reporting correction, and carrying analytics through executive decisions and implementation.
-
-The portfolio is supporting evidence of current hands-on currency—not the centerpiece.
-
-[Rebuilt cover letter — PDF](sandbox:/mnt/data/USAA_Application_Drafts_20260914/Senior_Decision_Science_Analyst_R0119055/Andrew_R_Goad_Senior_Decision_Science_Analyst_R0119055_Cover_Letter_DRAFT.pdf) · [Word](sandbox:/mnt/data/USAA_Application_Drafts_20260914/Senior_Decision_Science_Analyst_R0119055/Andrew_R_Goad_Senior_Decision_Science_Analyst_R0119055_Cover_Letter_DRAFT.docx)
-
-The closing thesis is now the one I think matters:
-
-> **regulator-side quantitative rigor, bank-side execution accountability, and current hands-on analytical development**
-
-That is much closer to why a USAA hiring manager should care.
-
-### R0119836 — Senior Analyst, Credit Risk Strategy
-
-I removed the defensive paragraph explaining why you are *not* a card-underwriting veteran. That was helping the employer reject you.
-
-This version leads with **12 years in regulated consumer credit**, then establishes CPI and the broader remediation career before using the targeted furnishing strategy as **one concrete example of strategy judgment**.
-
-I deliberately included:
-
-> That was not governance for governance's sake; it was strategy - define the population precisely, quantify the trade-off, choose the treatment, and make it repeatable.
-
-Then OCC risk/modeling evidence and the current CDS campaign demonstrate the analytical bridge into proactive strategy.
-
-[Rebuilt cover letter — PDF](sandbox:/mnt/data/USAA_Application_Drafts_20260914/Senior_Analyst_Credit_Risk_Strategy_R0119836/Andrew_R_Goad_Senior_Analyst_Credit_Risk_Strategy_R0119836_Cover_Letter_DRAFT.pdf) · [Word](sandbox:/mnt/data/USAA_Application_Drafts_20260914/Senior_Analyst_Credit_Risk_Strategy_R0119836/Andrew_R_Goad_Senior_Analyst_Credit_Risk_Strategy_R0119836_Cover_Letter_DRAFT.docx)
-
-### QA
-
-All three rebuilt letters remain **one page**. The revised R0119693 résumé remains **two pages**. I re-rendered and visually inspected all five affected pages after the edits. LinkedIn, GitHub, email, and portfolio hyperlinks remain active; the R0119693 résumé now links to **Forensic Data Integrity** rather than ERR.
-
-I would review these letters as genuinely new drafts rather than revisions of the first set. The first set had the wrong hierarchy; these are built around the career we actually established.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C098-M00507 -->
 
 
@@ -826,7 +424,7 @@ I would review these letters as genuinely new drafts rather than revisions of th
 **Andrew** · 2026-09-14T13:37:48.047000-04:00 · active path
 
 <!-- BEGIN_MESSAGE C098-M00513 -->
-i believe in the handoff package from this chat, we had some cover letter examples and instruction there. did we not. these updated cover letters are still not close.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C098-M00513 -->
 
 
@@ -839,57 +437,7 @@ i believe in the handoff package from this chat, we had some cover letter exampl
 **ChatGPT** · 2026-09-14T13:38:58.063710-04:00 · active path
 
 <!-- BEGIN_MESSAGE C098-M00514 -->
-Yes. You remembered correctly, and the rebuilt USAA letters still did not follow that package closely enough.
-
-The handoff package explicitly says a cover letter is **“a one-page executive narrative, not a second resume.”** It says to open with the **role mandate and highest-level direct fit**, use **two or three proof stories with enough context to understand why the work mattered**, lead with executive impact, mirror the résumé evidence hierarchy, connect the stories into one leadership thesis, and put **context before metrics and architecture**. fileciteturn107file0L21-L43
-
-It also explicitly says the controlled package included a **curated Cover Letter Story Library**, and that this library sits above older tailored letters in the source hierarchy. fileciteturn108file7L657-L669 fileciteturn108file7L694-L703
-
-The gold-standard story archetypes were not generic. They were specifically:
-
-- enterprise decision architecture and Decision Forums;
-- CPI business intelligence and dashboard-data assurance;
-- FCRA action-history source of truth and prevention controls;
-- OCC Auto pricing and loss modeling;
-- CIB process governance and control assurance;
-- portfolio-credit and strategy transition. fileciteturn108file0L36-L43
-
-And we do have prior letters that show the level of narrative depth you are expecting. The strongest enterprise-data example did not merely say “I have governance experience.” It framed the business problem, explained why the existing environment was dangerous, showed the decision tradeoff, then walked through the solution and outcome. For example, the R-524621 letter explains the executive Decision Forum context, the fragmented historical furnishing problem, why a later action could reverse favorable reporting, how the 500+ files / 100M+ actions were standardized, and what that changed operationally. fileciteturn109file0L22-L46
-
-A later version went further and used **CPI as the flagship**, then governance as an extension of that discipline, then SCRA as a second demonstration of judgment under ambiguity. That is much closer to the hierarchy you just corrected me on: CPI and broad remediation leadership first, governance as one important manifestation of a much larger career. fileciteturn109file4L181-L207
-
-So the core failure in the USAA letters is now clear:
-
-**I wrote compressed positioning summaries instead of executive narratives.**
-
-They were too eager to “fit on one page,” too light on why the work mattered, and too quick to jump from role requirement → metric → claim. That is exactly opposite the instruction **“context before metrics and architecture.”**
-
-And for R0119693 specifically, I compounded that by allowing the FCRA governance story to become the career thesis. It should have been one supporting proof story under a larger narrative such as:
-
-> You spent seven years carrying one of Wells Fargo Auto’s most consequential remediation systems from evidence and calculation through customer treatment, reporting, control assurance, Audit, regulatory response, and sustained operation; then applied that same discipline across 15+ additional remediations and enterprise data/control problems.
-
-That is a much richer and more accurate basis for a Data Quality & Assurance Lead letter.
-
-For the three USAA roles, the story hierarchy should be more like this:
-
-**R0119693 — Data Quality & Assurance Lead:**  
-Flagship = CPI analytical-system ownership and assurance over seven years.  
-Second proof = broader 15+ remediation operating model, with FCRA source-of-truth / lineage / UAT as one concrete extension.  
-Leadership thesis = trusted data is not a data-cleaning exercise; it has to survive business use, control review, Audit, regulators, and downstream execution.
-
-**R0119055 — Senior Decision Science Analyst:**  
-Flagship = OCC Auto analytical foundation: model-ready longitudinal data, pricing/risk research, DFAST, CECL, independent validation.  
-Second proof = Wells Fargo CPI/other remediation decisions where analysis had to become operationally usable and withstand scrutiny.  
-Leadership thesis = strong analysis is not just technically sound; it has to be explainable, reproducible, challenged, and usable in a consequential decision.
-
-**R0119836 — Senior Analyst, Credit Risk Strategy:**  
-Flagship = professional Consumer Auto judgment: CPI, targeted treatment logic, furnishing strategy, customer-impact boundaries, Decision Forum challenge.  
-Second proof = OCC risk/pricing/model-data foundation, with CDS/MSBF as current evidence of proactive strategy experimentation.  
-Leadership thesis = the transferable strength is not “I ran a card strategy”; it is disciplined credit judgment about populations, alternatives, risk/reward, treatment, controls, and implementation.
-
-That is also much closer to the strongest prior letters than what I produced.
-
-So yes: **we should scrap the rebuilt USAA cover letters too.** I would not keep editing them incrementally. The next pass should be a true restart using the handoff package and prior gold-standard letters as the structural precedent.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C098-M00514 -->
 
 
@@ -941,59 +489,7 @@ I recovered the six-letter story library, including CPI business-intelligence an
 **ChatGPT** · 2026-09-14T14:00:17.799604-04:00 · active path
 
 <!-- BEGIN_MESSAGE C098-M00526 -->
-## New USAA cover-letter drafts
-
-The three letters have been rewritten from the **actual six-letter Story Library inside your original handoff**, using the later accepted career and portfolio corrections for factual wording. **Your résumés and skills lists are unchanged.**
-
-[**Download all three letters and the review notes**](sandbox:/mnt/data/Andrew_Goad_USAA_Cover_Letters_Restart.zip)
-
-[**Read all three letters together without opening Word or PDF**](sandbox:/mnt/data/USAA_Cover_Letter_Restart/USAA_Cover_Letters_Reading_Copy.md)
-
-| Position | PDF | Editable Word |
-|---|---|---|
-| **Data Quality & Assurance Lead — R0119693** | [Cover letter](sandbox:/mnt/data/USAA_Cover_Letter_Restart/Letters/Andrew_R_Goad_USAA_Data_Quality_Assurance_Lead_Cover_Letter.pdf) | [Word](sandbox:/mnt/data/USAA_Cover_Letter_Restart/Letters/Andrew_R_Goad_USAA_Data_Quality_Assurance_Lead_Cover_Letter.docx) |
-| **Senior Decision Science Analyst — R0119055** | [Cover letter](sandbox:/mnt/data/USAA_Cover_Letter_Restart/Letters/Andrew_R_Goad_USAA_Senior_Decision_Science_Analyst_Cover_Letter.pdf) | [Word](sandbox:/mnt/data/USAA_Cover_Letter_Restart/Letters/Andrew_R_Goad_USAA_Senior_Decision_Science_Analyst_Cover_Letter.docx) |
-| **Senior Analyst, Credit Risk Strategy — R0119836** | [Cover letter](sandbox:/mnt/data/USAA_Cover_Letter_Restart/Letters/Andrew_R_Goad_USAA_Senior_Analyst_Credit_Risk_Strategy_Cover_Letter.pdf) | [Word](sandbox:/mnt/data/USAA_Cover_Letter_Restart/Letters/Andrew_R_Goad_USAA_Senior_Analyst_Credit_Risk_Strategy_Cover_Letter.docx) |
-
-### R0119693: CPI ownership first; furnishing governance as a later application
-
-The opening now establishes the assignment and your seniority immediately:
-
-> For seven years, I designed and owned the analytical systems behind Wells Fargo Auto’s Collateral Protection Insurance (CPI) remediation. During my eight years at the bank, I advanced from Vice President to Executive Director while serving as principal analytical architect for Consumer Auto programs exceeding $1B in exposure and customer impact.
-
-The CPI narrative explains **what had to agree before the bank could act**: insurance evidence, account and payment histories, prior redress, and manual-review decisions. It follows that work into recalculation, reporting, mail-file testing, regulatory responses, and the specifically scoped independent-Audit result. Those are connected responsibilities, rather than a list of impressive nouns. fileciteturn111file0L67-L79
-
-The letter then establishes the broader **15+ remediation record**, mentoring, and review support. Only after that does it tell the furnishing story: the conflicting-action risk, fragmented history, source reconstruction, and subsequent prevention controls. It does not make that later assignment the reason you were hired or the definition of your Wells Fargo career. fileciteturn111file0L80-L108
-
-### R0119055: the research question, your contribution, and the business use
-
-The OCC paragraph now starts with an actual analytical question:
-
-> At the OCC, economists were examining whether longer Auto loans carried additional delinquency risk and whether customer pricing reflected it.
-
-It explains your longitudinal-panel construction, event and exit definitions, pricing inputs, and QA before describing the Journal finding. The distinction between your substantial technical ownership and the economist-led analyses remains intact. fileciteturn111file0L129-L151
-
-The second developed example is CPI: **turning identified customer impact into an executable remedy**, including the approximately 850,000-account reporting correction and the evidence needed to investigate individual customer paths. Decision Forums then connect the analysis to recommendations and implementation.
-
-The closing uses **one current portfolio example—MSBF’s cohort-to-merchant Power BI experience**—rather than listing every project or statistical method.
-
-### R0119836: professional customer-treatment judgment, followed by current strategy development
-
-The first half establishes CPI, the wider remediation portfolio, and your responsibility for resolving evidence, choosing treatment, presenting recommendations, and maintaining alignment through execution.
-
-The second half develops the **CDS-to-MSBF strategy progression**. CDS supplies configurable policy testing and the 39 × 50,000 campaign. Its synthetic-foundation changes remain distinct from campaign results. MSBF then supplies your challenge of prematurely terminating assessments, the adapted counteroffer methodology, the properly classified review/authorization results, and the application that explains individual decisions.
-
-**The targeted furnishing-cost example no longer carries this letter.** Nor does the letter interrupt its case with an unsolicited argument against your candidacy. The professional and synthetic-portfolio evidence are separately identified throughout.
-
-## Review and production
-
-[**Source precedents and substantive changes**](sandbox:/mnt/data/USAA_Cover_Letter_Restart/Review/Restart_Basis_and_Changes.md)
-
-The review package includes literal comparisons with the rejected rebuilt letters. Older examples were used for their narrative structure—not to revive superseded OCC claims or the incorrect “20-million-account correction” wording.
-
-All three letters are **one page**, with consistent **10.5-point Arial body text**. Each carries the exact corresponding résumé header, including the LinkedIn and GitHub links. I rendered and inspected all three pages and verified Word/PDF body-text and hyperlink agreement.
-
-**These are new working drafts for your approval.** The earlier letter files remain preserved, but this set replaces their wording; no résumé or skills-list changes were made.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C098-M00526 -->
 
 
@@ -1019,7 +515,7 @@ prepare a handoff to a new resume and career strategy part 2 chat.
 **ChatGPT** · 2026-09-14T18:35:42.626924-04:00 · active path
 
 <!-- BEGIN_MESSAGE C098-M00544 -->
-I’ll build a self-contained Part 2 handoff separating governing baselines from drafts and historical evidence, including title controls, USAA materials, portfolio evidence, audits, and cover-letter precedents.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C098-M00544 -->
 
 
@@ -1045,55 +541,7 @@ The latest files and approvals are reconciled, including the six-letter Story Li
 **ChatGPT** · 2026-09-14T18:56:46.974652-04:00 · active path
 
 <!-- BEGIN_MESSAGE C098-M00552 -->
-## Part 2 handoff is ready
-
-[**Download the complete Résumé & Career Strategy Part 2 handoff — approximately 75 MB**](sandbox:/mnt/data/Andrew_Goad_Resume_Career_Part2_Handoff.zip)
-
-[**Read the career continuity brief**](sandbox:/mnt/data/Andrew_Goad_Resume_Career_Part2_Handoff/02_CAREER_CONTINUITY_BRIEF.md) · [**Full new-chat launch prompt**](sandbox:/mnt/data/Andrew_Goad_Resume_Career_Part2_Handoff/01_PART2_LAUNCH_PROMPT.md) · [Package start guide](sandbox:/mnt/data/Andrew_Goad_Resume_Career_Part2_Handoff/00_START_HERE.md)
-
-### What the new chat will receive
-
-| Area | Included material |
-|---|---|
-| **Current résumé family** | All three September 14 title-standard baseline Word/PDF pairs, the synchronized private career brief, and the accepted MSBF positioning supplement |
-| **Latest USAA applications** | All three tailored résumés, the **true-restart cover letters with the title clarification**, Top 50 skills lists, and baseline-to-tailored change logs |
-| **Cover-letter precedents** | The **actual six-letter Story Library**, its instructions, and the specific lessons from the rejected USAA attempts—not merely references to those materials |
-| **Portfolio evidence** | All eight current integration records and narratives, original handoffs, full MSBF briefing, preserved claim inventory, capability matrix, and source archives |
-| **OCC controls** | Eleven evidence cards, project-specific method records, technical interview/prepayment guidance, and the two distinct publication sources |
-| **Authority and history** | Independent baseline acceptance, the subsequent owner-authorized title update, exact artifact identities, and preserved historical comparison files |
-| **Career-search continuity** | USAA, Wells Fargo, Upstart and Accenture status; location preferences; networking context; LinkedIn approvals; README review; and public-writing preferences |
-
-## The important distinctions are explicit
-
-**The September 14 title-standard files govern.** They are owner-authorized successors of the independently accepted family—not another unresolved audit candidate. The handoff preserves that distinction without claiming the auditor reviewed the newer hashes. fileciteturn113file1L85-L97
-
-**The USAA letters remain working drafts.** The new chat is directed to use the latest true-restart versions, not either rejected set. Your R0119693 résumé approval and the completed **Forensic Data Integrity substitution** are recorded separately from approval of the letters or authorization to submit.
-
-**CPI and your broader remediation leadership remain central.** The continuity brief explicitly prevents the furnishing-governance assignment from becoming your entire career story or an invented explanation of why you were hired.
-
-**The portfolio’s product-level substance is preserved.** MSBF’s Power BI application and P03, CDS’s configurability and executed campaign, SSF’s complete statistical workflow, Metro 2’s customizable treatment testing, and the supporting tools each retain their distinct purpose.
-
-One small outstanding item is flagged: the previously approved LinkedIn About predates the title standard. A direct title substitution would take it from **2,592 to 2,618 characters**, so a minimal shortening is needed before reuse. I preserved the approved text rather than silently changing it.
-
-## Start the new chat with this
-
-Upload the ZIP and paste:
-
-> **Continue my Résumé and Career Strategy work as Part 2.**
->
-> Read the attached handoff’s `00_START_HERE.md`, `02_CAREER_CONTINUITY_BRIEF.md`, `03_STATE_AND_AUTHORITY.json`, and `04_ACTIVE_ARTIFACT_INDEX.md`, followed by the current private career brief and Wells Fargo title-wording control.
->
-> The September 14 owner-authorized title-standard successors are my governing résumé baselines. Preserve the accepted career facts, portfolio interpretation, source hierarchy, and minimal-tailoring rule.
->
-> The latest USAA cover letters are the true-restart versions with the title update and remain working drafts. Before further cover-letter work, read the actual included Story Library and appropriate complete examples. Do not revive either rejected letter set or reduce my career to the furnishing-governance assignment.
->
-> This first step is ingestion only. Confirm the governing files, current approval state, and pending work. Do not begin another rewrite, audit, application, or publication until I provide the next instruction.
-
-### Transfer verification
-
-The package passed clean-extraction verification, including exact copies of the **22 current Word/PDF artifacts**, the preserved source records, and the original title-update checks. No résumé, letter, skills list, or approved source document was edited during this handoff.
-
-[Verification results](sandbox:/mnt/data/Andrew_Goad_Resume_Career_Part2_Handoff_Clean_Verification.json) · [Archive validation](sandbox:/mnt/data/Andrew_Goad_Resume_Career_Part2_Handoff_Archive_Validation.json) · [SHA-256 sidecar](sandbox:/mnt/data/Andrew_Goad_Resume_Career_Part2_Handoff.zip.sha256)
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C098-M00552 -->
 
 

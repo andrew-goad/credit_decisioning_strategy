@@ -20,7 +20,7 @@ Internal reasoning and recap records are not published. No missing response, ima
 
 ## Text fidelity
 
-Each JSONL record includes the original text SHA-256 and public text SHA-256. Public text preserves original wording except for deterministic email, telephone, local-user-directory and credential removal. Redaction markers stay visible and a category/count ledger identifies every affected canonical message. These edits do not change the presentation's quoted text. Markdown source bodies are delimited by BEGIN_MESSAGE / END_MESSAGE comments. HTML is a reading view rendered from the same public text with raw HTML disabled.
+The JSONL records store a SHA-256 for each public message body. An original-text digest is withheld for messages changed in the employment-material review. The scope inventory gives counts for excluded conversations and omits their titles. Contact and local-directory redactions remain visible. The project archive also omits private job postings, application correspondence and associated attachment names. Message references, roles and dates remain available so readers can follow the surrounding project work. The category/count ledger records these changes. Markdown marks each body with BEGIN_MESSAGE and END_MESSAGE comments. HTML provides a reading view of the public text.
 
 Markdown adds speaker labels, chronology, attachment notes and navigation outside message bodies. The HTML reader uses black human prompts and white assistant responses. It is a view of the exported text, not an additional source.
 

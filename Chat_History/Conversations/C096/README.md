@@ -1,10 +1,10 @@
-# Job Alignment & Application Triage
+# Selected project references from a mixed conversation
 
 [Archive home](../../README.md) · [Message-by-message reading index](MESSAGE_INDEX.md) · [Machine-readable text](../../Machine_Readable/C096.jsonl)
 
 | Field | Value |
 |---|---|
-| Original title | Job Alignment & Application Triage |
+| Original title | Selected project references from a mixed conversation |
 | Conversation reference | C096 |
 | Created / updated | 2026-08-15T23:02:17.634845-04:00 / 2026-08-15T23:08:32.552447-04:00 |
 | Scope | CDS-related exchanges from a mixed-purpose conversation |

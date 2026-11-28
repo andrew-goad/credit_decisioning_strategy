@@ -189,7 +189,7 @@ ingest 4 of 7: (note on all of these ingestions - do not emphasize AI generated 
 <!-- END_MESSAGE C098-M00157 -->
 
 
-**Attachments in export:** `Enterprise_Reconciliation_Resume_Chat_Prompt_20260910(1).txt`, `Enterprise_Reconciliation_Career_Evidence_Handoff_20260910(1).md`, `Pasted markdown(20260910-194905).md`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
+**Attachments in export:** `[Private attachment name omitted]`, `Enterprise_Reconciliation_Career_Evidence_Handoff_20260910(1).md`, `Pasted markdown(20260910-194905).md`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
 
 ---
 
@@ -389,7 +389,7 @@ ingest 5 of 7:
 <!-- END_MESSAGE C098-M00164 -->
 
 
-**Attachments in export:** `Pasted markdown(20260910-203002).md`, `Metro2_Central_Resume_Chat_Prompt(1).txt`, `Metro2_Remediation_Career_Evidence_Handoff_Andrew_Goad(1).md`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
+**Attachments in export:** `Pasted markdown(20260910-203002).md`, `[Private attachment name omitted]`, `Metro2_Remediation_Career_Evidence_Handoff_Andrew_Goad(1).md`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
 
 ---
 
@@ -840,7 +840,7 @@ credit decisioning (CDS ; Ingestion #1) feedback:
 <!-- END_MESSAGE C098-M00184 -->
 
 
-**Attachments in export:** `Pasted markdown(20260910-220219).md`, `CDS_Resume_Chat_Ingestion_Feedback_R1_20260910(1).md`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
+**Attachments in export:** `Pasted markdown(20260910-220219).md`, `[Private attachment name omitted]`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
 
 ---
 
@@ -1548,124 +1548,7 @@ I’ll apply the Metro 2 refinements to the current eight-project records while 
 **ChatGPT** · 2026-09-10T19:19:21.924770-04:00 · active path
 
 <!-- BEGIN_MESSAGE C098-M00242 -->
-# METRO2 Feedback Incorporated
-
-**The core assessment, narrow primary-proof assignment, and role-specific featured-project candidacy remain intact.** I applied the refinements to the **current eight-project inventory**, preserving the completed CDS, SSF, FDI, and ERR corrections. The feedback confirms that the ingestion retained the important remediation distinctions; the changes make its reusable terminology and classifications equally precise. fileciteturn31file0L3-L13
-
-No résumé, accepted private career source, original handoff, or repository implementation was edited. Full portfolio reconciliation, final rankings, and résumé allocation remain outside this step.
-
-## 1. The explanation grain is now account/tradeline—not application
-
-Metro 2’s capability is now labeled:
-
-> **Account-/tradeline-level remediation explanation**
-
-The records distinguish **account-/tradeline-level treatment decisions** from **month-level reporting history and transformations**. The corrected label appears in the integration record, reusable ingestion narrative, structured capability metadata, and the matrix’s Metro 2 explanation cell.
-
-**CDS and MSBF retain their genuine application-level terminology.** This was a project-specific correction, not a global word replacement. The original wording risked importing an origination-project unit of analysis into a furnishing/remediation project. fileciteturn31file0L37-L51
-
-## 2. Broad matrix categories now display their narrower Metro 2 meaning
-
-The governing extraction rule is now explicit:
-
-> **A broad matrix rating does not authorize every skill named in the category. The project-specific supported scope must govern the generated claim.** fileciteturn31file0L68-L74
-
-The four potentially overbroad categories now carry the following distinctions:
-
-| Broad comparison category | Metro 2 capability eligible for wording | What it must not become |
-|---|---|---|
-| **Model validation / challenge** | Deterministic rule inspection and specific input-check design | Statistical model validation, completed independent validation, or an established historical personal challenge sequence |
-| **Scenario comparison and analytical decision support** | Rule-based remediation treatment strategy | Mathematical optimization or an economically optimized treatment policy |
-| **Scenario / stress analysis** | Synthetic behavioral edge-case and impact-window design | A retained stress-testing campaign or measured sensitivity comparison |
-| **Interpreting review-volume versus treatment tradeoffs** | Explaining why cleanup and unresolved review can coexist | Quantified review-volume tradeoffs, staffing optimization, or operational productivity |
-
-These distinctions follow the feedback’s requested scope. fileciteturn31file0L53-L66
-
-They are **not buried only in an explanatory paragraph**. The five relevant Metro 2 matrix cells—including account/tradeline explanation—now show a short scope qualifier at the point of display. The JSON also stores supported scope, artifact evidence, runtime assurance, personal-attribution boundary, and prohibited inferences separately.
-
-**All 39 existing matrix rows and all pre-existing project priority ratings remain unchanged.** The refinement controls what a rating authorizes us to say; it does not upgrade or downgrade unrelated projects.
-
-## 3. The financial-impact versus credit-impact distinction is more prominent
-
-The following sentence now appears near the hiring-manager proposition and in the structured evidence record:
-
-> **The framework separates the end of a financial-impact period from evidence that credit-reporting impact has resolved, then evaluates what correction and further review the available history supports.**
-
-This supplies the business context for the cure/deletion distinction. It explains why a financial or administrative endpoint should not automatically terminate the reporting-impact analysis.
-
-The accompanying control keeps this separate from **causal harm attribution, calculating financial redress, or implementing approved furnishing policy**. Those are not new accomplishments introduced by the sentence. fileciteturn31file0L76-L88
-
-The professional story therefore has a clearer sequence:
-
-**Financial-impact period → original subsequent performance → supported reporting treatment → any unresolved review**
-
-That context reinforces the existing insight that a cleaner reporting output cannot establish improved borrower behavior.
-
-## 4. Role relevance no longer sits beneath an implied permanent hierarchy
-
-The heading **“The distinction from the stronger existing projects”** has been replaced with:
-
-> **Distinct contribution relative to other portfolio projects**
-
-The selection controls now explicitly separate **system breadth**, **assurance maturity**, and **relevance to the target role**.
-
-Metro 2 remains the primary portfolio example for the narrow **credit-reporting cure/recovery treatment** capability. A directly relevant furnishing or remediation vacancy can justify featured placement even when another project is broader or has more retained execution evidence. For a general predictive-modeling vacancy, Metro 2 remains supporting domain and engineering evidence. fileciteturn31file0L90-L100
-
-**The absence of an achievement metric is not a reason by itself to reduce its prominence.** Here, the discriminating decision structure is the accomplishment being presented—not a manufactured avoided-deletion count. fileciteturn31file0L100-L102
-
-No permanent slot or final project order has been assigned.
-
-## 5. Candidate wording received the single requested precision change
-
-**Metro 2 Credit-Reporting Remediation Sandbox — Independent Portfolio**  
-*PostgreSQL | Deterministic synthetic data | Non-production*
-
-- Developed and published a PostgreSQL credit-reporting remediation sandbox with recovery-aware deletion rules and impact-window cleanup, distinguishing sustained cure from **post-derogatory payment-performance evidence**.
-- Preserved original account-month history for cure assessment and paired reporting corrections with before-and-after detail and review reasons, keeping evidence of borrower behavior separate from corrected output.
-
-Only **“subsequent payment-performance evidence” → “post-derogatory payment-performance evidence”** changed in the two-bullet candidate. The second bullet is unchanged. This is the feedback’s recommended retained treatment. fileciteturn31file0L114-L122
-
-**“Developed and published” remains.** Accountable project ownership does not require asserting sole manual authorship, and missing original process detail is not a reason to reduce the wording to “a repository contains.” The stronger historical discovery-and-redesign story remains conditional on its actual personal sequence. fileciteturn31file0L29-L33
-
-The documentation/governance reserve is now explicitly **nondefault**, rather than an automatic third bullet. For a closely matched role, the financial-impact versus credit-impact distinction is the better candidate for any additional space. fileciteturn31file0L124-L124
-
-## 6. Reusable formatting and preservation checks are complete
-
-I recovered the actual original pasted ingestion narrative from the Library and created a separate corrected reusable copy. Its **three collapsed table headers** are repaired, along with the requested terminology and neutral comparison heading. The original Library resource remains unchanged.
-
-Joined words in Metro 2’s central interpretation fields and matrix rationales—such as `Inputchecks`, `impactwindow`, and `reviewreason`—have also been corrected. Original imported source text and claim rows were preserved verbatim. These are editorial repairs, not a new source review or acceptance cycle. fileciteturn31file0L105-L108
-
-| Preservation control | Result |
-|---|---:|
-| Projects and complete claim objects retained | **8 projects / 249 unchanged claims** |
-| Metro 2 numbered records | **16 metric/configuration records + 9 visual controls, unchanged** |
-| Original Metro 2 handoff sections and source appendix | **13 sections plus appendix preserved and source-matched** |
-| Imported capability / contribution / technology / role rows | **34 / 9 / 12 / 6 unchanged** |
-| Original Metro 2 source-reference entries | **10 unchanged** |
-| Other complete project records, including the four completed feedback updates | **7 of 7 unchanged** |
-| Interview-story objects | **17 of 17 unchanged** |
-| Matrix rows and existing priority ratings | **39 rows; all ratings preserved** |
-| Current résumé/private-reference DOCX/PDF files | **10 of 10 byte-identical during this correction** |
-
-The local checks passed **51 of 51**. A clean archive extraction reproduced all four updated working files byte-for-byte and passed **47 portable checks**. The four additional local checks cover the mounted protected-file groups.
-
-These are **record-fidelity, wording-scope, formatting, preservation, and reproduction checks**—not PostgreSQL execution, independent software acceptance, standards approval, or verification of the dashboard’s populations. The configured-scale exclusions, inspection-query distinction, unresolved clear-to-null contract, and operational boundaries remain intact.
-
-## Updated working files
-
-[Download the complete METRO2 feedback update package](sandbox:/mnt/data/METRO2_Ingestion_Feedback_Update_R1_20260910.zip)
-
-[Open the updated METRO2 integration record](sandbox:/mnt/data/Portfolio_Career_Evidence_Integration/METRO2_Integration_Record.md)
-
-[Download the updated eight-project evidence inventory](sandbox:/mnt/data/Portfolio_Career_Evidence_Integration/Portfolio_Career_Evidence_Inventory.json)
-
-[Open the updated provisional capability matrix](sandbox:/mnt/data/Portfolio_Career_Evidence_Integration/Cross_Portfolio_Capability_Matrix.md)
-
-[Open the correction change log and reproduction instructions](sandbox:/mnt/data/Portfolio_Career_Evidence_Integration/METRO2_Feedback_Correction_R1_20260910/METRO2_Feedback_Change_Log.md)
-
-[Open the repaired reusable ingestion narrative](sandbox:/mnt/data/Portfolio_Career_Evidence_Integration/METRO2_Ingestion_Narrative_Reusable.md)
-
-**METRO2 feedback is incorporated. Its remediation judgment remains prominent, its account/tradeline grain is explicit, and its matrix ratings can no longer stand alone as permission to claim adjacent methods or outcomes. All seven ingestions remain complete; final portfolio reconciliation and résumé production have not begun.**
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C098-M00242 -->
 
 

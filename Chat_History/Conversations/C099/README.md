@@ -1,10 +1,10 @@
-# Independent Résumé & Job Alignment Audit
+# Selected project references from a mixed conversation
 
 [Archive home](../../README.md) · [Message-by-message reading index](MESSAGE_INDEX.md) · [Machine-readable text](../../Machine_Readable/C099.jsonl)
 
 | Field | Value |
 |---|---|
-| Original title | Independent Résumé & Job Alignment Audit |
+| Original title | Selected project references from a mixed conversation |
 | Conversation reference | C099 |
 | Created / updated | 2026-08-15T23:55:53.153987-04:00 / 2026-10-17T06:34:23.849244-04:00 |
 | Scope | CDS-related exchanges from a mixed-purpose conversation |

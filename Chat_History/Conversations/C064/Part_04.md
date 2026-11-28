@@ -2533,7 +2533,7 @@ I updated the two-page commercial resume and produced matching Word and PDF vers
 **Andrew** · 2026-07-20T13:36:08.065000-04:00 · active path
 
 <!-- BEGIN_MESSAGE C064-M00171 -->
-thanks, now let's create an updated tailored resume / cover letter for R-553282 - Senior Lead Data Product Management Consultant.  I provided details on this job listing in another chat. Please let me know if you need those details again.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C064-M00171 -->
 
 

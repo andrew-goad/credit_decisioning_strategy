@@ -1,5 +1,7 @@
 # Credit Decisioning Strategy — Chat History
 
+Personal application materials are omitted from mixed conversations. Message references and chronology are preserved. The [provenance record](FORMAT_AND_PROVENANCE.md) explains these omissions.
+
 **Andrew R. Goad · Development, review, QA and portfolio evidence**
 
 This archive lets a reader follow how CDS was designed, challenged, implemented and explained. The companion case study, [**When the Chat Ends, the Work Continues**](https://github.com/andrew-goad/andrew-goad/tree/main/When_the_Chat_Ends_the_Work_Continues), is one guided path through the larger record.
@@ -14,6 +16,7 @@ This archive lets a reader follow how CDS was designed, challenged, implemented 
 | The AI handoff and all 13 response audits | [Handoff reading guide](HANDOFF_READING_GUIDE.md) |
 | Module 1 build knowledge | [Module 1 build](Conversations/C034/README.md) |
 | Requirements and validation history | [BRD and validation](Conversations/C037/README.md) |
+| Selected AI-assisted decisions and supporting records | [Decision notes](../AI_COLLABORATION.md) |
 | Module 2 construction | [Module 2 build](Conversations/C038/README.md) |
 | Campaign QA and expansion | [Campaign continuation](Conversations/C040/README.md) |
 | Power BI reporting | [Reporting build](Conversations/C064/README.md) |
@@ -51,10 +54,10 @@ These links include CDS passages with their full human turns and replies. They d
 - [C072 — PostgreSQL M1.14 Execution](Conversations/C072/README.md) · 32 selected messages
 - [C080 — Branch · Merchant POS Lending Simulator](Conversations/C080/README.md) · 8 selected messages
 - [C095 — MSBF - LinkedIn & GitHub Marketing Campaign](Conversations/C095/README.md) · 5 selected messages
-- [C096 — Job Alignment & Application Triage](Conversations/C096/README.md) · 4 selected messages
-- [C097 — Interview Prep - Wells Fargo R-558635 Senior Lead Analytics Consultant - Auto Pricing](Conversations/C097/README.md) · 12 selected messages
+- [C096 — Selected project references from a mixed conversation](Conversations/C096/README.md) · 4 selected messages
+- [C097 — Selected project references from a mixed conversation](Conversations/C097/README.md) · 12 selected messages
 - [C098 — Resume and Career Strategy](Conversations/C098/README.md) · 107 selected messages
-- [C099 — Independent Résumé & Job Alignment Audit](Conversations/C099/README.md) · 31 selected messages
+- [C099 — Selected project references from a mixed conversation](Conversations/C099/README.md) · 31 selected messages
 - [C100 — Branch · PostgreSQL M1.14 Execution](Conversations/C100/README.md) · 32 selected messages
 - [C106 — Interpret MSBF Portfolio Suggestion](Conversations/C106/README.md) · 2 selected messages
 - [C109 — MSBF - Power BI Executive Portfolio Intelligence Part 2](Conversations/C109/README.md) · 2 selected messages

@@ -647,11 +647,11 @@ The repositories are designed to demonstrate transferable methodology, enterpris
 **Andrew** · 2026-07-17T18:19:21.625000-04:00 · active path
 
 <!-- BEGIN_MESSAGE C063-M01020 -->
-I have an hr screening interview for Senior Lead Data Product Management Consultant R-553282 on Monday at 3pm est. Not now, later I'd like to create an updated, tailored resume and cover letter for this position to share with the recruiter.  I know the BI elements are not a match. First I'd like to work on a project to connect some of my GitHub projects. Maybe do some reconciliation against my Credit Strategy data or run the data scorecard logic etc and then create a Power Bi dashboard that showcases things that would matter to this role. I will need help doing this and doing it in a way that elevates and is what they are looking for. Ideas on how I could do this efficiently and not something that is basic?
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C063-M01020 -->
 
 
-**Attachments in export:** `96.png`, `97.png`, `98.png`, `99.png`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
+**Attachments in export:** `[Private attachment name omitted]`, `[Private attachment name omitted]`, `[Private attachment name omitted]`, `[Private attachment name omitted]`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
 
 ---
 
@@ -3188,7 +3188,7 @@ Do not begin with a broad dashboard essay. Do not jump directly into visual desi
 **Andrew** · 2026-07-20T14:46:07.225000-04:00 · active path
 
 <!-- BEGIN_MESSAGE C063-M01214 -->
-draft cover letter for the R-553282 role.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C063-M01214 -->
 
 
@@ -3201,30 +3201,7 @@ draft cover letter for the R-553282 role.
 **ChatGPT** · 2026-07-20T14:51:22.240378-04:00 · active path
 
 <!-- BEGIN_MESSAGE C063-M01221 -->
-**Andrew R. Goad**  
-Lexington, South Carolina  
-[phone omitted] | [email omitted]  
-linkedin.com/in/andrewrgoad | github.com/andrew-goad  
-
-**Re: Senior Lead Data Product Management Consultant, R-553282**
-
-Dear Hiring Manager,
-
-I am pleased to apply for the Senior Lead Data Product Management Consultant position. During eight years at Wells Fargo, I was promoted from Vice President to Executive Director while serving as principal analytical architect for Consumer Auto programs exceeding $1 billion in exposure and customer impact. Although my formal titles were in analytics, much of my work followed the data-product lifecycle: translating complex business and control requirements into target-state capabilities, prioritizing enhancements, coordinating technical delivery, leading UAT and release readiness, governing recurring production, resolving escalations, and communicating product value, risk, and performance to senior stakeholders.
-
-I designed and sustained analytical capabilities that operated as governed products rather than one-time deliverables. These included CPI proof-of-insurance intake and Direct and Indirect Auto recalculation tools, reusable credit-furnishing Common Code, execution Standard Data Format transformation and Teradata archival processes, and standardized tax-reporting solutions. Each capability required defined requirements, controlled inputs, testing, documentation, run procedures, Job Aids, training, change management, operational support, and clear ownership across business and technology teams. My CPI solutions remained in recurring production from 2018 through 2025, supporting executive reporting, complaints, Audit, regulatory requests, and formal end-user-computing controls. An independent Audit comparison found 100% alignment between the proof-of-insurance evidence I retained and corresponding third-party vendor data.
-
-I also led the operating routines surrounding complex analytical products. I authored and presented Decision Forum materials that framed issues, facts, risks, dependencies, options, and recommendations for leadership. I partnered across Technology, Legal, Compliance, Risk, Credit Bureau Management, Execution, IT&V, Audit, and business teams to ensure approved decisions became implementable and traceable solutions. From summer 2024 onward, I represented Consumer Auto Finance in daily IT&V escalation meetings, coordinating evidence, ownership, issue resolution, and follow-through. Across more than 15 remediations—and as an adviser or peer reviewer on more than 10 additional credit-reporting efforts—I developed reusable requirements, governance controls, documentation standards, and user-enablement practices that improved consistency and reduced dependence on individual subject-matter experts.
-
-My experience also includes professional Tableau development at the Office of the Comptroller of the Currency, where I translated credit-risk modeling and supervisory analysis into leadership reporting, and review of third-party probability-of-default vendor contracts and data fitness. At the U.S. Census Bureau, I architected dashboard and validation products, led a six-analyst nightly production operation, and created automated management narratives that focused users on the highest-priority data issues.
-
-Most recently, I extended my public credit-decisioning simulator with a completed Power BI release-validation product. Using Power Query, relational semantic modeling, and DAX, I integrated PostgreSQL-generated V1.0 and V2.0 outputs with independent SAS reconciliation evidence, preserved a complete 50,000-application denominator, and connected executive release conclusions to variable- and application-level change attribution. The project complements my professional Tableau experience and demonstrates current hands-on Power BI delivery, governed KPI design, source-to-report traceability, and user-centered executive and analyst experiences.
-
-I would bring Wells Fargo institutional knowledge, Executive Director-level leadership, analytical-product architecture, release and validation discipline, and the ability to bridge business, engineering, analytics, and control stakeholders. I am prepared to meet the Charlotte hybrid schedule and would welcome the opportunity to help shape BI product strategy, strengthen release and governance routines, and expand the value and adoption of Wells Fargo’s enterprise analytics capabilities.
-
-Sincerely,
-
-**Andrew R. Goad**
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C063-M01221 -->
 
 
@@ -3304,26 +3281,7 @@ Thanks. Craft a response to Rikin with the three page resume attached.
 **ChatGPT** · 2026-07-21T14:43:08.674233-04:00 · active path
 
 <!-- BEGIN_MESSAGE C063-M01327 -->
-**Subject:** Re: Analytics Model Development Lead — EXL
-
-Hi Rikin,
-
-Thank you for reaching out. The Analytics Model Development Lead opportunity appears closely aligned with my background in consumer credit analytics, predictive modeling, model validation, and risk management within regulated financial institutions.
-
-At the OCC, I developed and tested Cox proportional hazards and discrete-time survival/logistic frameworks using longitudinal credit-bureau data, supported CECL and life-of-loan PD analysis, and performed independent recalculation, sensitivity testing, and model-validation support. At Wells Fargo, I applied that analytical and model-risk discipline to enterprise decision systems, data governance, monitoring, and executive decision support. My public portfolio also demonstrates current hands-on work in Python, SAS, SQL/PostgreSQL, survival modeling, credit decisioning simulation, and governed release validation.
-
-I have attached a detailed three-page résumé tailored to the opportunity. Charlotte would be my preferred location, and I am prepared to meet the three-day onsite expectation.
-
-I would be glad to schedule a call to learn more about the client environment, the balance between hands-on model development and client leadership, and the expectations for model deployment and ongoing performance monitoring.
-
-Best regards,  
-Andrew Goad  
-[phone omitted]  
-[email omitted]  
-linkedin.com/in/andrewrgoad  
-github.com/andrew-goad
-
-**Attachment:** `Andrew_R_Goad_Analytics_Model_Development_Lead_Resume_EXL_3_Page.pdf`
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C063-M01327 -->
 
 
@@ -3336,11 +3294,11 @@ github.com/andrew-goad
 **Andrew** · 2026-07-22T07:42:10.060000-04:00 · active path
 
 <!-- BEGIN_MESSAGE C063-M01468 -->
-evaluate alignment and if tier 1+, draft cover letter (PDF), tailored 2 page resume (PDF), and top 60 workday skills.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C063-M01468 -->
 
 
-**Attachments in export:** `Senior Data Analyst.pdf`, `VP, Portfolio Credit – Home & Auto.pdf`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
+**Attachments in export:** `[Private attachment name omitted]`, `[Private attachment name omitted]`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
 
 ---
 
@@ -3351,84 +3309,7 @@ evaluate alignment and if tier 1+, draft cover letter (PDF), tailored 2 page res
 **ChatGPT** · 2026-07-22T08:01:57.202749-04:00 · active path
 
 <!-- BEGIN_MESSAGE C063-M01478 -->
-## Alignment assessment
-
-| Role | Alignment | Decision |
-|---|---:|---|
-| **VP, Portfolio Credit - Home & Auto, Synchrony, Job ID 2602103** | **Tier 1+ - 9.2/10** | Tailored application package created |
-| **Senior Data Analyst, Optum/UHG, Requisition 2370914** | **Tier 2 - 6.4/10** | No tailored package created |
-
-### VP, Portfolio Credit - Home & Auto: Tier 1+
-
-This is a strong near-direct match to your 12 years of credit-risk analytics and portfolio analysis: four years at the OCC and eight years in Wells Fargo Consumer Auto. The role requires consumer-credit strategy, portfolio monitoring, risk appetite, credit-policy leadership, large-scale SAS/Python analysis, champion/challenger learning, executive and client presentations, effective challenge, and cross-functional leadership. Those requirements connect directly to your Auto portfolio work, Decision Forum leadership, credit-furnishing strategy, OCC portfolio-risk modeling, and current decision-systems portfolio. fileciteturn115file1
-
-Your strongest differentiators are:
-
-- Eight years within Wells Fargo Consumer Auto, with promotion from Vice President to Executive Director.
-- Direct portfolio analysis across CPI, SCRA, disaster relief, COVID deferrals, and credit-reporting matters.
-- Strategy comparison and effective challenge that preserved favorable reporting and saved approximately $60K per submission.
-- Enterprise governance across 500+ submissions and more than 100M account-month actions.
-- OCC analysis of delinquency, default, prepayment, loan terms, pricing, CECL, and stress scenarios.
-- Hands-on SAS, SQL, Python, Tableau, and Power BI.
-- A public credit-decisioning simulator demonstrating risk appetite, policy controls, champion/challenger comparison, affordability, exposure, PD/LGD/Expected Loss, and strategy-frontier analysis.
-
-The principal interview gaps are direct ownership of a retailer-sponsored portfolio P&L, formal deal-renewal authority, and fraud-strategy ownership. Your people leadership has primarily been operational, technical, and matrix-based rather than formal performance-management responsibility. The résumé and cover letter do not overstate those areas.
-
-One point to clarify during screening: despite the **Home & Auto** title, the posting describes responsibility for an Oil & Gas portfolio and several Car Care clients generating approximately $1.8B in annual credit sales. fileciteturn115file1
-
-### Senior Data Analyst: Tier 2
-
-You align strongly with the data-mapping, validation, requirements translation, issue resolution, client education, process documentation, reporting readiness, and cross-team coordination portions of the position. However, the role specifically calls for Azure Databricks experience and includes healthcare-specific data intake, DUR/De-ID submissions, SFTP ownership, and production support responsibilities that are not established in your background. It is also materially below your current seniority and leadership scope. fileciteturn115file0
-
-Because those are central rather than peripheral requirements, I did not create a résumé or cover letter for this role.
-
-## VP Portfolio Credit application package
-
-The résumé is exactly two pages, and the cover letter is exactly one page. Both PDFs were rendered and visually reviewed for pagination, spacing, clipping, and text integrity.
-
-- [Download the tailored two-page résumé](sandbox:/mnt/data/Andrew_R_Goad_VP_Portfolio_Credit_Home_Auto_Resume_2602103.pdf)
-- [Download the matching one-page cover letter](sandbox:/mnt/data/Andrew_R_Goad_VP_Portfolio_Credit_Home_Auto_Cover_Letter_2602103.pdf)
-
-The package foregrounds:
-
-- Portfolio credit strategy and risk appetite
-- Consumer Auto and credit-policy leadership
-- Direct portfolio customer-impact analysis
-- Delinquency, default, prepayment, pricing, PD, LGD, and Expected Loss
-- Champion/challenger and strategy comparison
-- Portfolio monitoring and executive decision support
-- Client- and leadership-facing communication
-- SAS, Python, SQL, Tableau, and Power BI
-- Change leadership, mentoring, and effective challenge
-
-## Top 60 Workday skills for the VP role
-
-Use the closest available Workday label. The skills are ordered by relevance to the posting and strength of supporting evidence.
-
-| # | Skill | # | Skill | # | Skill |
-|---:|---|---:|---|---:|---|
-| 1 | Portfolio Credit Management | 21 | Credit Risk Modeling | 41 | SQL |
-| 2 | Consumer Credit Risk | 22 | Pricing Strategy | 42 | Power BI |
-| 3 | Auto Finance | 23 | Risk-Based Pricing | 43 | Tableau |
-| 4 | Credit Risk Analytics | 24 | Loan Structure Analysis | 44 | Data Visualization |
-| 5 | Portfolio Analytics | 25 | Affordability Analysis | 45 | KPI Development |
-| 6 | Credit Strategy | 26 | Portfolio Segmentation | 46 | Executive Reporting |
-| 7 | Credit Policy | 27 | Growth Strategy | 47 | Executive Presentations |
-| 8 | Risk Appetite | 28 | Customer Experience Analytics | 48 | Stakeholder Management |
-| 9 | Portfolio Monitoring | 29 | Large-Scale Data Analysis | 49 | Client Communication |
-| 10 | Consumer Lending | 30 | Advanced Analytics | 50 | Cross-Functional Leadership |
-| 11 | Credit Risk Management | 31 | Statistical Modeling | 51 | Strategic Leadership |
-| 12 | Credit Decisioning | 32 | Predictive Analytics | 52 | Effective Challenge |
-| 13 | Risk-Reward Analysis | 33 | Regression Analysis | 53 | Risk Governance |
-| 14 | Portfolio Performance Management | 34 | Survival Analysis | 54 | Regulatory Compliance |
-| 15 | Champion/Challenger Analysis | 35 | Scenario Analysis | 55 | Model Validation |
-| 16 | Delinquency Analytics | 36 | Sensitivity Analysis | 56 | Data Governance |
-| 17 | Loss Analytics | 37 | Financial Modeling | 57 | Data Quality |
-| 18 | Expected Loss | 38 | Forecasting | 58 | Root Cause Analysis |
-| 19 | Probability of Default | 39 | SAS | 59 | Change Management |
-| 20 | Loss Given Default | 40 | Python | 60 | Mentoring |
-
-I would not add **Fraud Strategy**, **Retail Partner P&L Ownership**, **Deal-Renewal Management**, or **R Programming** merely to mirror the posting; those would imply experience beyond your demonstrated scope.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C063-M01478 -->
 
 

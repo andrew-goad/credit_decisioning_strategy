@@ -1,4 +1,4 @@
-# Interview Prep - Wells Fargo R-558635 Senior Lead Analytics Consultant - Auto Pricing — message index
+# Selected project references from a mixed conversation — message index
 
 [Conversation guide](README.md) · [Archive home](../../README.md)
 

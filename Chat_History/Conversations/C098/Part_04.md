@@ -81,7 +81,7 @@ These figures measure **literal source-word retention**, not factual preservatio
 
 | Résumé | Pages | Corrected files |
 |---|---:|---|
-| **Senior Analytics & Applied Data Science** | **2** | [Word](sandbox:/mnt/data/Portfolio_Resume_Correction/02_AFTER/RESUMES/Andrew_R_Goad_Senior_Analytics_Applied_Data_Science_Resume.docx) · [PDF](sandbox:/mnt/data/Portfolio_Resume_Correction/02_AFTER/RESUMES/Andrew_R_Goad_Senior_Analytics_Applied_Data_Science_Resume.pdf) |
+| **Senior Analytics & Applied Data Science** | **2** | [Word](sandbox:/mnt/data/Portfolio_Resume_Correction/02_AFTER/RESUMES/Andrew_R_Goad_Senior_Analytics_Applied_Data_Science_Resume.docx) · [PDF](sandbox:/mnt/data/Portfolio_Resume_Correction/02_AFTER/RESUMES/[Private attachment name omitted]) |
 | **Enterprise Data Strategy & Decision Systems** | **3** | [Word](sandbox:/mnt/data/Portfolio_Resume_Correction/02_AFTER/RESUMES/Andrew_R_Goad_Enterprise_Data_Strategy_Decision_Systems_Resume.docx) · [PDF](sandbox:/mnt/data/Portfolio_Resume_Correction/02_AFTER/RESUMES/Andrew_R_Goad_Enterprise_Data_Strategy_Decision_Systems_Resume.pdf) |
 | **Credit Risk Modeling & Model Validation** | **3** | [Word](sandbox:/mnt/data/Portfolio_Resume_Correction/02_AFTER/RESUMES/Andrew_R_Goad_Credit_Risk_Modeling_Validation_Resume.docx) · [PDF](sandbox:/mnt/data/Portfolio_Resume_Correction/02_AFTER/RESUMES/Andrew_R_Goad_Credit_Risk_Modeling_Validation_Resume.pdf) |
 
@@ -151,219 +151,15 @@ These are **preparer correction, document, and package checks**—not an indepen
 **Andrew** · 2026-09-11T07:53:57.211000-04:00 · active path
 
 <!-- BEGIN_MESSAGE C098-M00328 -->
-Second layer review passes: Worked for 19m 16s
+[Private employment-related material omitted from the project history.]
 
-Overall conclusion
+The Credit Risk wording also now correctly identifies what was held constant in the 557→6,519 comparison. It remains a version comparison on a fixed population, not a fixed-version experiment or an increase in real customer offers.
 
-The bounded corrections are implemented, and I found no new blocking regression within this second-layer review. I would retain the corrected wording and page architecture and let the designated auditor complete the focused acceptance decision—not initiate another portfolio rewrite.
-
-This conclusion comes from the actual corrected files, retained R1 files, original approved-baseline evidence, Word hyperlink structures, PDF annotations, rendered pages, and reproduction checks, rather than the preparer’s summary alone.
-
-The prior Independent Audit HOLD is not lifted by this review. The remaining formal question is whether the designated auditor accepts the disclosed cumulative refresh as the new governing résumé family. The correction package correctly preserves that boundary. 
-
-Review deliverables
-
-Complete second-layer review R2 package — approximately 1.1 MB.
-
-Detailed focused review · Copy/paste return to the résumé and audit chats · Verification record
-
-1. Correction-by-correction assessment
-
-The conclusions below describe second-layer verification, not formal closure in the designated auditor’s register.
-
-Matter	What I verified	Assessment
-
-F-001 — CDS loss-claim regression	The incomplete Expected Loss phrase is removed from the Credit Risk campaign bullet and synchronized current wording. The qualified toolkit treatment remains.	Correction verified
-F-002 — Baseline lineage	The three original approved PDFs match their exact audit-master members and manifest identities. The four states and cumulative comparisons reconcile.	Provenance correction verified; baseline acceptance remains separate
-F-003 / SLR-04 — Enterprise hierarchy	Supporting tools now have a distinct peer-level heading and their own following paragraph.	Correction verified
-F-004 / SLR-03 — Source-ID rendering	All 21 fields contain complete identifier arrays; human-readable IDs preserve the original memberships.	Correction verified
-F-005 — Senior SSF performance posture	Senior omits the 0.827 clause. Credit Risk retains concordance and PASS_WITH_REVIEW in the same bullet.	Correction verified
-SLR-01 — Lost proof links	Actual Word hyperlinks and PDF URI annotations agree at 6/6, 6/6 and 7/7.	Correction verified
-SLR-02 — Comparison label	Credit Risk now correctly says “In a fixed-population version comparison.”	Correction verified
-SSF purpose refinement	All three entries explicitly identify synthetic customer-retention analysis.	Refinement verified
-Senior MSBF ownership refinement	The existing product bullet now includes redesigned constrained-counteroffer logic.	Refinement verified
-
-
-The important corrections are visible in the delivered résumé pages: Credit Risk preserves the qualified SSF result, removes the incomplete CDS loss claim, and corrects the MSBF comparison; Enterprise separates the supporting tools; Senior incorporates both purpose/ownership refinements.   
-
-2. The baseline correction is substantive—and now properly handled
-
-This was the most important issue added by the designated audit.
-
-The package now clearly distinguishes:
-
-Original approved → intermediate OCC/MSBF refresh → held R1 portfolio submission → corrected candidate.
-
-These are no longer described as interchangeable “before” files. The current authority record also states that later accepted factual corrections remain controlling where older baseline wording conflicts. 
-
-I verified the three recovered PDFs against the exact archive members and corresponding manifest entries, then independently reproduced all 18 continuity comparisons. The 36 endpoint hashes match their registered identities, and the nine earlier auditor comparison results reproduce.
-
-The relevant distinction is:
-
-Résumé	Held R1 → corrected	Original approved → corrected
-
-Senior Analytics	99.1%	69.8%
-Enterprise Data Strategy	100.0%	58.5%
-Credit Risk	99.8%	55.4%
-
-
-These are retained-source-word measures using the documented comparison method—not percentages of facts preserved or measures of résumé quality. 
-
-Both of the following statements are therefore true:
-
-The latest correction is narrowly bounded relative to R1.
-
-The complete résumé refresh is substantially larger relative to the original approved family.
-
-My preceding second-layer review’s preservation conclusions concerned the supplied immediate-before-to-R1 comparison. They did not establish full original-approved-to-R1 continuity. This package now supplies and correctly labels that missing comparison, and I verified it rather than carrying the narrower comparison forward as baseline authority.
-
-I agree with the preparer’s treatment: do not restore obsolete wording merely to increase a retention percentage. The proper next step is an explicit decision on the disclosed cumulative refresh. Correcting the lineage makes that decision possible; it does not automatically make the decision.
-
-3. The hyperlink repair is complete at the document level
-
-This is no longer just visible URL text or an unused relationship inside a Word file.
-
-I inspected the used Word hyperlink elements, their displayed anchor text and targets, and the corresponding PDF annotations.
-
-Résumé	Held R1 Word links	Corrected Word links	Corrected PDF links
-
-Senior Analytics	2	6	6
-Enterprise Data Strategy	2	6	6
-Credit Risk	2	7	7
-
-
-The portfolio-section GitHub links and MSBF title links are restored in all three. CDS and SSF titles are linked wherever featured, and Credit Risk additionally links Metro 2. The targets agree between the Word and PDF representations, and the PDF clickable regions cover the intended text. Actual document inspection
-
-That is six restored instances plus seven additional named-project links, beyond the six header links already present in R1.
-
-This repair has practical hiring-facing value: the résumé now gives a reader a direct route from a claim to the work sample. The portfolio no longer merely promises inspectable evidence while making the reader search for it.
-
-Scope qualification: I verified the embedded document actions and target identities. I did not freshly test every destination’s live availability or click behavior across different PDF viewers. This is not a new live-GitHub certification.
-
-4. The claim corrections preserve the accomplishments
-
-CDS: removal was preferable to crowding the bullet
-
-The designated audit expressly allowed either the full local controlled formulation or removal of Expected Loss from the affected claim. The preparer chose the latter.
-
-That was the better editorial choice for this particular bullet. The reader still sees the substantive campaign:
-
-> 39 runs of 50,000 synthetic applications each, producing 1.95M decisions, with retained parameters and comparisons of offers, modeled exposure and review/decline routing. 
-
-
-
-The correction does not eliminate the project’s comparative-loss mechanics from the evidence bank. It prevents a compressed sentence from implying more than its local qualification supports. The detailed toolkit formulation remains available. 
-
-The fresh contextual scan returned nine locally qualified Expected Loss occurrences, 29 classified frozen/source exemptions, and zero failures within its defined scope. Those are text occurrences across candidate, policy and mapping records—not nine unique accomplishments.
-
-I also confirmed that only the wording field of SYN::CDS::02 changed among the 17 synthesis records. The other 16 remain equal to R1. Historical source quotations were not rewritten to make the old problem disappear.
-
-SSF: purpose is a better use of compressed space than an isolated score
-
-Adding “synthetic customer-retention analysis” is a useful improvement. It gives the reader a business question before asking them to interpret the statistical methods.
-
-The Senior version no longer carries the performance number. It still describes the complete workflow: personas/model separation, cross-validation, calibration, proportional-hazards review, risk stratification, scenarios and reports. 
-
-The Credit Risk version preserves the more detailed performance evidence, with 0.827 five-fold mean validation concordance and PASS_WITH_REVIEW together. 
-
-That is appropriate evidence allocation, not weakening the project. The general résumé communicates the purpose and delivered workflow; the method-oriented résumé carries the result and its qualification.
-
-MSBF: the product story and your policy judgment now coexist
-
-The Senior entry now says that the platform connects financing terms to redesigned constrained-counteroffer logic, decision authority, monitoring and servicing. That restores the consequential action without adding another bullet or another metric. 
-
-This is the balance I wanted from the earlier review:
-
-The system is substantial and usable—and you made important decisions about how it should behave.
-
-The Credit Risk wording also now correctly identifies what was held constant in the 557→6,519 comparison. It remains a version comparison on a fixed population, not a fixed-version experiment or an increase in real customer offers. 
-
-5. The Enterprise hierarchy repair works visually
-
-On Enterprise page 3, “Supporting data and remediation tools” is now a separate heading after the SSF block. Its descriptive paragraph remains below it.
-
-The separation is evident in the actual rendered page, not merely in the text extraction. The supporting projects no longer visually appear to be SSF components. 
-
-This was a useful correction because the portfolio strategy depends on complementary but distinct products and tools. Layout should not accidentally invent a common implementation relationship.
-
-The substantive supporting-tool description is preserved. There was no need to turn it into five additional résumé entries.
-
-6. The physical changes are genuinely bounded relative to R1
-
-My separate paragraph comparison found only the declared résumé-body changes:
-
-Résumé	Changed body content
-
-Senior Analytics	Existing MSBF product paragraph; existing SSF paragraph
-Enterprise Data Strategy	Existing SSF purpose paragraph; separation of the supporting-tools heading and paragraph
-Credit Risk	Existing SSF purpose paragraph; CDS campaign wording; MSBF comparison wording
-
-
-All pre-portfolio paragraphs and professional/toolkit table XML remain unchanged from R1. The Word style definitions also remain unchanged.
-
-Each corrected DOCX differs internally from R1 only in:
-
-word/document.xml
-word/_rels/document.xml.rels
-docProps/core.xml
-
-Those changes correspond to body text/grouping, hyperlinks and candidate metadata. I found zero direct run-size changes across 45,433 matched text characters inspected in the reviewer-written comparison. This independently corroborates the no-font-reduction claim; it is not merely the preparer’s recorded Boolean. Bounded document comparison
-
-I also verified preservation of the 249 original claim objects, 17 original stories, 39 capability rows, six owner-grounded story additions, owner clarification records, relationship records and role-allocation proposals. Both private-reference DOCX/PDF pairs remain byte-identical to R1. Structured preservation evidence
-
-Again, that is R1-to-corrected preservation. It must not be generalized into a claim that the entire family is unchanged from the original approved PDFs.
-
-7. Render and usability assessment
-
-I freshly converted all three corrected DOCX files through the container’s LibreOffice-based renderer.
-
-All eight resulting résumé pages matched the supplied PDF pages in both extracted text and rendered pixels at 144 dpi. This is stronger than checking that both versions happen to have the same page count. Independent render comparison
-
-I then visually inspected all eight résumé pages plus the six correction-report pages. I did not observe clipping, overlap, malformed glyphs, a stranded correction heading or new overflow.
-
-The two earlier nonblocking observations remain: Senior is dense, and Enterprise page 2 has unused lower space. Neither was introduced by this correction. I do not recommend another aesthetic reflow to close the focused return.
-
-The six unchanged private-reference pages were not counted as newly rendered or newly visually reviewed in this cycle.
-
-8. Portfolio coverage and career positioning remain strong
-
-The corrected family retains the useful role differentiation:
-
-Senior Analytics gives MSBF, CDS and SSF enough substance to demonstrate a financing/lifecycle application, executed strategy experimentation and a statistical workflow.
-
-Enterprise Data Strategy remains the strongest expanded home for the combination of product design, evidence architecture, decision explanation, controlled improvement and operational follow-through. Its MSBF treatment still leads with both the product and the user experience. 
-
-Credit Risk carries the more method-specific SSF treatment, the CDS campaign, MSBF’s product/decision logic, and Metro 2’s furnishing-domain implementation. The professional OCC section remains separate from those independent demonstrations. 
-
-My broader interpretation is unchanged:
-
-> Your professional history establishes consequential analytical accountability. The portfolio makes your current methods, configurable applications, controlled experiments and decision explanations available for inspection.
-
-
-
-The latest corrections make that story more defensible and easier to access. They do not require a new career thesis.
-
-For the eventual GitHub profile update, the restored proof routes are particularly useful. The same selective structure can carry forward after the appropriate acceptance and authorization: featured analytical applications, a furnishing/remediation route, and proportionate supporting tools. This review did not authorize or perform that external update.
-
-9. Verification and remaining decision
-
-The supplied correction carrier reproduced 56,947,556 bytes and SHA-256:
-
-20c058c14281467e2bb62c19505b7f871f5b0c77bd8fbf183ceb4c8d557d7ffa
-
-The archive passed CRC, safe-path, duplicate and case-fold checks. All 507 extracted files matched their ZIP-member bytes, and the 504 governed manifest entries reconciled with the physical population and the three documented exclusions.
-
-The unchanged verifier returned 82/82 PASS from clean extraction, including reproduction of 104 text/JSON targets and all uncompressed members of the three corrected Word packages. I separately checked the document structures, baseline calculations, preservation and renders described above. The original correction archive and extracted source population remained unchanged after review. Final nonmutation check
-
-My second-layer stop point is: corrections verified; no new blocking finding within scope; no additional content correction requested.
-
-The designated auditor still needs to issue the formal finding dispositions and decide whether this cumulative refresh becomes the new governing baseline and clears its render gate. The sources correctly reserve that authority. 
-
-I would proceed with that focused decision on this exact corrected set—not another round of re-describing the projects or reworking the résumés.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C098-M00328 -->
 
 
-**Attachments in export:** `Andrew_Goad_Portfolio_Second_Layer_Review_R2_20260911(1).zip`, `01_SECOND_LAYER_FOCUSED_REVIEW(1).md`, `02_RETURN_TO_RESUME_AND_AUDIT_CHATS(1).md`, `04_REVIEW_VERIFICATION(1).json`, `independent_document_inspection(1).json`, `frozen_record_preservation(1).json`, `independent_docx_render_comparison(1).json`, `final_input_nonmutation(1).json`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
+**Attachments in export:** `Andrew_Goad_Portfolio_Second_Layer_Review_R2_20260911(1).zip`, `01_SECOND_LAYER_FOCUSED_REVIEW(1).md`, `[Private attachment name omitted]`, `04_REVIEW_VERIFICATION(1).json`, `independent_document_inspection(1).json`, `frozen_record_preservation(1).json`, `independent_docx_render_comparison(1).json`, `final_input_nonmutation(1).json`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
 
 ---
 
@@ -645,7 +441,7 @@ f2b9fb93acfdb6516c57092ad70211e61667fe2a1a052e69adc7fa098a919863
 <!-- END_MESSAGE C098-M00332 -->
 
 
-**Attachments in export:** `Andrew_Goad_Portfolio_Resume_Correction_Focused_Reaudit_Results_20260911(1).zip`, `Andrew_Goad_Portfolio_Resume_Correction_Focused_Reaudit_Results_20260911.zip(1).sha256`, `00_DISPOSITION(2).md`, `01_INDEPENDENT_FOCUSED_REAUDIT_REPORT(2).md`, `02_FINDING_CLOSURE_REGISTER(2).csv`, `03_INDEPENDENT_CHECK_REGISTER(1).csv`, `04_ACCEPTED_BASELINE_IDENTITIES(1).csv`, `05_BASELINE_AUTHORITY_DECISION(1).md`, `06_VISUAL_LINK_AND_PARITY_REVIEW(1).md`, `07_INDEPENDENT_REPRODUCTION_EVIDENCE(1).json`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
+**Attachments in export:** `[Private attachment name omitted]`, `[Private attachment name omitted]`, `00_DISPOSITION(2).md`, `01_INDEPENDENT_FOCUSED_REAUDIT_REPORT(2).md`, `02_FINDING_CLOSURE_REGISTER(2).csv`, `03_INDEPENDENT_CHECK_REGISTER(1).csv`, `04_ACCEPTED_BASELINE_IDENTITIES(1).csv`, `05_BASELINE_AUTHORITY_DECISION(1).md`, `06_VISUAL_LINK_AND_PARITY_REVIEW(1).md`, `07_INDEPENDENT_REPRODUCTION_EVIDENCE(1).json`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
 
 ---
 
@@ -695,7 +491,7 @@ LinkedIn / GitHub profile edits         NOT AUTHORIZED
 
 The focused audit expressly accepts the cumulative redesign exception and makes these exact corrected files the new denominator for future tailoring. fileciteturn84file1L111-L125
 
-[Focused independent re-audit results package](sandbox:/mnt/data/Andrew_Goad_Portfolio_Resume_Correction_Focused_Reaudit_Results_20260911(1).zip)
+[Focused independent re-audit results package](sandbox:/mnt/data/[Private attachment name omitted])
 
 This closes the portfolio-ingestion/baseline-refresh program itself. Future work can now return to normal operating mode: evaluate a specific opportunity, select the appropriate accepted baseline, make focused role-specific changes, and rerun the production/render gate before submission.
 <!-- END_MESSAGE C098-M00335 -->
@@ -1340,69 +1136,7 @@ The corrected 213-character headline remains unchanged and approved.
 **Andrew** · 2026-09-11T12:10:16.558000-04:00 · active path
 
 <!-- BEGIN_MESSAGE C098-M00396 -->
-evaluate this job opportunity and if credible, tailor a 2-page resume, identify top 60 relevant workday skills, and draft a brief, focused cover letter (pdf; same header as resume ; similar style ; list linkedin and github links) that would cause a hiring manager/recruiter to want to engage.  Wells Fargo: Senior Risk Analytics Consultant- Power BI
-
-- svg
-  - [CHARLOTTE](https://www.wellsfargojobs.com/en/jobs/?location=CHARLOTTE)
-  -  
-  - [IRVING](https://www.wellsfargojobs.com/en/jobs/?location=IRVING)
-  -  
-  - [MINNEAPOLIS](https://www.wellsfargojobs.com/en/jobs/?location=MINNEAPOLIS)
-  -  
-  - [WEST DES MOINES](https://www.wellsfargojobs.com/en/jobs/?location=WEST%20DES%20MOINES)
--  
-- svgData & Analytics
--  
-- svgFull time
--  
-- svg11 Sep 2026
--  
-- svgR-574327
-
-**About this role:**
-
-Wells Fargo is seeking a Senior Risk Analytics Consultant. The Consumer Home Lending Controller’s Group is seeking a high-performing Individual to become part of the Accounting Analytics team.  This position will be responsible for supporting the overall data strategy for the Home Lending Controller’s Group in coordination with our business line and corporate partners.  This individual will work with a team of analytics professionals that support large scale initiatives across CLG, provide a variety of data management, reporting, and analytical services for the accounting and financial reporting teams within Home Lending, as well as multiple stakeholders across CLG and at the corporate level. 
-
-This role will require strong communication skills, analytical background, strategic orientation and concise and in-depth analysis utilizing multiple querying tools to various areas throughout Wells Fargo, including, but not limited to, the business unit, executive management and communications.
-
-
-**In this role, you will:**
-
-- Lead or participate in moderately complex initiatives, and delivering insight and decision strategies within analytics and reporting, and contribute to large-scale planning related to Risk Analytics
-- Review and analyze moderately complex data aggregation, forecasting, reporting, and programming models
-- Be responsible for process production, data reconciliation, and model documentation in alignment with policy governance
-- Resolve data, production, business modeling, and lead team to meet Risk Analytics deliverables while leveraging solid understanding of risk reporting policies, modeling strategies, procedures, regulatory requests, and compliance requirements
-- Collaborate and consult with peers, experienced managers, compliance, and technology to resolve modeling, forecasting, and production issues, and achieve analytic and reporting goals
-- Lead projects, teams, and mentor less experienced staff
-- Partnering with business stakeholders to understand reporting and automation needs, validate results, resolve issues, and deliver solutions that improve process efficiency and reporting transparency.
-- Support governance, audit readiness, and operational controls through clear documentation, access reviews, change tracking, validation evidence, and support procedures.
-- Troubleshoot complex issues across SQL queries, data sources, Power BI datasets, gateways, workspaces, Power Automate flows, SharePoint lists/libraries, and related dependencies
-
-
-**Required Qualifications:**
-
-- 4+ years of Risk Analytics experience, or equivalent demonstrated through one or a combination of the following: work experience, training, military experience, education
-
-
-**Desired Qualifications:**
-
-- 3+ years reporting and analytical experience using Power BI.
-- Experience reporting and analytical experience using SAS / Unix
-- proficiency with creating and maintaining SAS data extraction and manipulation code within a SAS environment.
-- Ability to independently export, review, and deliver in-depth analysis on critical SAS operational data in preparation of summary and recommendations based upon the data
-- Experience designing, developing, and maintaining enterprise Power BI solutions, including semantic models, paginated reports, interactive dashboards, and recurring operational reports.
-- Experience using SQL, Power Query, DAX, and structured data modeling practices to build scalable reporting models, validate source data, support repeatable business logic, and ensure accurate reporting results.
-- Experience managing the full report development lifecycle, including requirements gathering, design, testing, deployment, documentation, access management, and production support.
-- Experience supporting Power Automate workflows used to automate reporting operations, reduce manual effort, trigger refreshes, move files, send notifications, manage approvals, and distribute reporting outputs.
-- Experience integrating Power BI, Power Automate, SharePoint, Outlook, Teams, and other Microsoft 365 tools to support end-to-end reporting and workflow automation.
-- Experience supporting automation workflows, including reviewing failed runs, resolving connection or permission issues, documenting recurring errors, and coordinating remediation.
-
-**Pay Range**
- 
-
-Reflected is the base pay range offered for this position. Pay may vary depending on factors including but not limited to demonstrated examples of prior performance, skills, experience, or work location. Employees may also be eligible for incentive opportunities.
-
-$100,000.00 - $179,000.00
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C098-M00396 -->
 
 
@@ -1415,7 +1149,7 @@ $100,000.00 - $179,000.00
 **ChatGPT** · 2026-09-11T12:10:59.509608-04:00 · active path
 
 <!-- BEGIN_MESSAGE C098-M00398 -->
-I’ll assess fit against your accepted evidence, especially Power BI development versus production-platform support; if credible, I’ll tailor the two-page résumé, cover letter, and ranked Workday skills.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C098-M00398 -->
 
 
@@ -1428,7 +1162,7 @@ I’ll assess fit against your accepted evidence, especially Power BI developmen
 **ChatGPT** · 2026-09-11T12:14:07.806750-04:00 · active path
 
 <!-- BEGIN_MESSAGE C098-M00403 -->
-This is a Tier 2 credible adjacent fit; I’ll lead with Wells Fargo SAS/SQL production and CPI reporting assurance, then current Power BI and source-to-report reconciliation.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C098-M00403 -->
 
 
@@ -1441,7 +1175,7 @@ This is a Tier 2 credible adjacent fit; I’ll lead with Wells Fargo SAS/SQL pro
 **ChatGPT** · 2026-09-11T12:23:16.105607-04:00 · active path
 
 <!-- BEGIN_MESSAGE C098-M00404 -->
-The key gaps are three-plus years of Power BI and production Power BI Service, gateway, and Power Automate support; I’ll also avoid implying Home Lending accounting ownership.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C098-M00404 -->
 
 
@@ -1454,126 +1188,7 @@ The key gaps are three-plus years of Power BI and production Power BI Service, g
 **ChatGPT** · 2026-09-11T12:29:11.031757-04:00 · active path
 
 <!-- BEGIN_MESSAGE C098-M00406 -->
-## Recommendation: credible enough to pursue, with a clear qualification
-
-**Alignment: Tier 2 — credible adjacent fit, not Tier 1.** I prepared the application materials because your professional SAS/SQL production, reconciliation, reporting assurance, and Wells Fargo delivery experience make a substantive case. Your current Power BI portfolio adds relevant, inspectable development evidence.
-
-The material limitation is equally clear: **the accepted record does not establish three years of Power BI experience or independent production ownership of Power BI Service, gateways, workspaces, paginated reports, or Power Automate.** This should be presented as an experienced reporting-and-controls professional bringing current Power BI development—not as an established Power Platform administrator. Your career authority explicitly separates those evidence classes. fileciteturn99file0L19-L34 fileciteturn99file0L51-L60
-
-## Application deliverables
-
-| Deliverable | Files |
-|---|---|
-| **Tailored two-page résumé** | [PDF](sandbox:/mnt/data/Wells_Fargo_R574327/01_Application/Andrew_R_Goad_Risk_Analytics_Power_BI_Resume.pdf) · [Editable Word](sandbox:/mnt/data/Wells_Fargo_R574327/01_Application/Andrew_R_Goad_Risk_Analytics_Power_BI_Resume.docx) |
-| **Brief, one-page cover letter** | [PDF](sandbox:/mnt/data/Wells_Fargo_R574327/01_Application/Andrew_R_Goad_Risk_Analytics_Power_BI_Cover_Letter.pdf) · [Editable Word](sandbox:/mnt/data/Wells_Fargo_R574327/01_Application/Andrew_R_Goad_Risk_Analytics_Power_BI_Cover_Letter.docx) |
-| **60 ranked Workday skills, with evidence classifications and selection guidance** | [Detailed guide](sandbox:/mnt/data/Wells_Fargo_R574327/Wells_Fargo_R574327_Workday_Skills.md) · [Plain-text selection reference](sandbox:/mnt/data/Wells_Fargo_R574327/Wells_Fargo_R574327_Workday_Skills.txt) |
-| **Private review package: alignment, sources, before/after changes, skills evidence, and QA** | [Download ZIP](sandbox:/mnt/data/Andrew_Goad_Wells_Fargo_R574327_Review_Package.zip) |
-
-The cover letter uses the **same name, headline, contact details, navy rule, and LinkedIn/GitHub hyperlinks as the résumé**. The private review package is not an employer attachment.
-
-## 1. What this job is really hiring someone to do
-
-Based on the posting you supplied, the central mandate is:
-
-> **Give Home Lending’s accounting and financial-reporting teams dependable data, repeatable reporting, useful analysis, and reliable operational support across SAS/SQL and the Microsoft reporting environment.**
-
-Despite the “Risk Analytics” title, this is **not principally a credit-strategy or predictive-model-development position**. Its distinctive requirements are reporting development, recurring production, reconciliation, controls, and troubleshooting the dependencies behind reports and automated workflows.
-
-That matters for your application. The best opening is not the 1.95-million-decision campaign or an OCC method inventory. It is **seven years of CPI analytical-system and reporting ownership, followed by current Power BI applications that make complex information understandable**.
-
-The official Wells Fargo careers index lists this exact title, the four supplied locations, and a link to R-574327. The individual detail page did not load in the browser, so I used your supplied posting—not another requisition—for the detailed requirements and compensation assessment. citeturn711443view0
-
-## 2. Where you match—and where the fit is transferable
-
-| Role requirement | Your evidence | Assessment |
-|---|---|---|
-| **4+ years of Risk Analytics** | Twelve years across OCC and Wells Fargo | **Direct match** |
-| **SAS extraction, manipulation, recurring production, and troubleshooting** | CPI recalculation systems, approximately 30-program PuTTY suite, recurring delivery and escalations | **Strong direct match** |
-| **Reconciliation, validation, documentation, and audit readiness** | Proof-of-insurance QA, source/output reconciliation, run procedures, access/change controls, Audit and IT&V responses | **Strong direct match** |
-| **Reporting requirements and stakeholder partnership** | Executive reporting, Decision Forums, dashboard-feed assurance, implementation coordination, and analyst handoffs | **Strong direct match** |
-| **Power BI, Power Query, DAX, semantic models, and interactive reporting** | MSBF and CDS public applications | **Substantive portfolio evidence** |
-| **Three years of Power BI and enterprise platform operations** | That tenure and operating scope are not established | **Material gap** |
-| **Power Automate and Microsoft 365 workflow integrations** | Professional SAS/Excel automation and SharePoint use do not establish these specific capabilities | **Material gap** |
-| **Home Lending accounting context** | Consumer Auto financial/customer-treatment analytics and reporting controls | **Transferable—not direct Controller’s Group ownership** |
-
-The strongest professional bridge is particularly specific: you **produced and validated weekly SAS feeds for executive reporting and advanced CPI dashboard views, tested functionality, and maintained operating and review evidence**. That is directly relevant to the reporting problem, even though you did not own the underlying dashboard platform. fileciteturn99file0L67-L76
-
-Your portfolio then supplies the modern BI development proof. MSBF provides cohort, merchant-decision, lifecycle, and exception views; CDS connects SAS reconciliation with executive and automated application-level explanations of version changes. These are meaningful work samples, not merely software listed in a toolkit. fileciteturn99file0L165-L188
-
-### The hiring decision likely turns on the operating model
-
-**Your case becomes stronger when the team shares platform administration** and needs someone who can build reporting, reconcile sources, understand financial-data consequences, resolve analytical issues, and work effectively with control partners.
-
-**It becomes substantially weaker when the new hire must independently own Power BI Service and Power Automate operations immediately.** Those responsibilities appear repeatedly in the desired qualifications, so they should not be dismissed as peripheral.
-
-The most useful recruiter question is:
-
-> **“Is this principally a SAS-to-Power BI reporting-development role with shared platform support, or is the successful hire expected to own Power BI Service and Power Automate operations independently from day one?”**
-
-### Seniority, compensation, and location
-
-The title and “moderately complex” scope suggest a potentially lower-level role than your previous Senior Lead/Executive Director position. That does not make it inappropriate, but the actual responsibilities, compensation, and development path should justify the move.
-
-The supplied **$100,000–$179,000 base range** leaves room for a worthwhile conversation; it is not evidence that an offer would approach the upper end. Charlotte is the relevant location given your previously stated willingness to consider a Charlotte hybrid commute. The posting does not establish the office-day cadence.
-
-Strategically, I view this as a **potential return to bank reporting with a route into professional BI delivery**, rather than a direct move into the proactive credit-strategy work highlighted by CDS and MSBF.
-
-## 3. How I tailored the résumé and letter
-
-I used the **exact independently accepted two-page Senior Analytics baseline**, rather than an intermediate résumé or the expanded three-page version.
-
-The tailored version retains **89.2% of the baseline’s source-word tokens** under the documented body-and-table comparison. The changes are focused:
-
-**CPI now leads the Wells Fargo accomplishments.** Its production, weekly SAS reporting feeds, dashboard testing, operating controls, and precise Audit result are more visible.
-
-**Power BI development is explicit and locally classified.** Power Query, DAX, relational semantic models, and interactive reports appear as portfolio evidence. No enterprise-service or Power Automate experience has been added.
-
-**CDS’s reconciliation story is sharpened for this mandate.** The résumé retains the campaign but makes the connection among 50,000 matched applications, SAS reconciliation, 58,382 application-variable differences, and business-facing version explanations clearer.
-
-**OCC and Census remain unchanged.** Their employer context, methods, chronology, publication boundaries, and leadership distinctions are preserved. The six existing résumé hyperlinks also remain intact.
-
-The cover letter uses **CPI reporting assurance and current MSBF/CDS development** as its proof stories. It addresses the production-versus-portfolio distinction in one sentence without making the gap the entire narrative. It does not imply Home Lending accounting experience.
-
-All **three application pages** were rendered and visually inspected. The résumé remains two pages; the letter is one page. DOCX/PDF body-text parity, hyperlink parity, and 40 preparer checks passed. These are prepared application candidates, not a claim of a new independent application-audit acceptance.
-
-## 4. Top 60 relevant Workday skills
-
-**Unmarked skills have direct professional support. `[P]` identifies portfolio implementation. `[T]` identifies transferable professional experience whose target-specific limits matter.** These are ranked skill concepts; Workday’s exact dropdown labels were not inspected.
-
-The professional classifications draw from your accepted SAS/SQL production, reporting, data engineering, controls, and stakeholder work. The Power BI and PostgreSQL classifications remain separate. fileciteturn99file0L67-L119 fileciteturn99file0L152-L200
-
-| Priority 1–20 | Priority 21–40 | Priority 41–60 |
-|---|---|---|
-| 1. SAS | 21. SAS Macro Programming | 41. Data Integration |
-| 2. SQL | 22. PROC SQL | 42. PuTTY |
-| 3. Microsoft Power BI **[P]** | 23. Teradata | 43. Audit Support |
-| 4. Data Reconciliation | 24. Data Extraction | 44. Operational Controls |
-| 5. Power Query **[P]** | 25. Data Transformation | 45. Technical Documentation |
-| 6. DAX **[P]** | 26. Source-to-Target Mapping | 46. Business Requirements Documentation |
-| 7. Risk Analytics | 27. Data Lineage | 47. Stakeholder Management |
-| 8. Data Validation | 28. Data Standardization | 48. Cross-Functional Collaboration |
-| 9. Semantic Modeling **[P]** | 29. Data Aggregation | 49. Executive Communication |
-| 10. Report Development | 30. Report Validation | 50. Analytical Project Leadership |
-| 11. Data Quality | 31. Operational Reporting | 51. Mentoring |
-| 12. Production Support | 32. Management Reporting | 52. Microsoft Excel |
-| 13. Extract, Transform, Load—ETL | 33. Process Automation **[T]** | 53. Excel VBA |
-| 14. SAS Enterprise Guide | 34. Workflow Documentation | 54. Microsoft SharePoint |
-| 15. Data Governance | 35. Change Control | 55. Git |
-| 16. Requirements Analysis | 36. Issue Investigation | 56. GitHub |
-| 17. User Acceptance Testing | 37. Root Cause Analysis | 57. Python |
-| 18. Business Intelligence | 38. Exception Management | 58. Tableau |
-| 19. Data Modeling | 39. Troubleshooting | 59. Financial Analysis **[T]** |
-| 20. Data Visualization | 40. Batch Processing | 60. PostgreSQL **[P]** |
-
-### Selection boundaries that matter
-
-**Process Automation** refers to your professional SAS, Access/HTML, and Excel/VBA workflows—not Power Automate. **Financial Analysis** refers to customer-redress, financial-impact, and time-value-of-money work—not general-ledger close or mortgage accounting. **SharePoint** and **PuTTY** should not become platform-administration claims. Their actual professional uses are documented in the career brief. fileciteturn99file0L63-L76 fileciteturn99file0L114-L121 fileciteturn99file0L154-L164
-
-Do not add Power Automate, Power BI Service administration, gateway/workspace administration, Report Builder/paginated reports, production refresh orchestration, or Microsoft 365 flow integration solely because they appear in the posting. Likewise, the accepted record does **not** support answering “yes” to a three-year Power BI screening question.
-
-The detailed skills guide provides the evidence boundary for every selection and alternatives for labels such as *Data Analysis Expressions*, *Power BI data modeling*, and *data mapping*.
-
-**Bottom line:** pursue this as a Wells Fargo reporting-and-controls specialist with substantive current Power BI development. That is a credible reason for a recruiter to engage. Presenting yourself as an immediately autonomous Power Platform operations specialist would weaken, rather than strengthen, the application.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C098-M00406 -->
 
 

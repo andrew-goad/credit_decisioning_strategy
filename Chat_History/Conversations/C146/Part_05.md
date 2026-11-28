@@ -446,7 +446,7 @@ The attached posting lists **hybrid work in Charlotte, Chandler, or Wilmington**
 **Andrew** · 2026-10-01T14:48:20.062319-04:00 · active path
 
 <!-- BEGIN_MESSAGE C146-M02097 -->
-Review Block's (https://block.xyz/careers/jobs), Bank of America's (https://careers.bankofamerica.com/en-us/job-search?ref=search&search=getAllJobs&rows=10&start=0), and TD bank's (https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers) open job listings for alignment - must be remote or within 150 miles of Columbia, SC. Prioritize strongest fits and set aside marginal fits.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C146-M02097 -->
 
 
@@ -537,50 +537,7 @@ The strongest overall matches are emerging at Bank of America. Block’s Lending
 **ChatGPT** · 2026-10-01T15:06:06.060438-04:00 · active path
 
 <!-- BEGIN_MESSAGE C146-M02130 -->
-**Bank of America has the strongest concentration of direct matches. Block has the most compelling connection to your current credit and AI-assisted portfolio. TD has two especially relevant openings worth prioritizing.**
-
-I checked the live listings and detailed requirements as of **October 1, 2026**, using your finalized Leap 12 background. My ranking weighs analytical ownership, leadership, regulatory delivery, and current portfolio relevance.
-
-All nearby recommendations below offer **Charlotte or Greenville** locations, within your 150-mile limit. Block’s recommendations are advertised as remote; their pages do not explicitly confirm South Carolina eligibility.
-
-**These are the six I would prioritize:**
-
-| Priority | Role and application link | Location | Why it deserves your attention |
-|---|---|---|---|
-| **1** | **Bank of America — [Risk Analysis Specialist III](https://careers.bankofamerica.com/en-us/job-detail/26034495/risk-analysis-specialist-iii-multiple-locations)** · **26034495** | Charlotte | **Strongest direct match.** Owns analysis of complex data flows, controls, data integrity, and operational weaknesses. Your CPI requirements, source profiling, validation, regulatory response, and cross-functional problem resolution directly support this remit. Explicitly a senior individual contributor role. |
-| **2** | **Bank of America — [Risk Analysis Specialist III — Reporting & Analytics](https://careers.bankofamerica.com/en-us/job-detail/26034385/risk-analysis-specialist-iii-multiple-locations)** · **26034385** | Charlotte | **Best blend of established experience and current portfolio.** Executive decision support, SQL, dashboards, scalable reporting, controls, and responsible use of AI tools. Your Census, OCC, Wells, Power BI, and HITL stories all have clear relevance. |
-| **3** | **Block — [Staff Product Data Scientist, Lending](https://block.xyz/careers/jobs/5192640008)** · **R0006381** | Remote* | **Strongest portfolio connection.** Credit eligibility, repayment behavior, policy performance, cohort monitoring, customer outcomes, and AI-assisted analytical work. CDS and MSBF give us unusually tangible evidence for this application. |
-| **4** | **Bank of America — [Enterprise Analytics Transformation Senior Project Manager](https://careers.bankofamerica.com/en-us/job-detail/26033862/enterprise-analytics-transformation-senior-project-manager-multiple-locations)** · **26033862** | Charlotte | **Strongest matrix-leadership match.** Coordinates governance, data products, technology, adoption, dependencies, risks, decisions, and executive reporting. Your seven-year CPI leadership and additional remediation workstreams provide the central story. |
-| **5** | **TD — [Audit Manager II — Business Intelligence Engineering](https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Charlotte-North-Carolina/Audit-Manager-II---Business-Intelligence-Engineering-_R_1504889)** · **R_1504889** | Charlotte — on-site | **Strong analytics fit despite the audit title.** The specific remit emphasizes dashboards, executive metrics, reporting architecture, SQL, source reconciliation, automation, and data governance. Your Microsoft application is an excellent starting point. |
-| **6** | **TD — [Quality Assurance Manager, Fair & Responsible Banking](https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Charlotte-North-Carolina/Quality-Assurance-Manager--Fair---Responsible-Banking--US-_R_1513214)** · **R_1513214** | Charlotte or Greenville — hybrid | **Strong customer-remediation and effective-challenge fit.** Reviews high-risk complaints, performs QA and peer review, identifies trends, and strengthens evidence and review standards. Your Wells work connecting complaint handlers and Audit investigators to remediation decisions is particularly relevant. |
-
-The two BofA Specialist III openings are substantively different: **26034495 emphasizes process and data integrity; 26034385 emphasizes analytics, reporting, and executive insights.** Both explicitly state that they do not manage people, making your matrix leadership directly relevant without needing to imply formal direct reports. genui{"citation":{"refs":["turn77view1","turn77view2"]}}
-
-For **Block Lending**, the bachelor’s-plus-experience qualification route and emphasis on SQL, judgment, visualization, and AI-assisted work make this worth pursuing. The interview preparation would need to address product experimentation and live lending measurement clearly, while keeping your synthetic portfolio accurately framed. genui{"citation":{"ref":"turn80search0"}}
-
-For **BofA Transformation**, I would lead with how you coordinated delivery, resolved dependencies, maintained decision records, and helped colleagues execute. Its requirements explicitly recognize project, program, **or change-management experience**; PMP is desired rather than mandatory. genui{"citation":{"ref":"turn78view0"}}
-
-For **TD BI Engineering**, the tailored requirements accept experience across BI, analytics, reporting, and visualization. Its general responsibilities also include audit execution, so we should establish how much of the actual position is analytical enablement versus leading audits. Posted base pay is **$92,220–$138,330**. TD’s Fair & Responsible Banking role lists **$91,000–$145,600**. genui{"citation":{"refs":["turn80search2","turn80search3"]}}
-
-**Three additional roles are worthwhile, but I would put them behind that first group:**
-
-| Role | Assessment |
-|---|---|
-| **BofA — [Business Control Manager — AI and Policy Governance and Oversight](https://careers.bankofamerica.com/en-us/job-detail/26033303/business-control-manager-ai-and-policy-governance-and-oversight-multiple-locations)** · **26033303** · Charlotte | **High-value strategic application.** Combines enforcement-action remediation, AI/Copilot governance, requirements, controls, adoption, and executive forums. Your story connects well. The qualification needing the most careful treatment is experience supporting AI governance: your HITL work provides evidence, but should remain clearly distinguished from enterprise AI oversight. genui{"citation":{"ref":"turn78view1"}} |
-| **Block — [Senior Data Scientist, Risk and Support](https://block.xyz/careers/jobs/5412922008)** · **R0006980** · Remote* | Strong connection to the Airbnb application: operational performance, prioritization, analytical standards, and customer outcomes. Census workforce deployment and Wells delivery leadership translate. Contact-demand forecasting and staffing models make it less direct than Lending, but I would **not** discard it over that transferable-skill difference. genui{"citation":{"ref":"turn80search1"}} |
-| **BofA — [Business Control Manager: Regulatory Adherence](https://careers.bankofamerica.com/en-us/job-detail/26029871/business-control-manager-regulatory-adherence-multiple-locations)** · **26029871** · Charlotte | Strong fit for requirements interpretation, impact assessment, evidence, effective challenge, executive communication, and matrix leadership. Lower priority because it moves you further toward regulatory oversight and away from analytical product ownership. genui{"citation":{"ref":"turn78view2"}} |
-
-**I would set aside these tempting but weaker matches:**
-
-- **Block Staff Data Analyst, Compliance:** substantial overlap in regulatory analytics, but explicitly seeks Financial Crimes/AML experience.
-- **Block Staff Data Scientist, Pricing:** requires hands-on price-elasticity or willingness-to-pay modeling and strong causal experimentation experience.
-- **BofA Senior Data Architect — AI Controls:** centers on enterprise AI architecture and technical security controls.
-- **TD Data Science management/FCRM openings:** greater emphasis on production ML/GenAI deployment, specialized financial-crime models, and formal team management.
-- **TD Principal Data Scientist:** attractive auto-finance context, but ownership of a production decisioning and pricing optimization engine makes it a less direct application than the priorities above.
-
-\* **Location check:** Block explicitly labels both roles remote, but the postings retain Seattle/Bay Area location labels. Confirm South Carolina eligibility before investing in a full tailored package. BofA’s recommended roles are office-based; the exact attendance schedule is role-specific.
-
-**My suggested first three applications: BofA 26034495, BofA 26034385, and Block R0006381.**
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C146-M02130 -->
 
 

@@ -214,7 +214,7 @@ The updated letter remains **one page**.
 **Andrew** · 2026-09-29T21:50:08.795458-04:00 · active path
 
 <!-- BEGIN_MESSAGE C146-M01511 -->
-Do you even give context though that we are transitioning to personal portfolio work? I think we need to cut down to 2 paragraphs. Is the HITL paragraph key to this cover letter's goals? Maybe we could intertwine any key concepts there into the other two paragraphs while creating a better lead in.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C146-M01511 -->
 
 
@@ -338,7 +338,7 @@ The letter remains **one page, 437 words**.
 **Andrew** · 2026-09-29T22:23:48.024630-04:00 · active path
 
 <!-- BEGIN_MESSAGE C146-M01531 -->
-I think that is a good cover letter. Thoughts? Does the resume you tailored need any changes?
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C146-M01531 -->
 
 

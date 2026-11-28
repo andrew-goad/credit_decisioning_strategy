@@ -11,29 +11,7 @@
 **Andrew** · 2026-09-11T03:42:08.431000-04:00 · active path
 
 <!-- BEGIN_MESSAGE C123-M00309 -->
-Independent resume audit is also reviewing this, but I wanted your eyes on this as well as you'll likely support my main GitHub readme update, etc. Provide a second layer of independent review on this resume work as it relates to GitHub portfolio coverage. Also, use this opportunity to learn more about my career and portfolio arc. Resume chat last prompt response: Worked for 58m 32s
-
-Portfolio synthesis and independent-audit submission prepared
-
-The updated materials now present your portfolio as a connected body of configurable analytical products, strategy-testing environments, data tools, and remediation applications—not eight repositories competing for equal résumé space.
-
-The central proposition is:
-
-> You build reusable analytical capability, improve it through controlled development, and connect its results to business understanding and the next operational step.
-
-
-
-I created revised résumé and private-reference audit candidates, updated the portfolio records and narrative materials, and preserved the actual before-files. The accepted résumé originals have not been overwritten.
-
-Complete audit package
-
-Download the complete portfolio and résumé audit submission — approximately 39 MB
-
-Read the 10-page audit report — PDF · Editable Word report
-
-Open the independent-audit launch prompt · Package start guide
-
-The package includes the evidence needed to evaluate what was ingested, what changed in the interpretation, what changed physically in the deliverables, and what remains qualified.
+[Private employment-related material omitted from the project history.]
 
 1. The portfolio history now tells the fuller story
 
@@ -51,113 +29,11 @@ SSF and Metro 2 retain their complete system identities. SSF is a configurable s
 
 The history also records your newly confirmed ERR → CDS use and CDS → MSBF counteroffer-method adaptation. Those owner accounts are separated from questions they do not resolve, such as the exact executed ERR revision or line-by-line code ancestry.
 
-Read the full portfolio history and positioning write-up
-
-2. What changed in the write-ups—and why
-
-Area	Earlier compression risk	Revised treatment	Intended hiring-manager signal
-
-CDS	Campaign volume demoted too broadly; reconciliation could become the entire identity	Configurable strategy environment, executed campaign, workstream-governed realism improvements, and automated version explanations	Analytical product design, substantive execution, and controlled evolution
-MSBF	Evidence, counteroffer controls, and packaging overshadowed the product and user experience	Financing-product demonstration, substantial cash-flow foundation, active lifecycle, and first-class Power BI credit-risk application	Product judgment, credit strategy, account analytics, and business usability
-SSF	A fitted CoxPH example or architecture-challenge story	Full configurable workflow through personas/model separation, validation, scenarios, dependency reconstruction, and reporting	Current statistical and Python execution joined to analytical delivery
-Metro 2	Cure/recovery distinctions crowded out the broader reporting model	Customizable population/profile mix, linked reporting attributes, pre-implementation treatment testing, and unresolved-follow-up flags	Tangible furnishing expertise and reusable remediation-strategy design
-FDI	Correctness qualifications could become the whole description	Pre-model screening, inspectable assumptions, hypothetical cleanup, and differentiated reporting methods	Attention to input fitness before downstream analysis
-ERR	Supporting comparator treated largely in isolation	Dataset-version diagnostics and the owner-confirmed contribution to CDS’s release-analysis workflow	Reusable data tools and interpretable change evidence
-ICR / TVM	Supporting status could imply little professional value	Specialized coverage-adjustment and time-redress examples that complement the professional remediation record	Domain depth and requirements-to-calculation translation
-
-
-These are changes in emphasis, selection, and supported ownership interpretation. They do not promote synthetic results into employer outcomes or convert unresolved prototype findings into completed repairs.
-
-Open the substantive change log · Eight-project before/after change map
-
-3. Updated résumé and private-reference candidates
-
-The résumé candidates preserve the existing family and employer evidence while giving the selected portfolio projects enough space to retain their actual purpose.
-
-Candidate	Main adjustment	Files
-
-Senior Analytics & Applied Data Science — 2 pages	Three named projects and five substantive portfolio points: MSBF product/application, CDS campaign/version evolution, and SSF statistical workflow	Word · PDF
-Enterprise Data Strategy & Decision Systems — 3 pages	Expanded product, Power BI, lifecycle, campaign, and change-explanation treatment; supporting tools retained economically	Word · PDF
-Credit Risk Modeling & Model Validation — 3 pages	OCC remains the professional modeling authority; portfolio emphasizes SSF, CDS, MSBF, and the relevant Metro 2 testbed	Word · PDF
-Executive Career & Résumé Tailoring Brief — 3 pages	Current portfolio descriptions, relationships, and future-use controls synchronized; professional sections preserved	Word · PDF
-MSBF Professional Positioning — 3 pages	Replaces the compressed one-page treatment with the product story, P01–P04 roles, original P03 visual, and focused interview options	Word · PDF
-
-
-Actual before/after impact
-
-Document	Pages before → after	Before-word tokens retained*
-
-Senior Analytics	2 → 2	88.3%
-Enterprise Data Strategy	3 → 3	79.9%
-Credit Risk	3 → 3	81.0%
-Private career brief	3 → 3	93.9%
-MSBF private positioning	1 → 3	Substantially rewritten
-
-
-*This is an ordered, case-normalized word-token comparison—not a percentage of facts preserved.
-
-The two expanded résumés exceed an ordinary 10–15% tailoring change. Their portfolio pages required substantive replacement, including removal of stale five-million-account and immutable-evidence wording. The package expressly asks the auditor to assess that bounded exception rather than presenting it as compliance with the normal preservation percentage.
-
-All professional-experience paragraphs remain text-identical in the three résumé copies, including Wells Fargo, OCC, and Census context. Their professional profile prefixes are also unchanged; only the final current-portfolio sentence changes.
-
-4. The auditor receives the actual evidence—not just this summary
-
-The submission contains preserved before-files and a corresponding after-state, with:
-
-Literal document changes. Twenty-one edit records, full before/after body extracts, unified diffs, and five HTML redlines show what was replaced or removed. A separate source map covers 23 actual résumé bullet/profile adaptations.
-
-Portfolio claim evidence. All 249 original claim objects and 17 original interview-story objects remain unchanged. The update adds 17 separately identified synthesis claims and six owner-grounded interview candidates, rather than rewriting the original findings as new history.
-
-Sources and relationship controls. The original eight handoffs, all seven feedback-update packages, accepted OCC authority, latest owner clarifications, earlier CDS Power BI build account, selected original visuals, and MSBF Power BI requirements are included. The source register resolves 35 package-level source IDs, while the handoffs retain their original detailed namespaces.
-
-Updated working deliverables. Eight integration records, eight reusable narratives, the inventory and capability matrix, the portfolio language bank, and history, summary/LinkedIn, skills, interview, and tailoring supplements are supplied.
-
-The 39 original capability-priority ratings remain preserved. New role-specific allocation is a separate audit proposal—not a silent rewriting of the prior ratings.
-
-Open the literal document-edit register · Claim evidence cards · Source coverage guide
-
-Historical job-specific skills matrices and OCC interview materials remain preserved inside the accepted source package. The new supplements update prospective portfolio use, without indiscriminately rewriting old applications or disturbing accepted professional claims.
-
-5. Qualifications are visible without dominating the career story
-
-The audit explicitly addresses the few phrases that could otherwise become stronger than the evidence:
-
-Configurability versus demonstrated execution scope. Adjustable population size does not imply that every scale or fresh-campaign route has completed the same validation.
-
-Interactive credit-risk intelligence versus streaming infrastructure. MSBF’s daily, time-aware analytical experience is substantive; it is not represented as a live production feed.
-
-Owner-confirmed use versus source-version certification. ERR’s contribution to CDS is now acknowledged, without claiming that this resolves every finding in the separately reviewed comparator.
-
-Run evidence versus immutable storage. SSF’s retained, run-identified evidence remains prominent without claiming write-once storage.
-
-Follow-up flags versus an operating monitoring service. Metro 2 identifies eligible unresolved accounts for downstream attention; it does not inherit MSBF’s daily monitoring implementation.
-
-The original reviews support preserving these distinctions without reducing the projects to their limitations.   
-
-6. Verification completed
-
-The five updated document pairs retain their required page counts. Their canonical DOCX/PDF body-text comparisons passed, and all 24 candidate pages—14 résumé/private-reference pages plus the 10-page report—were rendered and visually inspected. Twelve original PDF pages are also included as comparison renders.
-
-The final package passed:
-
-82 local integrity and preservation checks, including comparison with the ten actual mounted original documents.
-
-72 portable checks after clean extraction, including source identities, preserved claims, document checks, and byte-for-byte reconstruction of 26 working files.
-
-ZIP CRC, safe-path, collision, and 302 manifest-entry verification.
-
-
-These are package and production checks—not independent résumé acceptance or a new execution of SAS, PostgreSQL, Power BI, or the survival models.
-
-Archive verification · Clean-extraction verification · SHA-256 sidecar
-
-The intended improvement is substantive: hiring managers should now encounter the configurable products, executed analytical programs, domain-specific decisions, and usable applications first. The supporting tools demonstrate the consistency of your approach; governance and validation explain how you controlled the work rather than substituting for what you accomplished.
-
-Independent audit acceptance remains pending. The package contains the originals, candidates, rationale, sources, redlines, and reproduction tools needed to make that decision.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C123-M00309 -->
 
 
-**Attachments in export:** `Independent_Audit_Launch_Prompt(2).md`, `Andrew_Goad_Portfolio_Resume_Audit(2).zip`, `Andrew_Goad_Portfolio_Audit_Report(2).pdf`, `Andrew_Goad_Portfolio_Audit_Report(2).docx`, `00_START_HERE(20260911-074106).md`, `Portfolio_History_and_Positioning(2).md`, `Change_Log(2).md`, `Project_Writeup_Change_Map(2).csv`, `Document_Edit_Register(2).md`, `Synthesis_Claim_Evidence_Cards(2).md`, `Source_Coverage(2).md`, `Andrew_Goad_Portfolio_Resume_Audit_Archive_Validation(2).json`, `Andrew_Goad_Portfolio_Resume_Audit_Verification(2).json`, `Andrew_Goad_Portfolio_Resume_Audit.zip(2).sha256`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
+**Attachments in export:** `Independent_Audit_Launch_Prompt(2).md`, `[Private attachment name omitted]`, `Andrew_Goad_Portfolio_Audit_Report(2).pdf`, `Andrew_Goad_Portfolio_Audit_Report(2).docx`, `00_START_HERE(20260911-074106).md`, `Portfolio_History_and_Positioning(2).md`, `Change_Log(2).md`, `Project_Writeup_Change_Map(2).csv`, `Document_Edit_Register(2).md`, `Synthesis_Claim_Evidence_Cards(2).md`, `Source_Coverage(2).md`, `[Private attachment name omitted]`, `[Private attachment name omitted]`, `[Private attachment name omitted]`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
 
 ---
 
@@ -207,119 +83,11 @@ The broader framing holds: CDS, MSBF, and SSF retain distinct stories. Two bound
 **ChatGPT** · 2026-09-11T04:08:45.867342-04:00 · active path
 
 <!-- BEGIN_MESSAGE C123-M00316 -->
-## Overall judgment
-
-**The new synthesis is substantially stronger. I would preserve its direction and address a small, specific correction set—not restart the portfolio analysis or return to the earlier control-heavy descriptions.**
-
-It now presents your work as **analytical products that someone can configure, investigate, understand and use**, rather than eight repositories competing for space. CDS receives appropriate credit for its executed campaign and development work; MSBF becomes a financing-product and account-lifecycle application; SSF retains its complete statistical workflow; and Metro 2 makes your furnishing expertise tangible. The supporting tools have useful roles without being forced into flagship positions. That interpretation is supported by the included handoffs and owner clarifications. fileciteturn48file4L27-L43 fileciteturn48file4L45-L79
-
-**I also found a genuine document regression:** the candidate résumés lost their direct portfolio-section and MSBF hyperlinks. There are three other bounded wording, traceability and grouping corrections described below.
-
-### Review deliverables
-
-**[Complete second-layer review package](sandbox:/mnt/data/Andrew_Goad_Portfolio_Second_Layer_Review_R1_20260911.zip)**
-
-[Detailed review](sandbox:/mnt/data/Andrew_Goad_Portfolio_Second_Layer_Review_R1_20260911/01_SECOND_LAYER_REVIEW.md) · [Copy/paste return to the résumé and audit chats](sandbox:/mnt/data/Andrew_Goad_Portfolio_Second_Layer_Review_R1_20260911/04_RETURN_TO_RESUME_AND_AUDIT_CHATS.md) · [Career arc and future GitHub profile brief](sandbox:/mnt/data/Andrew_Goad_Portfolio_Second_Layer_Review_R1_20260911/03_CAREER_ARC_AND_GITHUB_CONTENT_BRIEF.md)
-
-This is a separate, source-based review—not the designated Independent Résumé Audit’s acceptance decision. I also helped develop the earlier MSBF framing, so I am not claiming organizational independence from that prior work.
-
-## 1. The most important improvement: the work now has a user and a purpose
-
-The strongest shift is not simply changing “simulator” to “product.” It is explaining **what a reader can investigate through each application**.
-
-| Project | The question it makes inspectable | The differentiated professional signal |
-|---|---|---|
-| **MSBF** | What financing can this merchant support, why was the decision made, and what follows funding? | Credit-product design, decision intelligence and account-lifecycle accountability |
-| **CDS** | What changes when credit strategies or the synthetic foundation change? | Configurable experimentation, campaign execution and explained analytical development |
-| **SSF** | When does modeled attrition emerge, and how do configured sensitivities change predictions for the same cohort? | Applied statistical workflow and disciplined scenario interpretation |
-| **Metro 2** | How would reporting-remediation treatments affect linked attributes, and which cases still require follow-up? | Furnishing-domain depth and longitudinal treatment design |
-| **FDI / ERR** | What deserves investigation before analysis, and what changed between data versions? | Reusable data-fitness and change-diagnostic tools |
-| **ICR / TVM** | How should coverage evidence and elapsed time affect a remediation calculation? | Specialized customer-treatment and financial-method reasoning |
-
-These roles reflect the source package; their hiring significance is my editorial assessment, not measured recruiter feedback. fileciteturn48file4L33-L127
-
-That distinction helps correct an overemphasis in some of my own earlier advice. Precision about governance, source certification and limitations was necessary. **But those controls should explain how you built and evaluated something useful—not substitute for describing what you built.**
-
-The best final story combines both:
-
-> **You build reusable analytical capability, exercise it against meaningful questions, challenge the behavior of its methods, and make the results understandable through a usable application or handoff.**
-
-## 2. Four bounded corrections from the actual deliverables
-
-### A. Restore the lost portfolio hyperlinks
-
-**This is the most consequential document-function issue I found.**
-
-I inspected the actual before/after DOCX hyperlink elements and PDF link annotations—not just the visible text.
-
-| Each résumé | Before | After |
-|---|---:|---:|
-| Used DOCX hyperlinks | 4 | 2 |
-| PDF link annotations | 4 | 2 |
-
-All three before-files contained the page-one LinkedIn/GitHub links, a repeated GitHub profile link at the portfolio section, and a clickable MSBF project title. All three after-files retain only the two page-one links.
-
-The portfolio-section URL is now plain text, and the MSBF title no longer provides a direct click-through. An unused hyperlink relationship left inside the DOCX does not make the visible title clickable. **The same regression appears in the exported PDFs.** [Before/after inspection evidence](sandbox:/mnt/data/Andrew_Goad_Portfolio_Second_Layer_Review_R1_20260911/evidence/hyperlink_before_after.json)
-
-This matters because the revised copy repeatedly promises inspectable evidence. A reader should be able to move from that claim to the project immediately.
-
-**Minimum repair:** restore those two links in each résumé. I would also link the other named project titles to their source-checked destinations when they appear. That is a small navigation improvement, not a redesign. External destination availability should be checked separately; this inspection establishes the embedded-link regression.
-
-### B. Correct “Fixed-version comparison”
-
-The Credit Risk résumé’s MSBF bullet says:
-
-> “Fixed-version comparison expanded reportable structures from 557 to 6,519…”
-
-The source comparison changes the **software version** while holding the **population** fixed. The current phrase reverses what was controlled. The wording appears in the actual edit register’s Credit Risk after-state. fileciteturn48file6L221-L223
-
-Use:
-
-> **“In a fixed-population version comparison, expanded reportable structures from 557 to 6,519…”**
-
-No numerical result needs to change. The Enterprise version already describes the fixed 750-merchant, two-scenario basis appropriately. fileciteturn48file6L164-L167
-
-### C. Repair the source-ID display in the edit register
-
-All **21** human-readable edit records render their source IDs character by character:
-
-> `H, _, M, S, B, F, ;, …`
-
-That is visible in the supplied register, beginning with its first entry. fileciteturn48file6L5-L8
-
-The underlying JSON stores semicolon-delimited strings; the Markdown generator appears to have joined their individual characters. The separate 23-item document claim map has proper source-ID arrays. I checked that map against the actual candidate text: **20 full-paragraph matches and three intended profile-suffix matches, with zero unmatched adaptations**. [Mapping check](sandbox:/mnt/data/Andrew_Goad_Portfolio_Second_Layer_Review_R1_20260911/evidence/actual_document_claim_map_check.json)
-
-This is a **workpaper traceability defect**, not missing evidence or proof that the résumé claims are wrong.
-
-**Minimum repair:** display the intact identifiers or normalize them into arrays before rendering. Regenerate the affected workpaper and its inventory entries.
-
-### D. Separate the supporting-tools paragraph from SSF
-
-On the Enterprise résumé’s third page, **“Supporting data and remediation tools”** follows the SSF bullet without a new peer-level heading. The text identifies separate work, but the layout visually groups it under SSF. The same sequence appears in the after-state record. fileciteturn48file6L171-L173
-
-Give it a compact peer subsection or distinct paragraph treatment.
-
-This is not a request to add four full project entries. It is simply a way to prevent the layout from implying that insurance remediation, financial redress and the Metro 2 sandbox are components of SSF.
-
-## 3. Project-by-project assessment
-
-### MSBF: the broader product story is now right
-
-**The Enterprise treatment is the best-balanced current presentation of MSBF.**
-
-Its four points cover product development, the interactive credit-risk application, policy improvement and operational follow-through. The cash-flow foundation remains substantive; Power BI becomes the application through which a user understands the product; and the funded-account lifecycle is part of the delivery rather than a disconnected appendix. fileciteturn48file6L163-L167
-
-The private three-page positioning document is also substantially more useful. Its second page puts the accepted P03 visual beside the walkthrough. A reader can see the merchant’s request, evidence, decision, performance and servicing context together.
-
-**That is stronger than saying either “built a financing simulator” or “built four dashboards.”**
-
-One opportunity remains in the two-page résumé. Its two MSBF bullets now describe the product and interactive experience well, but the explicit policy-challenge achievement has disappeared. The prior entry named the correction; the new one does not. fileciteturn48file6L38-L55
-
-I would not restore the old metric-heavy treatment. For credit-strategy targets, a short clause such as **“including redesigned constrained-counteroffer logic”** would keep your consequential decision visible within the product description.
+[Private employment-related material omitted from the project history.]
 
 Also preserve these distinctions in future public copy: a new independent product demonstration is not a commercial lending launch; configurable population design is not qualification of arbitrary campaigns; and interactive daily synthetic analytics is not a streaming production feed. The current sources preserve those boundaries without withdrawing the product’s value. fileciteturn48file4L35-L43
 
-### CDS: restoring the campaign was the correct decision
+[Private employment-related material omitted from the project history.]
 
 The **39 runs × 50,000 synthetic applications = 1.95 million decisions** deserves visibility because it is attached to a structured analytical purpose. It is not merely a large row count: the environment was exercised to compare access, affordability, exposure and routing tradeoffs. fileciteturn48file7L344-L352
 
@@ -331,174 +99,7 @@ The latter should not be reduced to “version control.” The work concerns mod
 
 The Power BI distinction is handled well in the new package: it explains **Module 1 version changes**, not the whole Module 2 campaign. Its application explorer makes before/after changes and their workstream context understandable. The two achievements can reinforce one another without borrowing each other’s scope. fileciteturn48file1L65-L85
 
-For the future GitHub profile, I would make this distinction visible rather than presenting CDS as one generic dashboard-and-simulation project.
-
-### SSF: the full system is restored, but its business question is still too implicit
-
-The revised treatment correctly retains the complete workflow: descriptive personas separate from regularized CoxPH, validation, calibration/PH review, risk stratification, same-cohort scenarios, dependency reconstruction and reports. That is important and should not be compressed back into “a CoxPH example.” fileciteturn48file6L215-L217
-
-However, **“time-to-event” still asks a non-specialist reader to infer what event you are studying**.
-
-The original handoff identifies the reference case as synthetic customer retention. I would add one clause:
-
-> **“Directed development and executed a configurable Python time-to-event workflow for synthetic customer-retention analysis…”**
-
-That supplies purpose without making the system sound like an inflexible one-off or claiming real retention improvement. The exact source excerpt is retained in the review’s [selected source anchors](sandbox:/mnt/data/Andrew_Goad_Portfolio_Second_Layer_Review_R1_20260911/evidence/selected_source_anchors.json).
-
-The most valuable technical explanation is how the system keeps comparisons meaningful: descriptive personas do not become predictors; the target cohort stays fixed; the existing fitted model is reused; and dependent features are reconstructed before rescoring. The sources distinguish those implemented controls from future economic optimization. fileciteturn48file7L610-L616
-
-The **0.827 five-fold mean validation concordance** remains useful execution evidence. It must remain concordance—not classification accuracy, external-domain validation or a causal retention result. The current package preserves that correctly. fileciteturn48file7L599-L605
-
-### Metro 2: the domain implementation—not a scale badge—is the differentiator
-
-The broader treatment is justified. It now exposes the configurable reporting population and the relationships among Payment History Profile, status, rating, DOFD, information date and closure, followed by impact-window evaluation and remediation treatment. That is much more representative than one cure/deletion branch. fileciteturn48file6L224-L225
-
-Its strongest career role is to **make your furnishing subject-matter knowledge inspectable in a current implementation**, while leaving actual employer outcomes with the professional record.
-
-Removing the five-million-account execution implication was appropriate. Metro 2 does not need an impressive unverified count to earn prominence for a furnishing or remediation role. The current history explicitly separates configurable size from demonstrated throughput. fileciteturn48file4L69-L79
-
-Keep the important treatment distinction within the larger story: reporting cleanup does not establish cure, and an eligible corrected account can still require review. That demonstrates why this is a domain model rather than a string-replacement utility. fileciteturn48file7L749-L758
-
-### FDI and ERR: useful tools, not failed flagship contenders
-
-The new interpretation is much better.
-
-FDI asks **what selected data properties deserve attention before analysis**. ERR asks **what changed between two versions in population, structure, representation and values**. Those are recurring analytical prerequisites, and their professional relevance does not depend on becoming the largest projects. fileciteturn48file4L81-L103
-
-ERR’s owner-confirmed contribution to CDS is particularly valuable. It shows reuse beyond a standalone tool description. The résumé chat appropriately distinguishes that use from identification of the exact executed revision or closure of the reviewed public source’s defects. fileciteturn48file4L95-L103
-
-For future profile use, retain FDI’s screening and hypothetical-cleanup purpose, but do not lead with unsupported claims in its older dashboard imagery. A positive, bounded tool description is sufficient. Its report-generation methods are original source capabilities; reviewer-generated output files must not become your historical execution evidence. fileciteturn48file7L902-L929
-
-### ICR and TVM: specialized remediation reasoning deserves a clear place
-
-These projects add two different questions: **how customer proof changes coverage treatment**, and **how time affects compensation once an impact amount is specified**.
-
-That is useful domain depth beside your professional remediation history. It does not require attaching unsupported dollar totals, processing-speed claims or production assurances to the projects. fileciteturn48file4L105-L127
-
-The distinction between **proven coverage and favorable short-gap treatment** is important in ICR. The distinction between **principal, daily accrual and periodic capitalization** is important in TVM. Those are substantive financial-method choices, not merely SAS implementation details. fileciteturn48file7L1081-L1091 fileciteturn48file7L1113-L1128
-
-Their conceptual relationship is useful. An executed ICR-to-TVM pipeline is not established, and the current synthesis correctly avoids inventing one. fileciteturn48file4L129-L137
-
-## 4. What I learned about your broader career arc
-
-**The most useful new insight is continuity. This portfolio is not a sudden departure from your prior career. It makes a recurring way of working publicly inspectable.**
-
-Reading the actual career documents alongside the project material reveals a progression:
-
-| Career layer | What the evidence shows | Connection to the portfolio |
-|---|---|---|
-| **Census** | Statistical-production tools, analyst prioritization, exception handling and automated management narratives | Early evidence of building usable analytical workflows—not simply producing datasets |
-| **OCC** | Longitudinal model-data engineering, analytical challenge and decision-ready evidence for economists/examination teams | Population discipline, temporal reasoning, model interpretation and controlled comparison |
-| **Wells Fargo** | Sustained analytical-system ownership, customer remediation, furnishing controls, Decision Forums and operating handoffs | Real institutional accountability and consequences beyond producing an analysis |
-| **Independent portfolio** | Configurable strategy/product/statistical applications and supporting methods | Current implementation that others can inspect, with source-linked explanations and explicit use boundaries |
-
-The career documents remain the authority for the employer facts. The package’s preservation checks do not newly revalidate them against employer records. Its intended professional/portfolio separation is appropriate. fileciteturn48file1L198-L208 fileciteturn48file4L139-L143
-
-### Automated explanation is a long-running capability—not just a new Power BI feature
-
-This stood out in the actual documents.
-
-Your Census experience describes automatically generated management/industry narratives. Your OCC experience connects analytical evidence to decision-ready views and explanations. Wells Fargo adds Decision Forums and reporting feeds. CDS now supplies an application-level **Analyst Interpretation**, and MSBF supplies the merchant evidence/decision/account narrative.
-
-The implication is stronger than “recently learned Power BI”:
-
-> **You have repeatedly designed analytical work so that its meaning travels with its output.**
-
-I preserved the relevant career paragraphs and the CDS build-account excerpt in the [source-anchor record](sandbox:/mnt/data/Andrew_Goad_Portfolio_Second_Layer_Review_R1_20260911/evidence/selected_source_anchors.json). This is continuity of approach—not a claim of shared code across employers or projects.
-
-### You are not moving from governance into building—you were already building
-
-The professional record describes operational tools, pipelines, calculation systems and analytical products. The new portfolio broadens the visible application domains and technology evidence; it does not create the first evidence that you can implement something.
-
-That matters for positioning. The résumé and GitHub profile should not accidentally tell this weaker story:
-
-> An experienced governance professional has recently started building demonstrations.
-
-The more faithful story is:
-
-> **An experienced analytical-system owner is making current implementation, product judgment, strategy experimentation and business-facing explanation publicly inspectable.**
-
-That is an editorial synthesis of the supplied career and project evidence, not an additional title, deployment or managerial-authority claim.
-
-## 5. Résumé selection and presentation
-
-### Two-page Senior Analytics
-
-**The selection is defensible:** MSBF, CDS and SSF provide differentiated evidence rather than three copies of “Python, SQL and governance.”
-
-The page is dense, however. Most primary body text is 8.5 points. I did not observe clipping or overlap, but fitting two pages does not by itself establish easy scanning.
-
-I would improve direct links and project grouping before adding more content. The continuation labels **“Interactive credit-risk intelligence”** and **“Governed model-version evolution”** rely on adjacency to identify MSBF and CDS. A subtle parent-project cue could help a reader scanning bold labels alone.
-
-### Three-page Enterprise
-
-**This is the strongest overall home for the fuller portfolio narrative.**
-
-MSBF has enough room to show the product, application, improvement and operational consequences; CDS and SSF add distinct capabilities. The supporting-tools grouping repair is small.
-
-The approximately 79.9% retained-token figure is not automatically a reason to reject this version. The package openly describes a substantive portfolio-page replacement rather than claiming routine 10–15% tailoring. Restoring obsolete wording to satisfy a percentage would be counterproductive. The separate auditor should assess the disclosed exception and preserved professional content. fileciteturn48file3L28-L32
-
-### Three-page Credit Risk
-
-The SSF/CDS/MSBF/Metro 2 selection is sensible for the stated modeling/validation orientation while OCC remains the professional authority. Correct the comparison label and restore proof links.
-
-For specific credit-strategy roles, MSBF/CDS may lead; for furnishing roles, Metro 2 may lead. That is role-specific selection, not a reason to rebuild the entire portfolio ranking.
-
-### Private references
-
-The MSBF positioning sheet is markedly more usable than the prior one-page treatment. The career brief is still dense, but that is less consequential for a private evidence reference than for an employer-facing résumé.
-
-I would not turn either private document wholesale into a public GitHub README. They serve different readers and contain different levels of detail.
-
-## 6. Implications for your main GitHub profile
-
-**The future profile should be a map into the work—not a pasted résumé, an audit ledger or an eight-project gallery with equal emphasis.**
-
-I would organize it around three featured analytical experiences:
-
-**MSBF explains a financing decision and account lifecycle.**  
-**CDS explains strategy tradeoffs and analytical version changes.**  
-**SSF explains time-to-event behavior and scenario sensitivity.**
-
-Then give Metro 2 a visible furnishing/remediation route, followed by compact sections for FDI/ERR and ICR/TVM.
-
-That gives all eight projects a positive role while keeping the front page selective.
-
-### Show the genuine developmental relationships
-
-The owner-confirmed **ERR → CDS use** and **CDS → MSBF counteroffer-method adaptation** are valuable. They demonstrate reuse and learning across projects.
-
-But keep the relationship labels precise. An unlabeled diagram connecting every project in one chain could imply an implemented integrated pipeline that does not exist. The current report appropriately separates actual owner-confirmed use, method transfer and conceptual adjacency. fileciteturn48file1L169-L184
-
-### Curate the proof images rather than promoting every existing graphic
-
-The accepted MSBF P03 example and CDS Release Impact Explorer are strong potential front-door assets. They show something the user can understand and investigate.
-
-For SSF and the smaller prototypes, select proof surfaces with the original review qualifications in mind. A polished image with unsupported metrics or misleading method arrows is not made reliable by placing it on a better profile. **A strong textual project card is preferable to a misleading visual.**
-
-No new visual or technical repair was performed here. Before an actual profile update, we should read the then-current profile README, check the intended outgoing links and select the correct public source editions. The supplied package records dated source observations—not a fresh live-GitHub audit. fileciteturn48file8L43-L49
-
-## 7. What I actually verified
-
-I matched the uploaded archive and sidecar at **39,130,783 bytes**, performed outer ZIP CRC/path/collision checks, confirmed clean extracted-member byte equality, and rechecked all **302 governed manifest hashes** after review.
-
-I reran the supplied portable verifier unchanged: **72 checks passed, zero failures or skips**. That corroborates its package and preservation controls. I did **not** rerun the separate preparer-local 82-check mode or treat these counts as proof of native project correctness.
-
-I also inspected actual before/after hyperlinks, checked the 23 document claim mappings against the candidate text, and rendered and visually inspected all **14 candidate résumé/private-reference PDF pages**. The precise inspection scope and limitations are retained in the [verification record](sandbox:/mnt/data/Andrew_Goad_Portfolio_Second_Layer_Review_R1_20260911/evidence/SECOND_LAYER_VERIFICATION.json).
-
-No résumé, source carrier, accepted image, project code, Git ref or public repository was modified. This was not a new model run, SAS/PostgreSQL execution, Power BI refresh, ATS test or independent employer-fact audit.
-
-## Recommended next disposition
-
-**Keep the synthesis. Repair the links, comparison label and source-ID display; separate the supporting-tools grouping; and consider the short SSF-purpose and MSBF-redesign clauses.**
-
-Coordinate that bounded return with the designated résumé auditor rather than creating another parallel approval process. The accompanying [return prompt](sandbox:/mnt/data/Andrew_Goad_Portfolio_Second_Layer_Review_R1_20260911/04_RETURN_TO_RESUME_AND_AUDIT_CHATS.md) gives the preparer the exact issues without inviting another broad rewrite.
-
-The strongest overall story is now clearer:
-
-> **Your institutional experience establishes consequential analytical accountability. Your portfolio shows how that judgment becomes configurable methods, usable applications, controlled experimentation and understandable decisions.**
-
-That is the proposition I would carry forward into your GitHub profile—not simply that you have eight repositories, and not merely that you document and validate them carefully.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C123-M00316 -->
 
 
@@ -581,7 +182,7 @@ These figures measure **literal source-word retention**, not factual preservatio
 
 | RésuméPagesCorrected files                      |       |                                                                                                                                                                                                                                                                                       |
 | ----------------------------------------------- | ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Senior Analytics & Applied Data Science**     | **2** | [Word](sandbox:/mnt/data/Portfolio_Resume_Correction/02_AFTER/RESUMES/Andrew_R_Goad_Senior_Analytics_Applied_Data_Science_Resume.docx) · [PDF](sandbox:/mnt/data/Portfolio_Resume_Correction/02_AFTER/RESUMES/Andrew_R_Goad_Senior_Analytics_Applied_Data_Science_Resume.pdf)         |
+| **Senior Analytics & Applied Data Science**     | **2** | [Word](sandbox:/mnt/data/Portfolio_Resume_Correction/02_AFTER/RESUMES/Andrew_R_Goad_Senior_Analytics_Applied_Data_Science_Resume.docx) · [PDF](sandbox:/mnt/data/Portfolio_Resume_Correction/02_AFTER/RESUMES/[Private attachment name omitted])         |
 | **Enterprise Data Strategy & Decision Systems** | **3** | [Word](sandbox:/mnt/data/Portfolio_Resume_Correction/02_AFTER/RESUMES/Andrew_R_Goad_Enterprise_Data_Strategy_Decision_Systems_Resume.docx) · [PDF](sandbox:/mnt/data/Portfolio_Resume_Correction/02_AFTER/RESUMES/Andrew_R_Goad_Enterprise_Data_Strategy_Decision_Systems_Resume.pdf) |
 | **Credit Risk Modeling & Model Validation**     | **3** | [Word](sandbox:/mnt/data/Portfolio_Resume_Correction/02_AFTER/RESUMES/Andrew_R_Goad_Credit_Risk_Modeling_Validation_Resume.docx) · [PDF](sandbox:/mnt/data/Portfolio_Resume_Correction/02_AFTER/RESUMES/Andrew_R_Goad_Credit_Risk_Modeling_Validation_Resume.pdf)                     |
 
@@ -642,7 +243,7 @@ These are **preparer correction, document, and package checks**—not an indepen
 <!-- END_MESSAGE C123-M00318 -->
 
 
-**Attachments in export:** `Independent_Audit_Launch_Prompt(4).md`, `Focused_Correction_Report(2).docx`, `Focused_Correction_Report(2).pdf`, `Andrew_Goad_Portfolio_Resume_Correction(2).zip`, `Andrew_Goad_Portfolio_Resume_Correction_Verification(2).json`, `Document_Edit_Register(4).md`, `Change_Log(3)(2).md`, `Correction_Disposition_Register(2).csv`, `Hyperlink_QA(2).json`, `Andrew_R_Goad_Credit_Risk_Modeling_Validation_Resume(3)(2).pdf`, `Andrew_R_Goad_Credit_Risk_Modeling_Validation_Resume(3)(2).docx`, `Andrew_R_Goad_Enterprise_Data_Strategy_Decision_Systems_Resume(3)(2).pdf`, `Andrew_R_Goad_Enterprise_Data_Strategy_Decision_Systems_Resume(3)(2).docx`, `Andrew_R_Goad_Senior_Analytics_Applied_Data_Science_Resume(7)(2).pdf`, `Andrew_R_Goad_Senior_Analytics_Applied_Data_Science_Resume(2)(2).docx`, `Baseline_Chain_Comparison(2).csv`, `Baseline_Authority(2).md`, `00_START_HERE(20260911-110045)(2).md`, `Andrew_Goad_Portfolio_Resume_Correction_Archive_Validation(2).json`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
+**Attachments in export:** `Independent_Audit_Launch_Prompt(4).md`, `Focused_Correction_Report(2).docx`, `Focused_Correction_Report(2).pdf`, `[Private attachment name omitted]`, `[Private attachment name omitted]`, `Document_Edit_Register(4).md`, `Change_Log(3)(2).md`, `Correction_Disposition_Register(2).csv`, `Hyperlink_QA(2).json`, `Andrew_R_Goad_Credit_Risk_Modeling_Validation_Resume(3)(2).pdf`, `Andrew_R_Goad_Credit_Risk_Modeling_Validation_Resume(3)(2).docx`, `Andrew_R_Goad_Enterprise_Data_Strategy_Decision_Systems_Resume(3)(2).pdf`, `Andrew_R_Goad_Enterprise_Data_Strategy_Decision_Systems_Resume(3)(2).docx`, `Andrew_R_Goad_Senior_Analytics_Applied_Data_Science_Resume(7)(2).pdf`, `Andrew_R_Goad_Senior_Analytics_Applied_Data_Science_Resume(2)(2).docx`, `Baseline_Chain_Comparison(2).csv`, `Baseline_Authority(2).md`, `00_START_HERE(20260911-110045)(2).md`, `[Private attachment name omitted]`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
 
 ---
 
@@ -692,209 +293,11 @@ Focused checks now pass: 82/82 verifier checks, restored links, corrected labeli
 **ChatGPT** · 2026-09-11T07:45:49.571209-04:00 · active path
 
 <!-- BEGIN_MESSAGE C123-M00328 -->
-## Overall conclusion
-
-**The bounded corrections are implemented, and I found no new blocking regression within this second-layer review.** I would retain the corrected wording and page architecture and let the designated auditor complete the focused acceptance decision—not initiate another portfolio rewrite.
-
-This conclusion comes from the **actual corrected files, retained R1 files, original approved-baseline evidence, Word hyperlink structures, PDF annotations, rendered pages, and reproduction checks**, rather than the preparer’s summary alone.
-
-**The prior Independent Audit HOLD is not lifted by this review.** The remaining formal question is whether the designated auditor accepts the disclosed cumulative refresh as the new governing résumé family. The correction package correctly preserves that boundary. fileciteturn53file0L13-L18
-
-### Review deliverables
-
-**[Complete second-layer review R2 package](sandbox:/mnt/data/Andrew_Goad_Portfolio_Second_Layer_Review_R2_20260911.zip)** — approximately 1.1 MB.
-
-[Detailed focused review](sandbox:/mnt/data/Andrew_Goad_Portfolio_Second_Layer_Review_R2_20260911/01_SECOND_LAYER_FOCUSED_REVIEW.md) · [Copy/paste return to the résumé and audit chats](sandbox:/mnt/data/Andrew_Goad_Portfolio_Second_Layer_Review_R2_20260911/02_RETURN_TO_RESUME_AND_AUDIT_CHATS.md) · [Verification record](sandbox:/mnt/data/Andrew_Goad_Portfolio_Second_Layer_Review_R2_20260911/04_REVIEW_VERIFICATION.json)
-
-## 1. Correction-by-correction assessment
-
-The conclusions below describe **second-layer verification**, not formal closure in the designated auditor’s register.
-
-| Matter | What I verified | Assessment |
-|---|---|---|
-| **F-001 — CDS loss-claim regression** | The incomplete Expected Loss phrase is removed from the Credit Risk campaign bullet and synchronized current wording. The qualified toolkit treatment remains. | **Correction verified** |
-| **F-002 — Baseline lineage** | The three original approved PDFs match their exact audit-master members and manifest identities. The four states and cumulative comparisons reconcile. | **Provenance correction verified; baseline acceptance remains separate** |
-| **F-003 / SLR-04 — Enterprise hierarchy** | Supporting tools now have a distinct peer-level heading and their own following paragraph. | **Correction verified** |
-| **F-004 / SLR-03 — Source-ID rendering** | All 21 fields contain complete identifier arrays; human-readable IDs preserve the original memberships. | **Correction verified** |
-| **F-005 — Senior SSF performance posture** | Senior omits the 0.827 clause. Credit Risk retains concordance and `PASS_WITH_REVIEW` in the same bullet. | **Correction verified** |
-| **SLR-01 — Lost proof links** | Actual Word hyperlinks and PDF URI annotations agree at 6/6, 6/6 and 7/7. | **Correction verified** |
-| **SLR-02 — Comparison label** | Credit Risk now correctly says “In a fixed-population version comparison.” | **Correction verified** |
-| **SSF purpose refinement** | All three entries explicitly identify synthetic customer-retention analysis. | **Refinement verified** |
-| **Senior MSBF ownership refinement** | The existing product bullet now includes redesigned constrained-counteroffer logic. | **Refinement verified** |
-
-The important corrections are visible in the delivered résumé pages: Credit Risk preserves the qualified SSF result, removes the incomplete CDS loss claim, and corrects the MSBF comparison; Enterprise separates the supporting tools; Senior incorporates both purpose/ownership refinements. fileciteturn53file1L70-L90 fileciteturn53file2L151-L158 fileciteturn53file3L234-L243
-
-## 2. The baseline correction is substantive—and now properly handled
-
-This was the most important issue added by the designated audit.
-
-The package now clearly distinguishes:
-
-**Original approved → intermediate OCC/MSBF refresh → held R1 portfolio submission → corrected candidate.**
-
-These are no longer described as interchangeable “before” files. The current authority record also states that later accepted factual corrections remain controlling where older baseline wording conflicts. fileciteturn53file0L13-L18
-
-I verified the three recovered PDFs against the **exact archive members and corresponding manifest entries**, then independently reproduced all 18 continuity comparisons. The 36 endpoint hashes match their registered identities, and the nine earlier auditor comparison results reproduce.
-
-The relevant distinction is:
-
-| Résumé | Held R1 → corrected | Original approved → corrected |
-|---|---:|---:|
-| Senior Analytics | **99.1%** | **69.8%** |
-| Enterprise Data Strategy | **100.0%** | **58.5%** |
-| Credit Risk | **99.8%** | **55.4%** |
-
-These are retained-source-word measures using the documented comparison method—not percentages of facts preserved or measures of résumé quality. fileciteturn53file0L22-L32
-
-**Both of the following statements are therefore true:**
-
-The latest correction is narrowly bounded relative to R1.
-
-The complete résumé refresh is substantially larger relative to the original approved family.
-
-My preceding second-layer review’s preservation conclusions concerned the supplied immediate-before-to-R1 comparison. They did **not** establish full original-approved-to-R1 continuity. This package now supplies and correctly labels that missing comparison, and I verified it rather than carrying the narrower comparison forward as baseline authority.
-
-I agree with the preparer’s treatment: **do not restore obsolete wording merely to increase a retention percentage.** The proper next step is an explicit decision on the disclosed cumulative refresh. Correcting the lineage makes that decision possible; it does not automatically make the decision.
-
-## 3. The hyperlink repair is complete at the document level
-
-This is no longer just visible URL text or an unused relationship inside a Word file.
-
-I inspected the **used Word hyperlink elements, their displayed anchor text and targets, and the corresponding PDF annotations**.
-
-| Résumé | Held R1 Word links | Corrected Word links | Corrected PDF links |
-|---|---:|---:|---:|
-| Senior Analytics | 2 | **6** | **6** |
-| Enterprise Data Strategy | 2 | **6** | **6** |
-| Credit Risk | 2 | **7** | **7** |
-
-The portfolio-section GitHub links and MSBF title links are restored in all three. CDS and SSF titles are linked wherever featured, and Credit Risk additionally links Metro 2. The targets agree between the Word and PDF representations, and the PDF clickable regions cover the intended text. [Actual document inspection](sandbox:/mnt/data/Andrew_Goad_Portfolio_Second_Layer_Review_R2_20260911/evidence/independent_document_inspection.json)
-
-That is **six restored instances plus seven additional named-project links**, beyond the six header links already present in R1.
-
-This repair has practical hiring-facing value: the résumé now gives a reader a direct route from a claim to the work sample. The portfolio no longer merely promises inspectable evidence while making the reader search for it.
-
-**Scope qualification:** I verified the embedded document actions and target identities. I did not freshly test every destination’s live availability or click behavior across different PDF viewers. This is not a new live-GitHub certification.
-
-## 4. The claim corrections preserve the accomplishments
-
-### CDS: removal was preferable to crowding the bullet
-
-The designated audit expressly allowed either the full local controlled formulation or removal of Expected Loss from the affected claim. The preparer chose the latter.
-
-That was the better editorial choice for this particular bullet. The reader still sees the substantive campaign:
-
-> 39 runs of 50,000 synthetic applications each, producing 1.95M decisions, with retained parameters and comparisons of offers, modeled exposure and review/decline routing. fileciteturn53file1L76-L80
-
-The correction does **not** eliminate the project’s comparative-loss mechanics from the evidence bank. It prevents a compressed sentence from implying more than its local qualification supports. The detailed toolkit formulation remains available. fileciteturn53file1L106-L109
-
-The fresh contextual scan returned **nine locally qualified Expected Loss occurrences, 29 classified frozen/source exemptions, and zero failures** within its defined scope. Those are text occurrences across candidate, policy and mapping records—not nine unique accomplishments.
-
-I also confirmed that **only the `wording` field of `SYN::CDS::02` changed among the 17 synthesis records**. The other 16 remain equal to R1. Historical source quotations were not rewritten to make the old problem disappear.
-
-### SSF: purpose is a better use of compressed space than an isolated score
-
-Adding **“synthetic customer-retention analysis”** is a useful improvement. It gives the reader a business question before asking them to interpret the statistical methods.
-
-The Senior version no longer carries the performance number. It still describes the complete workflow: personas/model separation, cross-validation, calibration, proportional-hazards review, risk stratification, scenarios and reports. fileciteturn53file3L242-L243
-
-The Credit Risk version preserves the more detailed performance evidence, with **0.827 five-fold mean validation concordance and `PASS_WITH_REVIEW` together**. fileciteturn53file1L71-L75
-
-**That is appropriate evidence allocation, not weakening the project.** The general résumé communicates the purpose and delivered workflow; the method-oriented résumé carries the result and its qualification.
-
-### MSBF: the product story and your policy judgment now coexist
-
-The Senior entry now says that the platform connects financing terms to **redesigned constrained-counteroffer logic**, decision authority, monitoring and servicing. That restores the consequential action without adding another bullet or another metric. fileciteturn53file3L234-L237
-
-This is the balance I wanted from the earlier review:
-
-**The system is substantial and usable—and you made important decisions about how it should behave.**
+[Private employment-related material omitted from the project history.]
 
 The Credit Risk wording also now correctly identifies what was held constant in the 557→6,519 comparison. It remains a **version comparison on a fixed population**, not a fixed-version experiment or an increase in real customer offers. fileciteturn53file1L81-L86
 
-## 5. The Enterprise hierarchy repair works visually
-
-On Enterprise page 3, **“Supporting data and remediation tools”** is now a separate heading after the SSF block. Its descriptive paragraph remains below it.
-
-The separation is evident in the actual rendered page, not merely in the text extraction. The supporting projects no longer visually appear to be SSF components. fileciteturn53file2L151-L158
-
-This was a useful correction because the portfolio strategy depends on **complementary but distinct products and tools**. Layout should not accidentally invent a common implementation relationship.
-
-The substantive supporting-tool description is preserved. There was no need to turn it into five additional résumé entries.
-
-## 6. The physical changes are genuinely bounded relative to R1
-
-My separate paragraph comparison found only the declared résumé-body changes:
-
-| Résumé | Changed body content |
-|---|---|
-| Senior Analytics | Existing MSBF product paragraph; existing SSF paragraph |
-| Enterprise Data Strategy | Existing SSF purpose paragraph; separation of the supporting-tools heading and paragraph |
-| Credit Risk | Existing SSF purpose paragraph; CDS campaign wording; MSBF comparison wording |
-
-All pre-portfolio paragraphs and professional/toolkit table XML remain unchanged from R1. The Word style definitions also remain unchanged.
-
-Each corrected DOCX differs internally from R1 only in:
-
-```text
-word/document.xml
-word/_rels/document.xml.rels
-docProps/core.xml
-```
-
-Those changes correspond to body text/grouping, hyperlinks and candidate metadata. I found **zero direct run-size changes across 45,433 matched text characters** inspected in the reviewer-written comparison. This independently corroborates the no-font-reduction claim; it is not merely the preparer’s recorded Boolean. [Bounded document comparison](sandbox:/mnt/data/Andrew_Goad_Portfolio_Second_Layer_Review_R2_20260911/evidence/independent_document_inspection.json)
-
-I also verified preservation of the **249 original claim objects, 17 original stories, 39 capability rows, six owner-grounded story additions, owner clarification records, relationship records and role-allocation proposals**. Both private-reference DOCX/PDF pairs remain byte-identical to R1. [Structured preservation evidence](sandbox:/mnt/data/Andrew_Goad_Portfolio_Second_Layer_Review_R2_20260911/evidence/frozen_record_preservation.json)
-
-Again, that is **R1-to-corrected preservation**. It must not be generalized into a claim that the entire family is unchanged from the original approved PDFs.
-
-## 7. Render and usability assessment
-
-I freshly converted all three corrected DOCX files through the container’s LibreOffice-based renderer.
-
-**All eight resulting résumé pages matched the supplied PDF pages in both extracted text and rendered pixels at 144 dpi.** This is stronger than checking that both versions happen to have the same page count. [Independent render comparison](sandbox:/mnt/data/Andrew_Goad_Portfolio_Second_Layer_Review_R2_20260911/evidence/independent_docx_render_comparison.json)
-
-I then visually inspected all **eight résumé pages plus the six correction-report pages**. I did not observe clipping, overlap, malformed glyphs, a stranded correction heading or new overflow.
-
-The two earlier nonblocking observations remain: **Senior is dense**, and **Enterprise page 2 has unused lower space**. Neither was introduced by this correction. I do not recommend another aesthetic reflow to close the focused return.
-
-The six unchanged private-reference pages were **not** counted as newly rendered or newly visually reviewed in this cycle.
-
-## 8. Portfolio coverage and career positioning remain strong
-
-The corrected family retains the useful role differentiation:
-
-**Senior Analytics** gives MSBF, CDS and SSF enough substance to demonstrate a financing/lifecycle application, executed strategy experimentation and a statistical workflow.
-
-**Enterprise Data Strategy** remains the strongest expanded home for the combination of product design, evidence architecture, decision explanation, controlled improvement and operational follow-through. Its MSBF treatment still leads with both the product and the user experience. fileciteturn53file2L132-L150
-
-**Credit Risk** carries the more method-specific SSF treatment, the CDS campaign, MSBF’s product/decision logic, and Metro 2’s furnishing-domain implementation. The professional OCC section remains separate from those independent demonstrations. fileciteturn53file1L68-L90
-
-My broader interpretation is unchanged:
-
-> **Your professional history establishes consequential analytical accountability. The portfolio makes your current methods, configurable applications, controlled experiments and decision explanations available for inspection.**
-
-The latest corrections make that story more defensible and easier to access. They do not require a new career thesis.
-
-For the eventual GitHub profile update, the restored proof routes are particularly useful. The same selective structure can carry forward after the appropriate acceptance and authorization: featured analytical applications, a furnishing/remediation route, and proportionate supporting tools. This review did not authorize or perform that external update.
-
-## 9. Verification and remaining decision
-
-The supplied correction carrier reproduced **56,947,556 bytes** and SHA-256:
-
-```text
-20c058c14281467e2bb62c19505b7f871f5b0c77bd8fbf183ceb4c8d557d7ffa
-```
-
-The archive passed CRC, safe-path, duplicate and case-fold checks. All **507 extracted files** matched their ZIP-member bytes, and the **504 governed manifest entries** reconciled with the physical population and the three documented exclusions.
-
-The unchanged verifier returned **82/82 PASS from clean extraction**, including reproduction of 104 text/JSON targets and all uncompressed members of the three corrected Word packages. I separately checked the document structures, baseline calculations, preservation and renders described above. The original correction archive and extracted source population remained unchanged after review. [Final nonmutation check](sandbox:/mnt/data/Andrew_Goad_Portfolio_Second_Layer_Review_R2_20260911/evidence/final_input_nonmutation.json)
-
-**My second-layer stop point is: corrections verified; no new blocking finding within scope; no additional content correction requested.**
-
-The designated auditor still needs to issue the formal finding dispositions and decide whether this cumulative refresh becomes the new governing baseline and clears its render gate. The sources correctly reserve that authority. fileciteturn52file2L184-L201
-
-**I would proceed with that focused decision on this exact corrected set—not another round of re-describing the projects or reworking the résumés.**
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C123-M00328 -->
 
 
@@ -1125,7 +528,7 @@ f2b9fb93acfdb6516c57092ad70211e61667fe2a1a052e69adc7fa098a919863
 <!-- END_MESSAGE C123-M00329 -->
 
 
-**Attachments in export:** `Andrew_Goad_Portfolio_Resume_Correction_Focused_Reaudit_Results_20260911(2).zip`, `00_DISPOSITION(3).md`, `01_INDEPENDENT_FOCUSED_REAUDIT_REPORT(3).md`, `02_FINDING_CLOSURE_REGISTER(3).csv`, `03_INDEPENDENT_CHECK_REGISTER(2).csv`, `04_ACCEPTED_BASELINE_IDENTITIES(2).csv`, `05_BASELINE_AUTHORITY_DECISION(2).md`, `06_VISUAL_LINK_AND_PARITY_REVIEW(2).md`, `07_INDEPENDENT_REPRODUCTION_EVIDENCE(2).json`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
+**Attachments in export:** `[Private attachment name omitted]`, `00_DISPOSITION(3).md`, `01_INDEPENDENT_FOCUSED_REAUDIT_REPORT(3).md`, `02_FINDING_CLOSURE_REGISTER(3).csv`, `03_INDEPENDENT_CHECK_REGISTER(2).csv`, `04_ACCEPTED_BASELINE_IDENTITIES(2).csv`, `05_BASELINE_AUTHORITY_DECISION(2).md`, `06_VISUAL_LINK_AND_PARITY_REVIEW(2).md`, `07_INDEPENDENT_REPRODUCTION_EVIDENCE(2).json`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
 
 ---
 

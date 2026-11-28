@@ -1,4 +1,4 @@
-# Independent Résumé & Job Alignment Audit
+# Selected project references from a mixed conversation
 
 ## Part 01
 
@@ -11,29 +11,7 @@
 **Andrew** · 2026-09-11T03:36:38.883000-04:00 · active path
 
 <!-- BEGIN_MESSAGE C099-M00077 -->
-Worked for 58m 32s
-
-Portfolio synthesis and independent-audit submission prepared
-
-The updated materials now present your portfolio as a connected body of configurable analytical products, strategy-testing environments, data tools, and remediation applications—not eight repositories competing for equal résumé space.
-
-The central proposition is:
-
-> You build reusable analytical capability, improve it through controlled development, and connect its results to business understanding and the next operational step.
-
-
-
-I created revised résumé and private-reference audit candidates, updated the portfolio records and narrative materials, and preserved the actual before-files. The accepted résumé originals have not been overwritten.
-
-Complete audit package
-
-Download the complete portfolio and résumé audit submission — approximately 39 MB
-
-Read the 10-page audit report — PDF · Editable Word report
-
-Open the independent-audit launch prompt · Package start guide
-
-The package includes the evidence needed to evaluate what was ingested, what changed in the interpretation, what changed physically in the deliverables, and what remains qualified.
+[Private employment-related material omitted from the project history.]
 
 1. The portfolio history now tells the fuller story
 
@@ -51,113 +29,11 @@ SSF and Metro 2 retain their complete system identities. SSF is a configurable s
 
 The history also records your newly confirmed ERR → CDS use and CDS → MSBF counteroffer-method adaptation. Those owner accounts are separated from questions they do not resolve, such as the exact executed ERR revision or line-by-line code ancestry.
 
-Read the full portfolio history and positioning write-up
-
-2. What changed in the write-ups—and why
-
-Area	Earlier compression risk	Revised treatment	Intended hiring-manager signal
-
-CDS	Campaign volume demoted too broadly; reconciliation could become the entire identity	Configurable strategy environment, executed campaign, workstream-governed realism improvements, and automated version explanations	Analytical product design, substantive execution, and controlled evolution
-MSBF	Evidence, counteroffer controls, and packaging overshadowed the product and user experience	Financing-product demonstration, substantial cash-flow foundation, active lifecycle, and first-class Power BI credit-risk application	Product judgment, credit strategy, account analytics, and business usability
-SSF	A fitted CoxPH example or architecture-challenge story	Full configurable workflow through personas/model separation, validation, scenarios, dependency reconstruction, and reporting	Current statistical and Python execution joined to analytical delivery
-Metro 2	Cure/recovery distinctions crowded out the broader reporting model	Customizable population/profile mix, linked reporting attributes, pre-implementation treatment testing, and unresolved-follow-up flags	Tangible furnishing expertise and reusable remediation-strategy design
-FDI	Correctness qualifications could become the whole description	Pre-model screening, inspectable assumptions, hypothetical cleanup, and differentiated reporting methods	Attention to input fitness before downstream analysis
-ERR	Supporting comparator treated largely in isolation	Dataset-version diagnostics and the owner-confirmed contribution to CDS’s release-analysis workflow	Reusable data tools and interpretable change evidence
-ICR / TVM	Supporting status could imply little professional value	Specialized coverage-adjustment and time-redress examples that complement the professional remediation record	Domain depth and requirements-to-calculation translation
-
-
-These are changes in emphasis, selection, and supported ownership interpretation. They do not promote synthetic results into employer outcomes or convert unresolved prototype findings into completed repairs.
-
-Open the substantive change log · Eight-project before/after change map
-
-3. Updated résumé and private-reference candidates
-
-The résumé candidates preserve the existing family and employer evidence while giving the selected portfolio projects enough space to retain their actual purpose.
-
-Candidate	Main adjustment	Files
-
-Senior Analytics & Applied Data Science — 2 pages	Three named projects and five substantive portfolio points: MSBF product/application, CDS campaign/version evolution, and SSF statistical workflow	Word · PDF
-Enterprise Data Strategy & Decision Systems — 3 pages	Expanded product, Power BI, lifecycle, campaign, and change-explanation treatment; supporting tools retained economically	Word · PDF
-Credit Risk Modeling & Model Validation — 3 pages	OCC remains the professional modeling authority; portfolio emphasizes SSF, CDS, MSBF, and the relevant Metro 2 testbed	Word · PDF
-Executive Career & Résumé Tailoring Brief — 3 pages	Current portfolio descriptions, relationships, and future-use controls synchronized; professional sections preserved	Word · PDF
-MSBF Professional Positioning — 3 pages	Replaces the compressed one-page treatment with the product story, P01–P04 roles, original P03 visual, and focused interview options	Word · PDF
-
-
-Actual before/after impact
-
-Document	Pages before → after	Before-word tokens retained*
-
-Senior Analytics	2 → 2	88.3%
-Enterprise Data Strategy	3 → 3	79.9%
-Credit Risk	3 → 3	81.0%
-Private career brief	3 → 3	93.9%
-MSBF private positioning	1 → 3	Substantially rewritten
-
-
-*This is an ordered, case-normalized word-token comparison—not a percentage of facts preserved.
-
-The two expanded résumés exceed an ordinary 10–15% tailoring change. Their portfolio pages required substantive replacement, including removal of stale five-million-account and immutable-evidence wording. The package expressly asks the auditor to assess that bounded exception rather than presenting it as compliance with the normal preservation percentage.
-
-All professional-experience paragraphs remain text-identical in the three résumé copies, including Wells Fargo, OCC, and Census context. Their professional profile prefixes are also unchanged; only the final current-portfolio sentence changes.
-
-4. The auditor receives the actual evidence—not just this summary
-
-The submission contains preserved before-files and a corresponding after-state, with:
-
-Literal document changes. Twenty-one edit records, full before/after body extracts, unified diffs, and five HTML redlines show what was replaced or removed. A separate source map covers 23 actual résumé bullet/profile adaptations.
-
-Portfolio claim evidence. All 249 original claim objects and 17 original interview-story objects remain unchanged. The update adds 17 separately identified synthesis claims and six owner-grounded interview candidates, rather than rewriting the original findings as new history.
-
-Sources and relationship controls. The original eight handoffs, all seven feedback-update packages, accepted OCC authority, latest owner clarifications, earlier CDS Power BI build account, selected original visuals, and MSBF Power BI requirements are included. The source register resolves 35 package-level source IDs, while the handoffs retain their original detailed namespaces.
-
-Updated working deliverables. Eight integration records, eight reusable narratives, the inventory and capability matrix, the portfolio language bank, and history, summary/LinkedIn, skills, interview, and tailoring supplements are supplied.
-
-The 39 original capability-priority ratings remain preserved. New role-specific allocation is a separate audit proposal—not a silent rewriting of the prior ratings.
-
-Open the literal document-edit register · Claim evidence cards · Source coverage guide
-
-Historical job-specific skills matrices and OCC interview materials remain preserved inside the accepted source package. The new supplements update prospective portfolio use, without indiscriminately rewriting old applications or disturbing accepted professional claims.
-
-5. Qualifications are visible without dominating the career story
-
-The audit explicitly addresses the few phrases that could otherwise become stronger than the evidence:
-
-Configurability versus demonstrated execution scope. Adjustable population size does not imply that every scale or fresh-campaign route has completed the same validation.
-
-Interactive credit-risk intelligence versus streaming infrastructure. MSBF’s daily, time-aware analytical experience is substantive; it is not represented as a live production feed.
-
-Owner-confirmed use versus source-version certification. ERR’s contribution to CDS is now acknowledged, without claiming that this resolves every finding in the separately reviewed comparator.
-
-Run evidence versus immutable storage. SSF’s retained, run-identified evidence remains prominent without claiming write-once storage.
-
-Follow-up flags versus an operating monitoring service. Metro 2 identifies eligible unresolved accounts for downstream attention; it does not inherit MSBF’s daily monitoring implementation.
-
-The original reviews support preserving these distinctions without reducing the projects to their limitations.   
-
-6. Verification completed
-
-The five updated document pairs retain their required page counts. Their canonical DOCX/PDF body-text comparisons passed, and all 24 candidate pages—14 résumé/private-reference pages plus the 10-page report—were rendered and visually inspected. Twelve original PDF pages are also included as comparison renders.
-
-The final package passed:
-
-82 local integrity and preservation checks, including comparison with the ten actual mounted original documents.
-
-72 portable checks after clean extraction, including source identities, preserved claims, document checks, and byte-for-byte reconstruction of 26 working files.
-
-ZIP CRC, safe-path, collision, and 302 manifest-entry verification.
-
-
-These are package and production checks—not independent résumé acceptance or a new execution of SAS, PostgreSQL, Power BI, or the survival models.
-
-Archive verification · Clean-extraction verification · SHA-256 sidecar
-
-The intended improvement is substantive: hiring managers should now encounter the configurable products, executed analytical programs, domain-specific decisions, and usable applications first. The supporting tools demonstrate the consistency of your approach; governance and validation explain how you controlled the work rather than substituting for what you accomplished.
-
-Independent audit acceptance remains pending. The package contains the originals, candidates, rationale, sources, redlines, and reproduction tools needed to make that decision.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C099-M00077 -->
 
 
-**Attachments in export:** `Independent_Audit_Launch_Prompt(1).md`, `Andrew_Goad_Portfolio_Resume_Audit(1).zip`, `Andrew_Goad_Portfolio_Audit_Report(1).pdf`, `Andrew_Goad_Portfolio_Audit_Report(1).docx`, `00_START_HERE(20260911-073413).md`, `Portfolio_History_and_Positioning(1).md`, `Change_Log(1).md`, `Project_Writeup_Change_Map(1).csv`, `Document_Edit_Register(1).md`, `Synthesis_Claim_Evidence_Cards(1).md`, `Source_Coverage(1).md`, `Andrew_Goad_Portfolio_Resume_Audit_Archive_Validation(1).json`, `Andrew_Goad_Portfolio_Resume_Audit_Verification(1).json`, `Andrew_Goad_Portfolio_Resume_Audit.zip(1).sha256`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
+**Attachments in export:** `Independent_Audit_Launch_Prompt(1).md`, `[Private attachment name omitted]`, `Andrew_Goad_Portfolio_Audit_Report(1).pdf`, `Andrew_Goad_Portfolio_Audit_Report(1).docx`, `00_START_HERE(20260911-073413).md`, `Portfolio_History_and_Positioning(1).md`, `Change_Log(1).md`, `Project_Writeup_Change_Map(1).csv`, `Document_Edit_Register(1).md`, `Synthesis_Claim_Evidence_Cards(1).md`, `Source_Coverage(1).md`, `[Private attachment name omitted]`, `[Private attachment name omitted]`, `[Private attachment name omitted]`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
 
 ---
 
@@ -168,150 +44,7 @@ Independent audit acceptance remains pending. The package contains the originals
 **ChatGPT** · 2026-09-11T04:26:18.523752-04:00 · active path
 
 <!-- BEGIN_MESSAGE C099-M00090 -->
-# Independent Audit Disposition: `HOLD`
-
-**Audit mode:** `BASELINE_CHANGE_GATE` with cross-package and visual controls  
-**Master-audit equivalent:** `HOLD_FOR_CORRECTION`  
-**Source reconciliation:** Not required  
-**New findings:** 1 × `S1`, 2 × `S2`, 2 × `S3`  
-**Résumé or source rewriting performed by Independent Audit:** None
-
-The eight-project synthesis succeeds in its principal interpretive objective. It presents the portfolio as a coherent body of configurable analytical products, strategy-testing environments, statistical workflows, a furnishing/remediation testbed, and supporting data and financial-remediation tools—not eight repositories competing for identical résumé prominence. The package was properly submitted as an audit candidate rather than as an already accepted résumé family. fileciteturn0file1L5-L24
-
-The candidate documents and synchronized working records are **not yet acceptable as the new governing baseline family**. One previously closed critical portfolio-claim boundary has regressed, the résumé baseline lineage understates cumulative change from the independently approved baselines, and the Enterprise résumé creates a false cross-project visual hierarchy.
-
-## Package Integrity and Auditability
-
-The package is fully auditable.
-
-```text
-Input archive size                    39,130,783 bytes
-Input archive SHA-256                 7d422dd8dc4fc77a8c24025c38260a6f7d0466d35e26257f28971a677d713680
-SHA-256 sidecar                       MATCH
-ZIP CRC                               PASS
-Archive entries                       305
-Manifest entries                      302
-Clean-extraction verification         72 / 72 PASS
-```
-
-The package-integrity results correctly identify their scope as archive, record, and document integrity—not native project execution or independent résumé acceptance. fileciteturn0file9L2-L16 The portable checks also confirm preservation of the 249 original claim objects, 17 original stories, separately identified synthesis additions, source resolution, document retention, page geometry, and manifest identity. fileciteturn0file10L9-L35
-
-## Blocking Findings
-
-| Finding | Severity | Disposition |
-|---|---:|---|
-| `PORT-BASE-R1-F-001` | `S1` | Portfolio Expected Loss point-of-claim regression |
-| `PORT-BASE-R1-F-002` | `S2` | Incomplete governing-baseline lineage |
-| `PORT-BASE-R1-F-003` | `S2` | False Enterprise résumé project hierarchy |
-
-### `PORT-BASE-R1-F-001` — Portfolio Expected Loss point-of-claim regression
-
-**Controls:** `FACT-013`, `HND-004`, `DOC-008`
-
-The Credit Risk résumé’s CDS campaign bullet states:
-
-> “…matched comparisons of offers, modeled exposure, comparative Expected Loss and review/decline routing.”
-
-The same formulation appears in the active CDS integration record, reusable narrative, language bank, current synthesis layer, `SYN::CDS::02`, and document claim map. The résumé occurrence is visible in the submitted before/after register. fileciteturn6file5L231-L243
-
-The accepted R3 architecture requires the locally qualified formulation:
-
-> **Current Portfolio — synthetic estimated-PD proxy, LGD, EAD/exposure, and comparative Expected Loss**
-
-at a portfolio risk/loss point of claim. fileciteturn0file26L23-L29 The governing private control likewise requires the synthetic, proxy, exposure, and comparative qualifications at every such point and disclaims calibrated production models, live decisioning, realized performance, and bank production ownership. fileciteturn0file14L295-L301
-
-The page-level “independent portfolio / deterministic synthetic demonstrations / non-production” header and the fully qualified toolkit entry do not cure an incomplete bullet-level claim. This is the same point-of-claim principle that R3 previously closed.
-
-**Exact correction directive:** On every current candidate, synthesis, or regeneration surface, either:
-
-- use the complete local controlled formulation, including `Portfolio` or `Current Portfolio`; or
-- remove Expected Loss from the claim.
-
-Do **not** modify the frozen 249 original claim objects, preserved source sections, historical before-material, or literal redline evidence merely because those records preserve older source terminology.
-
-**Required re-audit:** Current-surface contextual scan; Credit Risk page 3 render review; DOCX/PDF parity; reconciliation of the CDS integration record, narrative, language bank, synthesis card, inventory synthesis fields, and document claim map.
-
-### `PORT-BASE-R1-F-002` — Governing-baseline lineage is incomplete
-
-**Controls:** `SRC-001`, `TLR-001`, `TLR-002`, `HND-003`
-
-The package reports the following immediate working-copy-to-candidate retention:
-
-- Senior Analytics: 88.3%
-- Enterprise: 79.9%
-- Credit Risk: 81.0%
-
-It correctly discloses that the latter two exceed ordinary tailoring and states that the metric measures literal carry-forward rather than facts preserved. fileciteturn0file2L185-L203
-
-The problem is the identity of the comparison source. The documents under `01_BEFORE` are an **intermediate OCC/MSBF baseline refresh**, not the original independently approved résumé baselines. The package nevertheless describes the included before-files as original or accepted in its top-level orientation. The normal governing rule is that approved baselines remain controlling, with approximately 85–90% preservation and 10–15% edge tailoring unless Andrew explicitly requests a baseline redesign. fileciteturn0file14L112-L128
-
-My independent three-state comparison produced:
-
-| Résumé | Approved → intermediate | Intermediate → candidate | Approved → candidate |
-|---|---:|---:|---:|
-| Senior Analytics | 73.4% | 88.7% | **69.9%** |
-| Enterprise Data Strategy | 70.7% | 79.6% | **58.5%** |
-| Credit Risk Modeling & Validation | 67.2% | 81.1% | **55.4%** |
-
-These are retained-source-token percentages using lowercase word tokens, punctuation exclusion, and `SequenceMatcher` with `autojunk=False`. They are not percentages of facts preserved.
-
-The cumulative change is substantial, but it is **not automatically improper**. Andrew expressly submitted a baseline-refresh exception for audit, the professional employer sections remain preserved, and the changes are concentrated in accepted OCC corrections and the portfolio treatment. The correction is therefore about authority and disclosure—not forcing supported content back to stale wording merely to reach 85–90%.
-
-**Exact correction directive:**
-
-1. Relabel `01_BEFORE` as the **immediate prior working/intermediate refresh**.
-2. Identify the three original independently approved baselines by controlled filename and SHA-256 or by an exact reference to the audit master package.
-3. Add the complete Approved → Intermediate → Candidate comparison.
-4. State expressly that the candidate is a proposed cumulative baseline redesign/refresh, not ordinary target-job tailoring.
-5. Do not permit a production or alignment chat to treat the candidates as governing until a subsequent `BASELINE_CHANGE_GATE` accepts them.
-
-**Required re-audit:** Corrected start guide, source register, report baseline section, three-state comparison, and candidate-authority statement.
-
-### `PORT-BASE-R1-F-003` — Enterprise résumé creates a false project hierarchy
-
-**Controls:** `DOC-008`, `VIS-005`, `FACT-012`
-
-On Enterprise résumé page 3, the sequence is:
-
-```text
-Survival Strategy Framework | Python
-• Statistical analytical product: ...
-• Supporting data and remediation tools: ...
-```
-
-The second bullet describes FDI, ERR, ICR, TVM, and Metro 2, but no independent heading separates it from SSF. The visual and semantic hierarchy therefore makes those independent projects appear to be SSF components. fileciteturn6file4L192-L204
-
-That contradicts the package’s otherwise sound three-role portfolio architecture and risks inventing an integrated system relationship that the sources expressly reject.
-
-**Exact correction directive:** Detach the support-tool sentence from the SSF block by giving it its own category heading or clearly separate visual block. Preserve the bounded supporting-tool language. Do not imply a shared interface, common population, or eight-project implementation pipeline.
-
-**Required re-audit:** Enterprise page 3 at 100% zoom, page balance, section continuity, and DOCX/PDF parity.
-
-## Minor Findings
-
-### `PORT-BASE-R1-F-004` — Source IDs are malformed in the Markdown edit register
-
-**Severity:** `S3`  
-**Control:** `HND-001`
-
-`Document_Edit_Register.md` serializes source IDs character by character—for example:
-
-```text
-H, _, M, S, B, F, ; ...
-```
-
-rather than displaying identifiers such as `H_MSBF; H_CDS; H_SSF; O01–O03`. The underlying JSON arrays are intact, so this is not a source-membership failure. The malformed Markdown is nevertheless difficult for a human auditor to use. One such instance appears alongside the Credit Risk profile change. fileciteturn6file3L164-L175
-
-**Correction:** Regenerate the Markdown by joining complete source-ID array elements with semicolons. Do not alter claim wording or source membership.
-
-### `PORT-BASE-R1-F-005` — SSF performance metric loses its local acceptance posture
-
-**Severity:** `S3`  
-**Controls:** `HND-004`, `FACT-013`
-
-The Senior Analytics résumé retains `0.827 five-fold mean validation concordance` in its SSF bullet but omits `PASS_WITH_REVIEW`. The detailed sources require the calibration and PH qualifications and `PASS_WITH_REVIEW` posture to persist. The broader synthesis correctly preserves those conditions. fileciteturn0file2L109-L122
-
-**Correction:** Either add a compact `acceptance: PASS_WITH_REVIEW` qualifier to that same performance bullet or remove the 0.827 metric from the compressed résumé. Do not add more technical inventory to the already dense two-page version.
+[Private employment-related material omitted from the project history.]
 
 ## Portfolio Synthesis That Passes
 
@@ -321,19 +54,14 @@ The revised CDS interpretation is materially stronger and source-faithful. It pr
 
 - user-configurable population, product/score mix, selected bounds, policy, and counteroffer controls;
 - 39 runs × 50,000 synthetic applications = 1.95M repeated strategy decisions;
-- matched-comparison controls;
-- four synthetic-foundation workstreams;
-- owner-confirmed ERR/SAS use feeding Power BI;
-- executive and application-level change explanation;
-- separate 50,000 matched, 21,326 affected, and 58,382 field-difference populations.
 
-The package also correctly avoids converting repeated decisions into unique borrowers or production lending decisions. fileciteturn0file2L64-L85
+[Private employment-related material omitted from the project history.]
 
 ### MSBF
 
 The package now gives appropriate prominence to MSBF as an independent merchant-financing product demonstration and first-class credit-risk application. It correctly distinguishes P01–P04, merchant narratives, funded progression, structure-search improvement, review versus authorization, and the separate funded-path metric. fileciteturn0file2L89-L105
 
-Within the exact synthetic/non-production scope audited here, the September 10 stable v2.1.0 release evidence supports superseding older pending or release-candidate status. It does not establish commercial adoption, real lending, customer outcomes, streaming infrastructure, or employer deployment.
+[Private employment-related material omitted from the project history.]
 
 ### SSF and Metro 2
 
@@ -352,118 +80,7 @@ The following relationship classifications pass:
 - ICR → TVM: conceptual adjacency only.
 - FDI → flagship projects: analytical philosophy, not implemented integration. fileciteturn0file2L138-L183
 
-## Professional and Ownership Non-Regression
-
-The professional record passes focused non-regression:
-
-- Wells Fargo remains the principal evidence of senior regulated analytics, implementation, governance, and institutional outcomes.
-- OCC remains the detailed professional modeling and model-data authority.
-- Census retains complete federal statistical-production context.
-- No formal performance-review direct reports are claimed.
-- Journal and WP-2020-03 method records remain separate.
-- Research support does not become authorship.
-- DFAST, CECL, CoxPH, OLS/pricing, 90-DPD, and supervisory boundaries remain intact.
-- Professional Tableau and portfolio Power BI remain distinct.
-- Portfolio work remains independent synthetic/non-production evidence rather than retroactive employer experience.
-
-The package states that all professional-experience paragraphs and professional profile prefixes were retained in the three résumé copies. fileciteturn0file2L196-L203
-
-## Role-Selection Disposition
-
-The proposed role-specific allocation is accepted as a positioning strategy:
-
-| Role family | Appropriate portfolio order |
-|---|---|
-| General senior analytics / decision systems | MSBF → CDS → SSF |
-| Enterprise data / BI / analytical products | MSBF and CDS lead; SSF adds statistical breadth |
-| Credit risk / modeling / validation | OCC professional evidence leads; SSF, CDS, MSBF, and Metro 2 support |
-| Furnishing / remediation | Metro 2 moves forward; ICR/TVM support professional CPI evidence |
-| Data quality / change diagnostics | FDI and ERR remain economic supporting proof |
-
-This is not a universal project-quality ranking or evidence of recruiter endorsement. The package appropriately describes the hiring effect as an editorial positioning judgment. fileciteturn6file0L33-L60
-
-## Rendering and Visual QA
-
-Independent review confirmed:
-
-```text
-Senior Analytics résumé                  2 pages
-Enterprise Data Strategy résumé          3 pages
-Credit Risk Modeling résumé              3 pages
-Executive Career Brief                   3 pages
-MSBF Professional Positioning            3 pages
-
-Letter geometry                          PASS
-Searchable PDFs                          5 / 5
-Résumé LinkedIn/GitHub links             PRESENT
-DOCX/PDF substantive text parity         PASS
-Clipping or overlap                      NONE
-Broken glyphs                            NONE
-Comments / tracked changes               NONE
-```
-
-The package’s own document controls also report successful page-count and DOCX/PDF parity checks. fileciteturn0file10L309-L355
-
-Three visual observations remain:
-
-- Enterprise page 2 has notable but non-blocking unused lower space.
-- Senior Analytics is close to its practical density ceiling; corrections must replace text rather than add more.
-- Credit Risk’s “active daily monitoring and servicing” language is bounded by the synthetic demonstration context, but interview preparation must describe it as scenario-based lifecycle evidence—not live operations or streaming infrastructure.
-
-Because the required corrections affect all three résumé variants, the **final release render gate remains open**. The corrected documents must be rerendered and rechecked.
-
-## Artifact-Level Disposition
-
-| Artifact | Independent disposition |
-|---|---|
-| Senior Analytics résumé | `PASS_WITH_MINOR_CORRECTION` within overall hold |
-| Enterprise Data Strategy résumé | `HOLD_FOR_CORRECTION` |
-| Credit Risk Modeling & Validation résumé | `HOLD_FOR_CORRECTION` |
-| Executive Career & Résumé Tailoring Brief | `PASS_WITH_OBSERVATIONS`, not yet governing |
-| MSBF Professional Positioning | `PASS_WITH_OBSERVATIONS` |
-| Updated working records and language bank | `HOLD_FOR_CORRECTION` because `SYN::CDS::02` propagates the S1 wording defect |
-| Seventeen new synthesis claims | 16 `READY_QUALIFIED`; 1 `READY_WITH_CORRECTION` |
-
-## Governing Downstream Status
-
-```text
-Eight-project synthesis architecture              SUBSTANTIVELY SUPPORTED
-Current candidate résumé set                      HOLD
-Current working-record synchronization            HOLD_FOR_CORRECTION
-
-Original approved résumé baselines                 GOVERNING
-Candidate baseline replacement                     NOT ACCEPTED
-Target-job tailoring from candidate set            NOT AUTHORIZED
-Employer submission                                NOT AUTHORIZED
-LinkedIn or repository-profile update              NOT AUTHORIZED
-
-Focused correction cycle                           REQUIRED
-Post-correction DOCX/PDF rendering                 REQUIRED
-Focused independent re-audit                       REQUIRED
-```
-
-This should be a **bounded correction cycle**, not another portfolio rewrite. Once the five findings close, the refreshed documents and working records can be reconsidered as the new go-forward baseline family.
-
-## Independent Audit Package
-
-- [Download the complete independent audit results ZIP](sandbox:/mnt/data/Andrew_Goad_Portfolio_Resume_Independent_Audit_Results_20260911.zip)
-- [Download the ZIP SHA-256 sidecar](sandbox:/mnt/data/Andrew_Goad_Portfolio_Resume_Independent_Audit_Results_20260911.zip.sha256)
-- [Open the controlling disposition](sandbox:/mnt/data/Andrew_Goad_Portfolio_Resume_Independent_Audit_Results_20260911/00_DISPOSITION.md)
-- [Open the full audit report](sandbox:/mnt/data/Andrew_Goad_Portfolio_Resume_Independent_Audit_Results_20260911/01_INDEPENDENT_PORTFOLIO_RESUME_AUDIT_REPORT.md)
-- [Open the findings register](sandbox:/mnt/data/Andrew_Goad_Portfolio_Resume_Independent_Audit_Results_20260911/02_FINDINGS_REGISTER.csv)
-- [Open the control matrix](sandbox:/mnt/data/Andrew_Goad_Portfolio_Resume_Independent_Audit_Results_20260911/03_CONTROL_MATRIX.csv)
-- [Open the baseline-authority assessment](sandbox:/mnt/data/Andrew_Goad_Portfolio_Resume_Independent_Audit_Results_20260911/04_BASELINE_AUTHORITY_ASSESSMENT.md)
-- [Open the three-state baseline comparison](sandbox:/mnt/data/Andrew_Goad_Portfolio_Resume_Independent_Audit_Results_20260911/04_BASELINE_CHAIN_COMPARISON.csv)
-- [Open the claim-boundary scan](sandbox:/mnt/data/Andrew_Goad_Portfolio_Resume_Independent_Audit_Results_20260911/05_CLAIM_BOUNDARY_SCAN.json)
-- [Open the 17-claim readiness ledger](sandbox:/mnt/data/Andrew_Goad_Portfolio_Resume_Independent_Audit_Results_20260911/06_SYNTHESIS_CLAIM_READINESS_LEDGER.csv)
-- [Open the visual and parity review](sandbox:/mnt/data/Andrew_Goad_Portfolio_Resume_Independent_Audit_Results_20260911/07_VISUAL_AND_PARITY_REVIEW.md)
-- [Open the focused re-audit requirements](sandbox:/mnt/data/Andrew_Goad_Portfolio_Resume_Independent_Audit_Results_20260911/09_FOCUSED_REAUDIT_REQUIREMENTS.md)
-
-**Results ZIP SHA-256**
-
-```text
-c2c2adbad52c81daf572aef3ff83707632cffe9375d066719efd740a33e25356
-```
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C099-M00090 -->
 
 
@@ -546,7 +163,7 @@ These figures measure **literal source-word retention**, not factual preservatio
 
 | RésuméPagesCorrected files                      |       |                                                                                                                                                                                                                                                                                       |
 | ----------------------------------------------- | ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Senior Analytics & Applied Data Science**     | **2** | [Word](sandbox:/mnt/data/Portfolio_Resume_Correction/02_AFTER/RESUMES/Andrew_R_Goad_Senior_Analytics_Applied_Data_Science_Resume.docx) · [PDF](sandbox:/mnt/data/Portfolio_Resume_Correction/02_AFTER/RESUMES/Andrew_R_Goad_Senior_Analytics_Applied_Data_Science_Resume.pdf)         |
+| **Senior Analytics & Applied Data Science**     | **2** | [Word](sandbox:/mnt/data/Portfolio_Resume_Correction/02_AFTER/RESUMES/Andrew_R_Goad_Senior_Analytics_Applied_Data_Science_Resume.docx) · [PDF](sandbox:/mnt/data/Portfolio_Resume_Correction/02_AFTER/RESUMES/[Private attachment name omitted])         |
 | **Enterprise Data Strategy & Decision Systems** | **3** | [Word](sandbox:/mnt/data/Portfolio_Resume_Correction/02_AFTER/RESUMES/Andrew_R_Goad_Enterprise_Data_Strategy_Decision_Systems_Resume.docx) · [PDF](sandbox:/mnt/data/Portfolio_Resume_Correction/02_AFTER/RESUMES/Andrew_R_Goad_Enterprise_Data_Strategy_Decision_Systems_Resume.pdf) |
 | **Credit Risk Modeling & Model Validation**     | **3** | [Word](sandbox:/mnt/data/Portfolio_Resume_Correction/02_AFTER/RESUMES/Andrew_R_Goad_Credit_Risk_Modeling_Validation_Resume.docx) · [PDF](sandbox:/mnt/data/Portfolio_Resume_Correction/02_AFTER/RESUMES/Andrew_R_Goad_Credit_Risk_Modeling_Validation_Resume.pdf)                     |
 
@@ -607,7 +224,7 @@ These are **preparer correction, document, and package checks**—not an indepen
 <!-- END_MESSAGE C099-M00092 -->
 
 
-**Attachments in export:** `Independent_Audit_Launch_Prompt(3).md`, `Focused_Correction_Report(1).docx`, `Focused_Correction_Report(1).pdf`, `Andrew_Goad_Portfolio_Resume_Correction(1).zip`, `Document_Edit_Register(3).md`, `Change_Log(3)(1).md`, `Correction_Disposition_Register(1).csv`, `Hyperlink_QA(1).json`, `Andrew_R_Goad_Credit_Risk_Modeling_Validation_Resume(3)(1).pdf`, `Andrew_R_Goad_Credit_Risk_Modeling_Validation_Resume(3)(1).docx`, `Andrew_R_Goad_Enterprise_Data_Strategy_Decision_Systems_Resume(3)(1).pdf`, `Andrew_R_Goad_Enterprise_Data_Strategy_Decision_Systems_Resume(3)(1).docx`, `Andrew_R_Goad_Senior_Analytics_Applied_Data_Science_Resume(7)(1).pdf`, `Andrew_R_Goad_Senior_Analytics_Applied_Data_Science_Resume(2)(1).docx`, `Baseline_Chain_Comparison(1).csv`, `Baseline_Authority(1).md`, `00_START_HERE(20260911-110045)(1).md`, `Andrew_Goad_Portfolio_Resume_Correction_Archive_Validation(1).json`, `Andrew_Goad_Portfolio_Resume_Correction_Verification(1).json`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
+**Attachments in export:** `Independent_Audit_Launch_Prompt(3).md`, `Focused_Correction_Report(1).docx`, `Focused_Correction_Report(1).pdf`, `[Private attachment name omitted]`, `Document_Edit_Register(3).md`, `Change_Log(3)(1).md`, `Correction_Disposition_Register(1).csv`, `Hyperlink_QA(1).json`, `Andrew_R_Goad_Credit_Risk_Modeling_Validation_Resume(3)(1).pdf`, `Andrew_R_Goad_Credit_Risk_Modeling_Validation_Resume(3)(1).docx`, `Andrew_R_Goad_Enterprise_Data_Strategy_Decision_Systems_Resume(3)(1).pdf`, `Andrew_R_Goad_Enterprise_Data_Strategy_Decision_Systems_Resume(3)(1).docx`, `Andrew_R_Goad_Senior_Analytics_Applied_Data_Science_Resume(7)(1).pdf`, `Andrew_R_Goad_Senior_Analytics_Applied_Data_Science_Resume(2)(1).docx`, `Baseline_Chain_Comparison(1).csv`, `Baseline_Authority(1).md`, `00_START_HERE(20260911-110045)(1).md`, `[Private attachment name omitted]`, `[Private attachment name omitted]`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
 
 ---
 
@@ -826,11 +443,11 @@ f2b9fb93acfdb6516c57092ad70211e61667fe2a1a052e69adc7fa098a919863
 **Andrew** · 2026-09-11T09:12:09.471000-04:00 · active path
 
 <!-- BEGIN_MESSAGE C099-M00101 -->
-Review and approve Github ReadMe. Approach this from your lens as the independent resume & job alignment auditor.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C099-M00101 -->
 
 
-**Attachments in export:** `README(20260911-131114).md`, `GitHub Main ReadMe.pdf`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
+**Attachments in export:** `[Private attachment name omitted]`, `[Private attachment name omitted]`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
 
 ---
 
@@ -1345,57 +962,11 @@ The About section should remain substantially as written. The only release condi
 **Andrew** · 2026-09-15T13:49:12.903000-04:00 · active path
 
 <!-- BEGIN_MESSAGE C099-M00123 -->
-# Independent audit request — Leap 5 baseline, companion alignment and fresh USAA tailoring
-
-**Owner:** Andrew R. Goad
-**Prepared:** 15 September 2026
-**Status:** request prepared for the owner to send; not sent by the preparer. No independent outcome is asserted.
-
-## Scope and authority
-
-The owner has approved the exact two-page Leap5 Senior résumé and explicitly prohibited changing it during this preparation. Please audit that frozen baseline as evidence and report any issue for owner decision; do not silently repair it. Separately review the three aligned companion documents and the two newly tailored USAA two-page résumés. Those five new documents are candidates, not independently accepted baselines.
-
-The audit should determine whether the companion documentation accurately records the approved narrative, factual boundaries and current status, and whether each USAA tailoring is narrow, job-relevant and entirely supported by the approved Senior plus the corresponding job description.
-
-## Read in this order
-
-1. `Owner_Authorization.json` and `STATE_AND_AUTHORITY.json`; confirm exact hashes against `../MANIFEST_SHA256.json`.
-2. `../01_APPROVED_BASELINE/` — actual DOCX and PDF plus the stable paragraph register. This is the only career-content source allowed for tailoring.
-3. `DOCUMENTATION_ALIGNMENT.md` and `../CONTROLS/Narrative_Hierarchy_and_Reuse_Control.md`; then the aligned Enterprise, Credit Risk and private brief files under `../02_ALIGNED_COMPANIONS/`.
-4. Both exact job-specific captures and their source register under `../05_SOURCE_EVIDENCE/JOB_DESCRIPTIONS/`.
-5. Each actual new two-page résumé under `../03_USAA_FRESH/`, its literal before/after log and full paragraph disposition under `../04_CHANGE_LOGS/`.
-6. `TAILORING_EVIDENCE_AND_BOUNDARIES.md`, `SOURCE_ISOLATION.md`, `../06_QA/Production_Checks.json` and the final rendered page evidence.
-7. Use `../05_SOURCE_EVIDENCE/FROZEN_REFERENCE/` only for baseline/companion fact and historical-source review. These sources may contain explicitly superseded wording. Do not use earlier role-specific USAA work to validate or redesign the fresh trial.
-
-## Required tests
-
-**Frozen source:** Confirm the approved Senior DOCX/PDF are byte-identical to the original Leap5 package; distinguish later owner approval from pre-approval file metadata. Neither content nor metadata was changed.
-
-**Factual and narrative hierarchy:** Check identity → mandate → accomplishment → scale/outcome → methods. CPI is customer remediation; requirements/population delivery is distinct from treatment decision leadership; furnishing history is contextualized project evidence, not executive identity. Check 15+ additional led versus 10+ advised, 100M+ account-month actions versus accounts, and all 20M+ context/most-no-update distinctions in longer companions.
-
-**OCC:** Do not restore an Auto-only DFAST restriction, treat decision trees as the whole assignment, imply examiner/onsite duties or final supervisory authority, or merge the two publications’ methods. Check Journal-specific events/exits and model-input/QA ownership.
-
-**Institutional and portfolio boundaries:** Four OCC years are not eight Wells remediation years. Do not infer twelve years of one credit-strategy function, live underwriting/pricing/P&L, formal direct reports, employer Power BI ownership, or realized portfolio outcomes. The scoped CPI Audit result is not universal system certification. Preserve synthetic/non-production status and qualified statistical claims.
-
-**Tailoring:** For every changed phrase identify its exact baseline source and the job requirement making the change useful. Check that R0119836’s moved CDS/MSBF pairs preserve each project’s internal narrative. Check that R0119055’s statistical terms are drawn from the approved baseline toolkit and remain inside synthetic portfolio work. Do not equate word retention or parser tests with job fit, truth or measured ATS performance.
-
-**Unchanged relevant content:** Confirm all professional experience, capability cells, career dates, credentials and complete technical toolkits remain unchanged in both fresh applications. Evaluate whether the small number of changes is sufficient without treating 10–15% as a quota.
-
-**Production:** Inspect actual PDFs and Word structures, page counts, hyperlinks, arrows, table contents, inherited type sizes/margins, paragraph flow, density and document metadata. The two applications must remain two pages; longer companions remain three. The inherited Senior cell wrap and compact page 2 are not newly introduced flaws to hide. Do not change the owner-approved source to make a candidate pass.
-
-## Requested findings format
-
-For each issue provide: unique finding ID; severity; affected exact file/hash and location; literal wording; supporting source or control; why it is incorrect or misleading; minimal proposed repair; and whether the repair belongs to the frozen baseline, a companion, or only one application. Separate factual defects, ownership/scope defects, narrative concerns and visual observations.
-
-Issue a separate disposition for (a) frozen approved Senior, (b) companion alignment, (c) R0119836 tailoring, and (d) R0119055 tailoring. Do not manufacture a single family-wide approval from partial review. Retain outstanding uncertainties and state exactly which hashes were reviewed.
-
-## Execution boundaries
-
-No applications, messages, cover letters, skills lists, profile publications or portfolio program executions are authorized. This package is private and is not an employer attachment. Proposed baseline changes require owner authorization after the independent findings are delivered.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C099-M00123 -->
 
 
-**Attachments in export:** `Andrew_Goad_Leap5_Audit_Review_USAA_Fresh_20260915(1).zip`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
+**Attachments in export:** `[Private attachment name omitted]`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
 
 ---
 
@@ -1700,47 +1271,11 @@ or formatting change                              NEW HASH + TARGETED PARITY/REN
 **Andrew** · 2026-09-20T08:47:58.584722-04:00 · active path
 
 <!-- BEGIN_MESSAGE C099-M00131 -->
-Prepared the Leap 6 independent audit submission, with your approved résumé family frozen and the recent applications organized for a paired résumé-and-cover-letter review.
-Audit submission
-Download the complete audit submission ZIP
-Copy/paste opening prompt for the audit chat
-Read the submission brief · Browse the application review index
-Upload the ZIP to the existing independent audit chat and paste the opening prompt. The prompt specifies the reading order, review boundaries, required findings, and expected deliverables.
-What the submission asks audit to evaluate
-The review has two distinct objectives:
-Factual integrity and consistency. Are the claims supported, properly scoped, and consistent across the baseline, tailored résumés, cover letters, and recoverable application-field drafts?
-Storytelling effectiveness. Did each application select the strongest relevant evidence and connect it to the employer’s actual need? Does the reader understand the enterprise problem, your personal judgment and contribution, the useful result, and the supporting evidence—or are those strengths buried beneath generic language and tool lists?
-The instructions explicitly separate both objectives from literal qualification fit. A strong cover letter should not conceal a missing experience requirement, and a factually accurate application should not automatically receive high marks for impact.
-Included review components
-Component
-What it establishes
-Frozen Leap 6 résumé family
-The exact six owner-approved PDF/Word files, with approval recorded separately from the inherited CANDIDATE filenames.
-Prior baseline and change evidence
-Preserved source material, approval history, prior audit context, and paragraph/change records for evaluating the Leap 6 revisions.
-Recent application collection
-A review scope covering 27 recent roles, with three earlier controlled USAA references kept distinct. The index records recovered artifacts, variants, proposed reading selections, and coverage gaps.
-Synchronized private guidance
-An updated career brief and narrative/reuse control reflecting the approved lessons, submitted as preparation derivatives for independent review.
-Consistency and verification records
-Artifact hashes, source origins, claim-location registers, document measurements, and a package-integrity verifier.
-Your approved résumés and historical application documents were not rewritten during this preparation.
-The most important audit questions
-I made the following concerns explicit rather than leaving the auditor to infer them:
-CPI’s prominence and scope. Does the application communicate your sustained responsibility for consequential remediation without allowing later furnishing work to become the entire Wells Fargo story? Are the $1B+, seven-year production responsibility, scoped Audit finding, and separate credit-reporting metrics accurately characterized?
-The complete career arc. Do Census analytical products, OCC research and examination support, Wells Fargo delivery, and current public portfolio work form a coherent progression? Different roles should emphasize different parts of that progression—not mechanically reuse the AI-first Wells Fargo opening.
-Tools connected to people and decisions. Do the applications explain what your dashboards and analytical products enabled analysts, leaders, and reviewers to do? The audit is directed to distinguish Census and OCC tool development, Wells Fargo reporting-feed responsibilities, and independent Power BI work.
-AI expertise with clear boundaries. Do the public portfolio and development records demonstrate current capability without implying unsupported enterprise AI-governance tenure, autonomous production agents, or production lending-model ownership?
-Cross-document and role-period consistency. The Wells Fargo Workday/LinkedIn-style split is included as a specific review question. Achievements spanning the full tenure must not appear to have occurred entirely after the June 2022 promotion.
-Version and coverage controls
-The final Wells Fargo AI-governance package is the storytelling benchmark, but it remains subject to independent scrutiny. The auditor is not instructed to preserve an A+ grade or endorse our earlier assessments.
-The submission also distinguishes revised letters and same-title applications rather than assuming that similarly named files are interchangeable. Suggested reading selections are identified as navigation aids where final-version authority still requires reconciliation.
-The scope is broader than the fully recovered evidence. The index makes those limitations visible: a missing artifact is not represented as a complete pair, a job-description restatement is not represented as an original posting, and drafted Workday fields or suggested skills are not represented as the actual submitted form. Your Wells Fargo submission is recorded as owner-reported, not independently verified employer receipt.
-The independent audit outcome remains pending. The next-chat handoff is deliberately deferred until that review returns and you decide which findings or improvements to adopt.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C099-M00131 -->
 
 
-**Attachments in export:** `Andrew_Goad_Leap6_Cross_Package_Audit_Submission_20260920_R1.zip`, `Andrew_Goad_Leap6_Audit_Opening_Prompt_20260920.txt`, `AUDIT_SUBMISSION_BRIEF.html`, `APPLICATION_REVIEW_INDEX.html`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
+**Attachments in export:** `[Private attachment name omitted]`, `[Private attachment name omitted]`, `[Private attachment name omitted]`, `[Private attachment name omitted]`. See [attachment inventory](../../Indexes/Attachment_Inventory.csv) for availability.
 
 ---
 
@@ -1751,226 +1286,7 @@ The independent audit outcome remains pending. The next-chat handoff is delibera
 **ChatGPT** · 2026-09-20T09:30:02.851223-04:00 · active path
 
 <!-- BEGIN_MESSAGE C099-M00132 -->
-# Independent Audit Disposition: `HOLD_FOR_SOURCE_RECONCILIATION`
-
-**Audit mode:** `CROSS_PACKAGE_GATE`  
-**Primary verdict:** `HOLD_FOR_SOURCE_RECONCILIATION`  
-**Audit date:** September 20, 2026  
-**Findings:** 4 × `S1` · 13 × `S2` · 3 × `S3` · 4 × `S4`  
-**Résumé or application rewriting performed:** None
-
-The requested review covered the frozen three-family Leap 6 baseline, synchronized private guidance, and recent applications as résumé-and-cover-letter pairs, with factual integrity, narrative effectiveness, and literal qualification fit evaluated separately. fileciteturn5file0L5-L6 fileciteturn5file0L17-L22
-
-## Separate Dispositions
-
-| Scope | Disposition | Authority effect |
-|---|---|---|
-| **Frozen Leap 6 Senior résumé** | `PASS` | Accepted as the new governing Senior baseline at the exact reviewed DOCX/PDF hashes |
-| **Frozen Leap 6 Enterprise résumé** | `PASS` | Accepted as the new governing Enterprise baseline at the exact reviewed DOCX/PDF hashes |
-| **Frozen Leap 6 Credit Risk résumé** | `PASS` | Accepted as the new governing Credit Risk baseline at the exact reviewed DOCX/PDF hashes |
-| **Private career brief** | `PASS` | Accepted as synchronized private guidance |
-| **Narrative/reuse control** | `PASS` | Accepted as synchronized private guidance |
-| **Application portfolio AP01–AP27** | `HOLD_FOR_SOURCE_RECONCILIATION` | No family-wide application approval; the role-level dispositions control |
-| **AP27 Wells Fargo R-576443 benchmark** | `HOLD_FOR_CORRECTION` | Strong narrative benchmark, but not a clean factual or reuse authority |
-| **Next-chat handoff** | `HOLD` | Not ready until the identified owner/source decisions are resolved |
-
-The overall hold does **not** arise from the Leap 6 résumé family. It arises from source-version uncertainty and localized application defects.
-
-## Leap 6 Baseline Result
-
-All three frozen baselines pass factual, narrative, visual, and technical review.
-
-The Leap 5-to-Leap 6 retained-source-token comparisons were:
-
-```text
-Senior Analytics      92.0469%
-Enterprise Data       95.3593%
-Credit Risk           95.9940%
-```
-
-The changes are narrow and preserve the common career identity while producing meaningful market differentiation:
-
-- **Senior** remains the default recruiter-facing analytics and decision-systems résumé.
-- **Enterprise** provides the Wells-forward governance, business-intelligence, implementation, and executive-influence treatment.
-- **Credit Risk** provides the OCC-forward modeling, CECL, DFAST, model-data, and effective-challenge authority.
-
-The mandatory non-regression controls pass. CPI remains the sustained Wells Fargo customer-remediation and analytical-production mandate. The `$1B+` figure remains exposure and customer impact—not savings. The scoped 100% Audit result is properly limited. The 850,000 corrected accounts, approximately 200 CPI transmissions, 500+ files, 100M+ account-month actions, 20M+ screened accounts, and approximately $60K per targeted submission remain separate measures.
-
-The full seven-year CPI period and 15+ led workstreams are not incorrectly confined to the post-June-2022 title. OCC evidence remains research, model-data, diagnostic, and validation support rather than examiner, final-model, authorship, MRA, or supervisory authority. Census retains complete ACES/ARTS context. Professional Tableau remains separate from portfolio Power BI, and the public projects remain synthetic and non-production.
-
-### Baseline production validation
-
-```text
-Required pages                         2 / 3 / 3
-Pages independently rendered           8
-DOCX/PDF pixel-identical pages          8 / 8
-Searchable PDFs                         PASS
-Clipping or overlap                     NONE
-Broken glyphs                           NONE
-Comments or tracked changes             NONE
-Hidden text                             NONE
-```
-
-The inherited `CANDIDATE` filenames and creation-era metadata are an `S4` observation only. The owner froze those exact bytes, so the audit did not silently alter them.
-
-## Application-Coverage Result
-
-The package preserved all 27 recent role slots plus three earlier controlled USAA references. The recovered population included 20 résumé-and-letter pairs, one résumé-only role, one letter-only role, four artifact-recovery gaps, and one shared résumé-and-letter situation across related applications. It also retained 149 distinct résumé/letter variants rather than representing missing or ambiguous material as complete. fileciteturn5file1L4-L9
-
-That transparency is a strength. It also prevents a portfolio-level `PASS`:
-
-- Except for AP27, the selected files are explicitly navigation candidates rather than owner-designated final or submitted versions.
-- Twenty-six of the 27 recent roles lack an exact official or archived posting. Their job evidence is principally an owner-context or preparer restatement.
-- Four roles have no recovered application artifact.
-- One role lacks a cover letter; another lacks a résumé.
-- Exact online application payloads and employer receipt generally were not recovered.
-
-A job-description restatement is useful for constrained narrative review, but it cannot support a full literal qualification or source-integrity pass.
-
-## Critical Findings
-
-### `L6-XPKG-F-001` — `S1` — AP18 wrong-requisition association
-
-AP18 is labeled as a later-September USAA Senior Analyst application, but its selected cover letter—and all four recovered cover-letter variants—identify the earlier **R0119836** application dated September 14.
-
-The package itself warns that older R0119836 files must not be substituted merely because the title matches. AP18 therefore fails source integrity until the later role is recovered or the material is reassigned to the historical R0119836 reference.
-
-### `L6-XPKG-F-002` — `S1` — AP11 risk/loss terminology
-
-The AP11 résumé uses:
-
-> `PD/LGD/EAD tradeoffs`
-
-This is an unqualified current-portfolio risk/loss stack. It must either be removed or replaced locally with the controlled synthetic, estimated-proxy, exposure, and comparative-loss formulation.
-
-### `L6-XPKG-F-003` — `S1` — AP19 Expected Loss wording
-
-The AP19 résumé states:
-
-> `exposure, expected loss, and review/decline trade-offs`
-
-The claim omits the mandatory synthetic, proxy, exposure, and comparative boundaries. A page-level synthetic qualifier does not cure an incomplete local Expected Loss claim.
-
-### `L6-XPKG-F-004` — `S1` — AP21 pair-wide regression
-
-The AP21 résumé and cover letter contain multiple uncontrolled variants:
-
-```text
-synthetic PD/Expected Loss
-synthetic PD/LGD/EAD/Expected Loss
-exposure, expected loss
-```
-
-The defect spans the profile, portfolio bullet, toolkit, and cover letter. The pair requires a complete point-of-claim correction and cross-document re-audit before reuse.
-
-## Material Cross-Package Findings
-
-The remaining `S2` findings include:
-
-- **Version authority:** AP01–AP26 generally lack an owner designation identifying the submitted, intended-final, historical-only, or unknown variant.
-- **Exact-posting coverage:** 26 of 27 recent roles lack an exact official or archived posting.
-- **Metadata contamination:** 17 selected employer-facing PDFs retain a prior employer, prior role, or draft-state title/subject.
-- **AP12 visual defect:** the selected Gemini cover-letter PDF displays a duplicated and concatenated contact/link line, although its mapped DOCX renders cleanly.
-- **AP07 metric context:** the cover letter cites 20M+ accounts without stating that most required no update.
-- **OCC terminology drift:** several applications use generic `portfolio segmentation` or `DFAST segmentation` instead of the controlled exact DFAST decision-tree occasion.
-- **AP27 Census cadence:** the Wells benchmark says Census tools provided “real-time operational insight”; the supported cadences are nightly ACES production and on-demand ARTS refreshes.
-- **AP27 portfolio scope:** the portfolio paragraph does not locally preserve independent, synthetic, non-production status and uses ambiguous “daily account monitoring” language.
-- **Wells application fields:** cross-tenure accomplishments can appear under the 2022–2026 title without an explicit marker that they span the full 2018–2026 tenure.
-- **AP26 20M context:** most-no-update is omitted.
-- **AP26 Metro 2 scale:** `five-million-account longitudinal Metro 2 sandbox` converts configurable capacity into demonstrated throughput.
-- **AP26 SSF:** the 0.827 result lacks local `PASS_WITH_REVIEW` and calibration/proportional-hazards qualifications.
-- **AP26 ICR/TVM:** the résumé promotes bounded prototypes into a completed `customer-redress engine` and `reconciliation framework`.
-
-The three `S3` findings address the controlled 2.36M observation wording, use of the 35,000+ AI-interaction count as a résumé metric, and AP24’s overly certain “unusually aligned” opening.
-
-## Narrative Assessment
-
-The application portfolio is materially stronger than a keyword-matching exercise. The strongest letters generally connect:
-
-1. a consequential business or control problem;
-2. Andrew’s personal judgment and analytical contribution;
-3. implementation or partnership;
-4. a useful result;
-5. the evidence making the result defensible.
-
-The most effective reusable stories are:
-
-- sustained CPI analytical architecture, production, and assurance;
-- the enterprise furnishing action-history source of truth;
-- OCC Auto, CECL, DFAST, and validation evidence;
-- Census analytical products and operating workflows;
-- current MSBF, CDS, and SSF implementation evidence.
-
-The weaknesses are concentrated where a role-specific phrase outruns its source boundary or where strong storytelling cannot overcome a central literal experience gap.
-
-Examples of central gaps that must remain visible include multi-year enterprise AI-governance tenure, production consumer-credit model development and deployment, live experimentation and causal inference, top-of-funnel card acquisition modeling, formal Credit Risk Review authority, advanced-degree requirements, specified cloud/vendor stacks, formal people management, and specialized customs or branch-format experience.
-
-AP27 remains a useful **storytelling benchmark**, but not a universal template and not a clean factual source until its Census and portfolio-scope wording is corrected in a future derivative.
-
-## Production Review
-
-The application production review independently covered:
-
-```text
-Selected/native DOCX documents rendered           43
-Rendered application pages                        68
-Exact selected-PDF/native-DOCX matches             41
-Material visual mismatch                            1
-Selected artifact without a selected PDF            1
-DOCX files inspected                               46
-Comments, tracked changes, or hidden text           0
-```
-
-Historical application files remain immutable evidence. Any approved correction belongs in a newly hashed derivative followed by a focused text, metadata, visual, and DOCX/PDF parity check.
-
-## Required Closures Before the Next-Chat Handoff
-
-1. Reconcile AP18 with the earlier R0119836 authority.
-2. Obtain an owner designation for the exact intended, submitted, historical-only, or unknown pair for every recovered AP01–AP26 role.
-3. Preserve exact-posting gaps or recover official/archived postings where feasible.
-4. Correct the S1 claim regressions in AP11, AP19, and AP21 before reuse.
-5. Create clean derivatives for the 17 metadata-contaminated artifacts selected for future reuse.
-6. Replace the malformed AP12 selected PDF with a clean DOCX-derived export.
-7. Resolve the identified AP07, AP26, and AP27 factual and scope defects.
-8. Establish a Wells application-field template that explicitly distinguishes the 2018–2022 foundation, the 2022–2026 title period, and cross-tenure outcomes.
-9. Record which historical applications are evidence only and should not be regenerated.
-
-## Independent Audit Deliverables
-
-### Complete package
-
-- [Download the complete independent audit results](sandbox:/mnt/data/Andrew_Goad_Leap6_Cross_Package_Independent_Audit_Results_20260920.zip)
-- [Download the results SHA-256 sidecar](sandbox:/mnt/data/Andrew_Goad_Leap6_Cross_Package_Independent_Audit_Results_20260920.zip.sha256)
-- [Open the package index](sandbox:/mnt/data/Andrew_Goad_Leap6_Cross_Package_Independent_Audit_Results_20260920/PACKAGE_INDEX.md)
-
-### Controlling audit records
-
-- [Controlling disposition](sandbox:/mnt/data/Andrew_Goad_Leap6_Cross_Package_Independent_Audit_Results_20260920/00_DISPOSITION.md)
-- [Full independent audit report](sandbox:/mnt/data/Andrew_Goad_Leap6_Cross_Package_Independent_Audit_Results_20260920/01_INDEPENDENT_AUDIT_REPORT.md)
-- [Findings register](sandbox:/mnt/data/Andrew_Goad_Leap6_Cross_Package_Independent_Audit_Results_20260920/02_FINDINGS_REGISTER.csv)
-- [S4 observations register](sandbox:/mnt/data/Andrew_Goad_Leap6_Cross_Package_Independent_Audit_Results_20260920/12_OBSERVATIONS_REGISTER.csv)
-
-### Coverage, narrative, and production records
-
-- [Baseline and control dispositions](sandbox:/mnt/data/Andrew_Goad_Leap6_Cross_Package_Independent_Audit_Results_20260920/03_BASELINE_AND_CONTROL_DISPOSITIONS.csv)
-- [Complete application coverage ledger](sandbox:/mnt/data/Andrew_Goad_Leap6_Cross_Package_Independent_Audit_Results_20260920/04_APPLICATION_COVERAGE_LEDGER.csv)
-- [Role-by-role narrative assessment](sandbox:/mnt/data/Andrew_Goad_Leap6_Cross_Package_Independent_Audit_Results_20260920/05_ROLE_BY_ROLE_NARRATIVE_ASSESSMENT.md)
-- [Structured role assessment](sandbox:/mnt/data/Andrew_Goad_Leap6_Cross_Package_Independent_Audit_Results_20260920/05_ROLE_BY_ROLE_NARRATIVE_ASSESSMENT.csv)
-- [Visual, parity, structure, and metadata review](sandbox:/mnt/data/Andrew_Goad_Leap6_Cross_Package_Independent_Audit_Results_20260920/06_VISUAL_PARITY_AND_METADATA_REVIEW.md)
-- [Application metadata-defect register](sandbox:/mnt/data/Andrew_Goad_Leap6_Cross_Package_Independent_Audit_Results_20260920/07_APPLICATION_METADATA_DEFECTS.csv)
-- [Next-handoff readiness](sandbox:/mnt/data/Andrew_Goad_Leap6_Cross_Package_Independent_Audit_Results_20260920/09_NEXT_HANDOFF_READINESS.md)
-
-### Reproduction evidence
-
-- [Machine-readable audit evidence](sandbox:/mnt/data/Andrew_Goad_Leap6_Cross_Package_Independent_Audit_Results_20260920/08_HASH_AND_REPRODUCTION_EVIDENCE.json)
-- [Portable validation source](sandbox:/mnt/data/Andrew_Goad_Leap6_Cross_Package_Independent_Audit_Results_20260920/10_INDEPENDENT_VALIDATION_SOURCE.py)
-- [Successful 18-check validation results](sandbox:/mnt/data/Andrew_Goad_Leap6_Cross_Package_Independent_Audit_Results_20260920/11_INDEPENDENT_VALIDATION_RESULTS.json)
-
-**Results ZIP SHA-256**
-
-```text
-8463d335c55b22f9c3b15aeb7efb3c49c105e16bbbf24f62f47dc6ce8fc59ae0
-```
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C099-M00132 -->
 
 
@@ -1983,194 +1299,7 @@ Historical application files remain immutable evidence. Any approved correction 
 **Andrew** · 2026-09-21T15:56:31.250644-04:00 · active path
 
 <!-- BEGIN_MESSAGE C099-M00133 -->
-Response and updated audit guidance from our resume chat after I questioned the level of your recent audit. Please reassess your latest audit review after understanding the mission more properly:
-
-The Leap 6 baseline résumé family passed. All three baselines—Senior, Enterprise, and Credit Risk—were accepted as the new governing baselines at their exact reviewed DOCX/PDF hashes. The private career brief and narrative/reuse control also passed.
-
-The HOLD_FOR_SOURCE_RECONCILIATION came from a different part of the mission we gave audit: we asked it to treat the recent application portfolio almost like a controlled historical record and determine exact source/version authority across AP01–AP27. Once we asked for that level of certification, it quite reasonably refused to pass the whole application collection when exact submitted variants, exact postings, and some historical artifacts could not be established.
-
-That was useful information, but it is more restrictive than what we actually need.
-
-Our real objective was:
-
-“Is this chat tailoring applications well? Are the résumé/cover-letter pairs telling Andrew’s story accurately, consistently, and impactfully across different role families? What systematic lessons should we carry forward?”
-
-We do not need audit to certify every historical application packet or reconstruct exactly what was submitted to every employer.
-
-What I would preserve from the audit
-
-I would treat these as settled:
-
-Leap 6 Senior baseline — PASS / governing
-
-Leap 6 Enterprise baseline — PASS / governing
-
-Leap 6 Credit Risk baseline — PASS / governing
-
-Private guidance — PASS
-
-Baseline redesign work is complete unless a future audit finds something genuinely new.
-
-
-I would also retain the systemic lessons audit discovered, because those matter going forward:
-
-keep synthetic/non-production qualifiers at the actual point of claim;
-
-do not compress portfolio PD/LGD/EAD/Expected Loss language beyond its evidence;
-
-keep Census cadence exact;
-
-use exact OCC method language when naming the DFAST technique;
-
-preserve “most required no update” with the 20M+ population;
-
-QA PDF metadata and DOCX/PDF parity;
-
-explicitly distinguish cross-tenure Wells accomplishments when Workday splits the two titles.
-
-
-Those are valuable process controls, even if we never repair the historical applications where the issue first appeared.
-
-What I would stop treating as gating work
-
-I would not spend our time:
-
-designating exact historical final/submitted variants for every AP01–AP26;
-
-recovering all 26 missing exact job postings;
-
-regenerating every old application with stale PDF metadata;
-
-reconstructing missing application artifacts;
-
-getting each historical role to a formal PASS;
-
-treating AP18 source reconciliation as necessary before we can continue the career project.
-
-
-Those things matter only if we intend to reuse a specific historical artifact or make a factual claim about exactly what was submitted.
-
-For historical applications generally, a sufficient designation is:
-
-> Historical evidence only — not governing reuse authority.
-
-
-
-That solves most of the control problem cleanly.
-
-I would go back to audit with a narrower mandate
-
-I would change the audit mode conceptually from:
-
-CROSS_PACKAGE_GATE
-
-to something like:
-
-BASELINE_ACCEPTANCE + APPLICATION_PROCESS_HEALTH REVIEW
-
-The message should tell audit explicitly that its baseline PASS is accepted and should not be reopened, and that the application portfolio is being supplied only as a representative sample of this chat’s tailoring performance.
-
-I would send something along these lines:
-
-> FOLLOW-UP AUDIT SCOPE CLARIFICATION
-
-I accept the independent audit’s PASS dispositions for all three Leap 6 résumé baselines and the synchronized private guidance. Treat those exact reviewed hashes as governing and do not reopen baseline approval unless a newly identified factual defect materially requires it.
-
-I also accept the audit’s identified systemic application-control lessons. However, I am narrowing the purpose of the application review.
-
-I do not need the historical AP01–AP27 portfolio certified as a complete source-authority or employer-submission record. I do not intend to reconstruct every exact submitted version, recover every historical posting, or remediate every historical artifact merely to obtain a family-wide application PASS.
-
-Historical applications should generally be treated as evidence of the tailoring process, not as governing reuse authority. Unless a specific application is expressly designated for future reuse, unresolved exact-version authority, missing employer receipt, missing posting evidence, stale historical metadata, or incomplete artifact recovery should be recorded as limitations but should not gate the broader review or the next-chat handoff.
-
-Please perform a focused follow-up review with these objectives:
-
-1. Confirm that the accepted Leap 6 baseline family remains governing.
-
-
-2. Assess whether recent tailored résumés and cover letters, viewed as a representative body of work, generally preserve the governing factual boundaries.
-
-
-3. Evaluate whether the tailoring process is selecting the strongest career evidence for each role family and telling a coherent, compelling career arc.
-
-
-4. Identify systemic recurring weaknesses in storytelling, factual compression, claim boundaries, production QA, or role-fit framing that should change future behavior.
-
-
-5. Distinguish isolated historical defects from recurring process defects.
-
-
-6. Evaluate the Wells Fargo R-576443 package primarily as a storytelling benchmark, while recognizing its already identified localized Census-cadence and portfolio-scope corrections for future derivatives.
-
-
-7. Determine whether the current baseline + private guidance + identified forward-looking controls are sufficient to support the next-chat handoff.
-
-
-
-Do not require historical application-by-application source reconciliation as a condition of handoff unless an unresolved issue materially contaminates the governing baseline, private guidance, or future tailoring process.
-
-For historical applications, use these disposition categories where useful:
-
-Representative strong example
-
-Useful with identified lesson/correction
-
-Historical evidence only
-
-Not sufficiently recoverable to assess
-
-
-Do not require a role-level PASS for every historical application.
-
-The central question is:
-
-Has the résumé-and-cover-letter tailoring process become accurate, disciplined, and consistently effective enough to carry forward—and what specific lessons should govern the next iteration?
-
-
-
-That is much closer to the audit we actually wanted.
-
-I would still have audit look at a representative sample
-
-Rather than 27 roles equally, I would have it emphasize maybe 8–10 strategically different applications:
-
-Wells Fargo AI Governance — strongest current storytelling benchmark
-
-Aflac — AI/requirements/governance
-
-AgFirst — senior enterprise AI/data governance
-
-Mercedes-Benz Senior Data Analytics Engineer — strong Consumer Auto/data product fit
-
-Fifth Third Senior Quantitative Analyst — OCC/modeling family
-
-Fifth Third Credit Risk Manager — effective-challenge/regulatory transfer
-
-Yipit Data Lead — data methodology/product story
-
-Truist Decision Scientist — broad analytics fit
-
-Purpose or Imprint — examples where tailoring pressure caused claim-boundary drift
-
-Bank of America — enterprise strategy/reconciliation story
-
-
-That would tell us far more about the health of the tailoring engine than resolving whether 149 historical variants map perfectly to 27 applications.
-
-One important distinction
-
-I would not ask audit to erase its prior findings. The prior HOLD_FOR_SOURCE_RECONCILIATION was valid for the mission we gave it.
-
-We are changing the mission.
-
-So the follow-up should effectively say:
-
-> The historical portfolio is no longer seeking governing application authority. Reassess handoff readiness against the narrower forward-looking objective.
-
-
-
-That gives audit a principled reason to release the next-chat handoff without pretending its earlier source-control findings were wrong.
-
-And yes: the baseline leap succeeded. That is the most important result from the audit. The next work should be about extracting durable operating lessons from the application review, not spending days polishing the archaeology of every past application.
+[Private employment-related material omitted from the project history.]
 <!-- END_MESSAGE C099-M00133 -->
 
 
