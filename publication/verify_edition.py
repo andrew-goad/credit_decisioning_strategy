@@ -331,6 +331,9 @@ def verify_chooser_numbers(doc, movements, exposure):
     groups = embedded(doc, "archived-case-data")["groups"]
     portfolios = {p["id"]: p["runs"] for p in embedded(doc, "pf-evidence")}
     opening = next(c for c in groups["CG02"]["cases"] if c["id"] == "APP-00032476")
+    dossier = find_one(doc, '//*[@id="start"]//aside[@class="dossier"]')
+    require(dossier.xpath('following-sibling::div[@class="hero-actions"]/a[@href="#application-lesson"]'),
+            "Present the applicant facts before the link to the opening decisions")
     pair = find_one(doc, '//*[@id="application-lesson"]//dl[@class="opening-policy-pair"]')
     descriptions = {"MANUAL_REVIEW": "Manual review", "APPROVE": "Approved as requested"}
     require(pair.xpath("./div/dt/text()") == ["Baseline", "Growth"] and

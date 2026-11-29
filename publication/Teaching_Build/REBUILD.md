@@ -16,7 +16,7 @@ py -3 publication/verify_edition.py
 py -3 publication/package_preview.py --site site --output releases-local
 ```
 
-The release checksum file records the complete download and standalone HTML. The release ZIP contains the same index as the website. The build reads the included math and count JSON files and embeds them with the interface. To reproduce the derived evidence separately, run these commands from the same folder.
+The release checksum file records the complete download and standalone HTML. The packaging command copies the index from the selected site build. To reproduce a published download, run these steps from its release tag. The build reads the included math and count JSON files and embeds them with the interface. To reproduce the derived evidence separately, run these commands from the same folder.
 
 ```powershell
 py -3 "$tools/build_case_data.py" $repo "$tools/cases.json"

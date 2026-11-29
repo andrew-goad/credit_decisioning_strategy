@@ -192,6 +192,27 @@ body>header.contents-bar {
   .hero .lede{margin-bottom:0}
   .hero .hero-actions{margin-top:0}
 }
+.dossier-notes{display:none}
+@media screen and (max-width:760px){
+  .campaign-intro{padding-block:.75rem;gap:.5rem}
+  .campaign-intro p{line-height:1.45}
+  .hero{padding-block:1rem;gap:.65rem}
+  .hero h2{font-size:2rem;max-width:none;margin-bottom:0}
+  .hero .lede{display:none}
+  .dossier{padding:.8rem 1rem}
+  .dossier .file{padding-bottom:.35rem;margin-bottom:.4rem}
+  .dossier .num{font-size:1.9rem}
+  .dossier dl{margin-top:.45rem;padding-top:.5rem;gap:.4rem .75rem}
+  .dossier dt{font-size:.88rem}
+  .dossier dd,.dossier .affordability dd,.dossier .credit-ratio dd{font-size:1rem}
+}
+@supports selector(:has(*)){
+  @media screen and (max-width:760px){
+    .dossier:has(.dossier-notes input:not(:checked)) dl dd small{display:none}
+    .dossier-notes{display:flex;align-items:center;gap:.5rem;min-height:2rem;margin-top:.4rem;font-size:.88rem;cursor:pointer}
+    .dossier-notes input{width:1rem;height:1rem;margin:0}
+  }
+}
 @media print{#study-menu-toggle{display:none}}
 
 @media print{body>header{position:static}[data-page][hidden]{display:block!important}header nav,.next-lesson{display:none}}
@@ -202,8 +223,8 @@ body>header.contents-bar {
 <div id="start" data-page="start">
 <section class="campaign-intro" aria-labelledby="campaign-title"><div><h1 id="campaign-title">Credit Decisioning Strategy Simulator</h1><p class="project-credit"><strong>Andrew R. Goad</strong> · Credit strategy, simulator design and analysis</p></div><p>Follow one synthetic borrower from a credit decision to its modeled loss. Compare recorded policies across 50,000 applicants, or <a href="#parameter-guides">run a new experiment in PostgreSQL with DBeaver</a>.</p></section>
 <div class="hero"><div class="hero-intro"><h2>Would you approve this auto loan?</h2><p class="lede">Weigh the proposed payment against the borrower’s income, existing debts and use of credit.</p></div>
-<div class="hero-actions"><a class="primary" href="#application-lesson">Compare the decisions</a><a href="#applicants">Explore other applicants</a></div>
-<aside class="dossier" aria-label="Synthetic credit application"><div class="file"><span>Synthetic application</span><code>APP-00032476</code></div><div class="num">$12,839.56</div><div>Requested for an auto loan</div><dl><div class="affordability"><dt>Annual gross income</dt><dd>$121,227.52<small>$10,102.29 per month</small></dd></div><div class="affordability"><dt>Payment to income</dt><dd>3.19%<small>Monthly payment ÷ gross monthly income</small></dd></div><div class="credit-ratio"><dt>Debt-to-income ratio (DTI)</dt><dd>32.81%<small>Existing monthly debt payments ÷ gross monthly income</small></dd></div><div class="credit-ratio"><dt>Credit utilization</dt><dd>57.88%<small>Share of revolving credit limits in use</small></dd></div><div><dt>Credit score</dt><dd>654</dd></div><div><dt>Term</dt><dd>48 months</dd></div><div><dt>Annual rate</dt><dd>9.4304%</dd></div><div><dt>Monthly payment</dt><dd>$322.14</dd></div></dl></aside></div>
+<aside class="dossier" aria-label="Synthetic credit application"><div class="file"><span>Synthetic application</span><code>APP-00032476</code></div><div class="num">$12,839.56</div><div>Requested for an auto loan</div><dl><div class="affordability"><dt>Annual gross income</dt><dd>$121,227.52<small id="monthly-income-note">$10,102.29 per month</small></dd></div><div class="affordability"><dt>Payment to income</dt><dd>3.19%<small id="payment-share-note">Monthly payment ÷ gross monthly income</small></dd></div><div class="credit-ratio"><dt>Debt-to-income ratio (DTI)</dt><dd>32.81%<small id="debt-share-note">Existing monthly debt payments ÷ gross monthly income</small></dd></div><div class="credit-ratio"><dt>Credit utilization</dt><dd>57.88%<small id="utilization-note">Share of revolving credit limits in use</small></dd></div><div><dt>Credit score</dt><dd>654</dd></div><div><dt>Term</dt><dd>48 months</dd></div><div><dt>Annual rate</dt><dd>9.4304%</dd></div><div><dt>Monthly payment</dt><dd>$322.14</dd></div></dl><label class="dossier-notes"><input type="checkbox" aria-controls="monthly-income-note payment-share-note debt-share-note utilization-note"> Show calculation details</label></aside>
+<div class="hero-actions"><a class="primary" href="#application-lesson">Compare the decisions</a><a href="#applicants">Explore other applicants</a></div></div>
 <div class="lesson-wrap start-lesson">@@CASE@@
 <details id="generation-detail" class="method-appendix"><summary>How did the simulator build this borrower?</summary>@@GENERATION@@</details>
 <p class="next-lesson"><a href="?comparison=CG02&amp;app=APP-00032476#portfolio" data-compare-with="CG02">See what the growth policy changed across 50,000 applicants →</a></p>
