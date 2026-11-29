@@ -7,7 +7,15 @@
 <meta property="og:site_name" content="Credit Decisioning Strategy Simulator">
 <meta property="og:title" content="Would you approve a $12,839.56 auto loan?">
 <meta property="og:description" content="Follow one synthetic borrower from manual review to a full offer. Andrew R. Goad traces the decisions to their SQL and compares the two policies across 50,000 applicants.">
-<meta name="twitter:card" content="summary">
+<meta property="og:url" content="https://andrew-goad.github.io/credit_decisioning_strategy/">
+<meta property="og:image" content="https://andrew-goad.github.io/credit_decisioning_strategy/auto-loan-comparison.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="One $12,839.56 synthetic auto loan. Baseline sent it to manual review. Growth approved the request.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://andrew-goad.github.io/credit_decisioning_strategy/auto-loan-comparison.png">
+<meta name="twitter:image:alt" content="One $12,839.56 synthetic auto loan. Baseline sent it to manual review. Growth approved the request.">
 <meta name="twitter:title" content="Would you approve a $12,839.56 auto loan?">
 <meta name="twitter:description" content="Follow one synthetic borrower from manual review to a full offer. Andrew R. Goad traces the decisions to their SQL and compares the two policies across 50,000 applicants.">
 <style>
@@ -35,6 +43,11 @@ html{scroll-padding-top:calc(var(--study-header-height, 4rem) + .5rem)}
 .hero{padding-block:clamp(1.7rem,3.7vw,3.2rem)}.dossier{padding:clamp(1.1rem,2.2vw,1.7rem)}
 .start-lesson,.applicant-view,.portfolio-view{padding-block:clamp(1.4rem,3.2vw,2.65rem)}
 .start-lesson .strip{max-width:740px}
+.opening-policy-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem;max-width:34rem;margin:.9rem 0 1.2rem}
+.opening-policy-pair>div{padding:.65rem .85rem;border-top:2px solid #81969a;background:#eef2f1}
+.opening-policy-pair>div:last-child{border-color:#26765e;background:#e5f2ea}
+.opening-policy-pair dt{font-size:.9rem;color:var(--dim)}
+.opening-policy-pair dd{margin:.1rem 0 0;font-weight:700;line-height:1.3;color:var(--ink)}
 .lgd-rates{max-width:38rem;font-size:.98rem;line-height:1.4;margin:.85rem 0 1rem}
 .lgd-rates caption{font-size:.93rem}.lgd-rates :is(th,td){padding:.44rem .55rem}.lgd-rates tbody th{font-weight:500}
 .lgd-rates :is(th,td):nth-child(n+2){text-align:right}.lgd-rates .opening-product{background:var(--pale)}.lgd-rates .opening-product :is(th,td){font-weight:700}

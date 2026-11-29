@@ -148,4 +148,5 @@ if __name__=='__main__':
     for path in filter(None,(args.output,args.preview)):
         path.parent.mkdir(parents=True,exist_ok=True)
         path.write_bytes(result)
+        (path.parent / 'auto-loan-comparison.png').write_bytes((WORK / 'auto-loan-comparison.png').read_bytes())
         print(f'{path}: {len(result):,} bytes')

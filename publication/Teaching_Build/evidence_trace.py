@@ -169,16 +169,19 @@ def opening_result(file):
     if (baseline['application_id'], baseline['module2_run_id'], growth['application_id'], growth['module2_run_id']) != (
         'APP-00032476', 'M2-01', 'APP-00032476', 'M2-03'):
         raise ValueError('The saved opening decision rows disagree with the featured applicant.')
+    labels = {'MANUAL_REVIEW':'Manual review', 'APPROVE':'Approved as requested'}
+    outcomes = [labels[row['decision_outcome']] for row in (baseline, growth)]
+    pair = ('<dl class="opening-policy-pair" aria-label="Decisions for the same auto loan">' +
+            ''.join(f'<div><dt>{policy}</dt><dd>{outcome}</dd></div>'
+                    for policy, outcome in zip(('Baseline', 'Growth'), outcomes)) + '</dl>')
     rows = []
-    for label, values in (('Recorded outcome', [baseline['decision_outcome'], growth['decision_outcome']]),
+    for label, values in (('Recorded outcome', outcomes),
                           ('Amount offered', [baseline['approved_amount'], growth['approved_amount']]),
                           ('Modeled loss on offer', [baseline['approved_expected_loss_amount'], growth['approved_expected_loss_amount']])):
-        if label == 'Recorded outcome':
-            values = [{'MANUAL_REVIEW':'Manual review', 'APPROVE':'Approved as requested'}[val] for val in values]
-        else:
+        if label != 'Recorded outcome':
             values = ['Unresolved' if v == '' else f'${float(v):,.2f}' for v in values]
         rows.append(f'<tr><th scope="row">{label}</th><td>{values[0]}</td><td>{values[1]}</td></tr>')
-    return ('<table class="opening-records"><caption>Recorded decisions for APP-00032476</caption>'
+    return pair, ('<table class="opening-records"><caption>Recorded decisions for APP-00032476</caption>'
             '<thead><tr><th scope="col">Field</th><th scope="col">Baseline · M2-01</th>'
             '<th scope="col">Growth · M2-03</th></tr></thead><tbody>'+''.join(rows)+'</tbody></table>')
 
@@ -223,7 +226,11 @@ def integrate_evidence(page, repo, commit, examples, risk, output_folders=()):
     before = '<summary>Trace this example to the saved campaign</summary>'
     if page.count(before) != 1:
         raise ValueError('Opening trace has moved; insert its evidence exhibit beside its applicant record.')
-    page = page.replace(before, before + opening_result(files['decisions']))
+    pair, table = opening_result(files['decisions'])
+    placeholder = '<!-- opening-policy-pair -->'
+    if page.count(placeholder) != 1:
+        raise ValueError('Expected one opening policy comparison.')
+    page = page.replace(placeholder, pair).replace(before, before + table)
     packed = json.dumps(dict(commit=commit, files=files),ensure_ascii=True,separators=(',',':')).replace('<',r'\u003c')
     dialog = (WORK/'evidence_trace.html').read_text(encoding='utf-8')
     script = (WORK/'evidence_trace.js').read_text(encoding='utf-8')

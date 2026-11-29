@@ -331,6 +331,11 @@ def verify_chooser_numbers(doc, movements, exposure):
     groups = embedded(doc, "archived-case-data")["groups"]
     portfolios = {p["id"]: p["runs"] for p in embedded(doc, "pf-evidence")}
     opening = next(c for c in groups["CG02"]["cases"] if c["id"] == "APP-00032476")
+    pair = find_one(doc, '//*[@id="application-lesson"]//dl[@class="opening-policy-pair"]')
+    descriptions = {"MANUAL_REVIEW": "Manual review", "APPROVE": "Approved as requested"}
+    require(pair.xpath("./div/dt/text()") == ["Baseline", "Growth"] and
+            pair.xpath("./div/dd/text()") == [descriptions[opening[side]["outcome"]] for side in ("base", "challenge")],
+            "The opening comparison differs from the applicant's two recorded outcomes.")
     before, after = portfolios["CG02"]
     amounts = (
         f'${opening["request"]:,.2f}', f'{opening["score"]}', f'{opening["pd"] * 100:.4f}%',

@@ -7,7 +7,15 @@
 <meta property="og:site_name" content="Credit Decisioning Strategy Simulator">
 <meta property="og:title" content="Would you approve a $12,839.56 auto loan?">
 <meta property="og:description" content="Follow one synthetic borrower from manual review to a full offer. Andrew R. Goad traces the decisions to their SQL and compares the two policies across 50,000 applicants.">
-<meta name="twitter:card" content="summary">
+<meta property="og:url" content="https://andrew-goad.github.io/credit_decisioning_strategy/">
+<meta property="og:image" content="https://andrew-goad.github.io/credit_decisioning_strategy/auto-loan-comparison.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="One $12,839.56 synthetic auto loan. Baseline sent it to manual review. Growth approved the request.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://andrew-goad.github.io/credit_decisioning_strategy/auto-loan-comparison.png">
+<meta name="twitter:image:alt" content="One $12,839.56 synthetic auto loan. Baseline sent it to manual review. Growth approved the request.">
 <meta name="twitter:title" content="Would you approve a $12,839.56 auto loan?">
 <meta name="twitter:description" content="Follow one synthetic borrower from manual review to a full offer. Andrew R. Goad traces the decisions to their SQL and compares the two policies across 50,000 applicants.">
 <style>
@@ -35,6 +43,11 @@ html{scroll-padding-top:calc(var(--study-header-height, 4rem) + .5rem)}
 .hero{padding-block:clamp(1.7rem,3.7vw,3.2rem)}.dossier{padding:clamp(1.1rem,2.2vw,1.7rem)}
 .start-lesson,.applicant-view,.portfolio-view{padding-block:clamp(1.4rem,3.2vw,2.65rem)}
 .start-lesson .strip{max-width:740px}
+.opening-policy-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem;max-width:34rem;margin:.9rem 0 1.2rem}
+.opening-policy-pair>div{padding:.65rem .85rem;border-top:2px solid #81969a;background:#eef2f1}
+.opening-policy-pair>div:last-child{border-color:#26765e;background:#e5f2ea}
+.opening-policy-pair dt{font-size:.9rem;color:var(--dim)}
+.opening-policy-pair dd{margin:.1rem 0 0;font-weight:700;line-height:1.3;color:var(--ink)}
 .lgd-rates{max-width:38rem;font-size:.98rem;line-height:1.4;margin:.85rem 0 1rem}
 .lgd-rates caption{font-size:.93rem}.lgd-rates :is(th,td){padding:.44rem .55rem}.lgd-rates tbody th{font-weight:500}
 .lgd-rates :is(th,td):nth-child(n+2){text-align:right}.lgd-rates .opening-product{background:var(--pale)}.lgd-rates .opening-product :is(th,td){font-weight:700}
@@ -380,6 +393,7 @@ body>header.contents-bar {
 <div class="hero-actions"><a class="primary" href="#application-lesson">Compare the decisions</a><a href="#applicants">Explore other applicants</a></div>
 <aside class="dossier" aria-label="Synthetic credit application"><div class="file"><span>Synthetic application</span><code>APP-00032476</code></div><div class="num">$12,839.56</div><div>Requested for an auto loan</div><dl><div class="affordability"><dt>Annual gross income</dt><dd>$121,227.52<small>$10,102.29 per month</small></dd></div><div class="affordability"><dt>Payment to income</dt><dd>3.19%<small>Monthly payment ÷ gross monthly income</small></dd></div><div class="credit-ratio"><dt>Debt-to-income ratio (DTI)</dt><dd>32.81%<small>Existing monthly debt payments ÷ gross monthly income</small></dd></div><div class="credit-ratio"><dt>Credit utilization</dt><dd>57.88%<small>Share of revolving credit limits in use</small></dd></div><div><dt>Credit score</dt><dd>654</dd></div><div><dt>Term</dt><dd>48 months</dd></div><div><dt>Annual rate</dt><dd>9.4304%</dd></div><div><dt>Monthly payment</dt><dd>$322.14</dd></div></dl></aside></div>
 <div class="lesson-wrap start-lesson"><section id="application-lesson" aria-labelledby="application-title"><p class="eyebrow">Module 2 · Underwriting</p><h2 id="application-title">Which policy would approve it?</h2>
+<dl class="opening-policy-pair" aria-label="Decisions for the same auto loan"><div><dt>Baseline</dt><dd>Manual review</dd></div><div><dt>Growth</dt><dd>Approved as requested</dd></div></dl>
 <p>The simulator assigns this borrower a <strong>7.9007% modeled probability of default</strong> using the application inputs and the model’s assumptions. Compare the two recorded decisions to see how each policy’s cutoff treated the same borrower.</p>
 <details><summary>Where did the 7.9007% come from?</summary><p>Module 1 drew the near-prime band, generated a score of 654 within it and used the band’s starting default probability of 6%. It also generated the borrower’s credit utilization (57.88%) and debt-to-income ratio (32.81%). Utilization multiplied the estimate by 1.25. The DTI multiplier was 1.00. Three recent inquiries and five credit accounts each contributed a factor of 1.05. The requested payment used $322.14 ÷ $10,102.29 = 3.19% of monthly income. That payment-to-income ratio contributed a factor of 0.95, and the requested amount relative to income contributed 1.03. The remaining profile multipliers were 1. A repeatable adjustment for this application was 0.976486.</p><p><strong>6% × 1.25 × 1.05 × 1.05 × 0.95 × 1.03 × 0.976486 ≈ 7.9007%.</strong> This case stayed in the model’s normal range. These multipliers are assumptions in a synthetic model. Estimating real default probabilities would require observed repayment outcomes.</p><p><a data-credit-trace="input.32477" href="?trace=input.32477#application-lesson">Inspect the saved application and its risk factors</a></p></details>
 <div class="strip"><fieldset><legend>Which recorded decision would you like to inspect?</legend><div class="pills"><label><input type="radio" name="casepolicy" value="base" checked> Baseline</label><label><input type="radio" name="casepolicy" value="growth"> Growth</label></div></fieldset>

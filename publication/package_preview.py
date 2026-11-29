@@ -53,6 +53,7 @@ def package(site, output):
                     data = data.replace(b'\r\n', b'\n').replace(b'\n', b'\r\n')
                 put(archive, filename, data)
             put(archive, 'READ_ME_FIRST.txt', INSTRUCTIONS.encode('utf-8'))
+            put(archive, 'LICENSE', (HERE.parent / 'LICENSE').read_bytes())
         shutil.copyfile(source, stage / STANDALONE)
         with ZipFile(stage / FULL_SITE) as archive:
             bad = archive.testzip()
