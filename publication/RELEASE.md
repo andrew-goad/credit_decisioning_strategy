@@ -4,6 +4,8 @@ Start with a $12,839.56 auto loan. Baseline sent the applicant to manual review.
 
 ## Choose a way to explore
 
+On a phone, the live explorer shows the borrower’s facts before **Compare the decisions**. The dated ZIP and standalone HTML show the button first.
+
 | Choose this | What you get |
 | --- | --- |
 | [Complete explorer in your browser](https://andrew-goad.github.io/credit_decisioning_strategy/) | All 1,950,000 decisions. Search any of the 50,000 application IDs, compare 20 registered policy pairs, or inspect all 39 decisions for an ID. |
@@ -22,3 +24,7 @@ To verify either teaching download on Windows, use `Get-FileHash -Algorithm SHA2
 The opening now shows both policies for the same applicant, using the original archived decision rows. The complete ZIP includes the project’s MIT license. The 50,000 applications and 39 recorded runs retain their original evidence.
 
 For provenance, the preceding November teaching edition’s offline ZIP had SHA-256 `a2bbfef7c57daf4205e17f01422a13a52e876d3de3e1ab624ff8512b3d0657f0` and its standalone HTML had SHA-256 `508fc6b135abdb09232b9b505765b177e5ae7da04d10cce4ad73be5c01654fc2`. Use the attached checksum list for this update.
+
+### Source archive revision
+
+The dated edition now serves the privacy-reviewed source at `7680b3fb8736d91775908347035144475a0dfddc`. The original audited source commit was `304d3bb4306b5a4d943c17f432934851178c48e2`.
