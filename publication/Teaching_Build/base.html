@@ -5,8 +5,8 @@
 <meta name="description" content="Follow one synthetic borrower from manual review to a full offer. Andrew R. Goad traces the decisions to their SQL and compares the two policies across 50,000 applicants.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Credit Decisioning Strategy Simulator">
-<meta property="og:title" content="Would you approve a $12,839.56 auto loan?">
-<meta property="og:description" content="Follow one synthetic borrower from manual review to a full offer. Andrew R. Goad traces the decisions to their SQL and compares the two policies across 50,000 applicants.">
+<meta property="og:title" content="Credit Decisioning Strategy Simulator">
+<meta property="og:description" content="Design your own baseline and challenger policies for five lending products. Change risk limits, affordability tests or counteroffer rules and compare the offers on identical applications.">
 <meta property="og:url" content="https://andrew-goad.github.io/credit_decisioning_strategy/">
 <meta property="og:image" content="https://andrew-goad.github.io/credit_decisioning_strategy/auto-loan-comparison.png">
 <meta property="og:image:type" content="image/png">
@@ -16,8 +16,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://andrew-goad.github.io/credit_decisioning_strategy/auto-loan-comparison.png">
 <meta name="twitter:image:alt" content="One $12,839.56 synthetic auto loan. Baseline sent it to manual review. Growth approved the request.">
-<meta name="twitter:title" content="Would you approve a $12,839.56 auto loan?">
-<meta name="twitter:description" content="Follow one synthetic borrower from manual review to a full offer. Andrew R. Goad traces the decisions to their SQL and compares the two policies across 50,000 applicants.">
+<meta name="twitter:title" content="Credit Decisioning Strategy Simulator">
+<meta name="twitter:description" content="Design your own baseline and challenger policies for five lending products. Change risk limits, affordability tests or counteroffer rules and compare the offers on identical applications.">
 <style>
 :root{color-scheme:light;--ink:#17363a;--dim:#475d61;--green:#00645b;--line:#c6d5d3;--pale:#eaf4f1;--serif:"Source Serif 4","Georgia",serif;--sans:"Source Sans 3","Segoe UI",Arial,sans-serif;font-family:var(--sans);color:var(--ink);background:#fbfcfa}
 *{box-sizing:border-box}body{margin:0;font-size:1.05rem;line-height:1.6}a{color:var(--green);text-underline-offset:.18em}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #af5909;outline-offset:4px}button,summary,a{touch-action:manipulation}h1,h2,h3,p,ol,dl{margin-top:0}h1,h2{font-family:var(--serif);font-weight:500;letter-spacing:-.035em;text-wrap:balance;line-height:1.1}h1{font-size:clamp(2.5rem,5vw,4.85rem);margin-bottom:.32em}h2{font-size:clamp(2rem,3.5vw,3.1rem);margin-bottom:.4em;max-width:26ch}h3{font-size:1.21rem;line-height:1.3;margin-bottom:.45em}p{max-width:77ch;margin-bottom:.9em}code{font: .91em ui-monospace,Consolas,monospace;overflow-wrap:anywhere}body>header,.hero,.lesson-wrap,footer{padding-inline:max(5vw,calc((100% - 1110px)/2))}.skip{position:absolute;left:1rem;top:-8em;background:white;padding:.5em;z-index:100}.skip:focus{top:.25em}body>header{min-height:65px;display:flex;align-items:center;justify-content:space-between;gap:1em;font-size:.94rem;border-bottom:1px solid var(--line)}header .byline{font-weight:700;letter-spacing:.01em}nav{display:flex;flex-wrap:wrap;gap:.3rem 1rem}nav a{color:var(--ink);text-decoration:none}nav a:hover{text-decoration:underline}.hero{padding-block:clamp(2.8rem,6vw,5.3rem);display:grid;align-items:center;grid-template-columns:minmax(0,1.3fr) minmax(280px,.83fr);gap:6.3%;background:linear-gradient(115deg,#eef6f2 0%,#f6f9f7 58%,#eaf2ee);border-bottom:1px solid var(--line)}.eyebrow,.tag{color:var(--green);font-size:.84rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin:0 0 .75em}.lede{color:#3b5558;font-size:1.19rem;max-width:47ch;line-height:1.55}.hero-actions{display:flex;gap:1.2em;align-items:center;flex-wrap:wrap;margin-top:1.4rem}.primary,.action{display:inline-block;background:#155954;color:white;padding:.61rem 1.02rem;text-decoration:none;border:1px solid transparent;border-radius:4px;font-weight:650}.primary:hover,.action:hover{background:#124a46;color:white}.hero-actions a:not(.primary){font-weight:600}.dossier{background:#153a3d;color:#f2faf5;border-radius:8px;padding:clamp(1.35rem,3.1vw,2.4rem);box-shadow:0 .9rem 2rem #183e3312;font-variant-numeric:tabular-nums}.dossier .file{display:flex;justify-content:space-between;gap:1em;align-items:center;border-bottom:1px solid #507072;padding-bottom:1rem;margin-bottom:1.2rem;font-size:.89rem;color:#c5e0dc}.dossier .num{font-family:var(--serif);font-size:clamp(2.35rem,4.2vw,3.6rem);line-height:1.15;letter-spacing:-.04em}.dossier dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem 1rem;margin:1.1rem 0 0;padding-top:1rem;border-top:1px solid #507072}.dossier dt{font-size:.89rem;line-height:1.35;color:#c5e0dc}.dossier dd{margin:.12rem 0 0;font-size:1.1rem;font-weight:650;line-height:1.35}.dossier .affordability dd{font-size:clamp(1.15rem,1.8vw,1.5rem)}.dossier .affordability small{display:block;margin-top:.2rem;color:#c5e0dc;font-size:.85rem;font-weight:400;line-height:1.35}
@@ -100,6 +100,7 @@ body>header.contents-bar {
   flex-wrap: wrap;
   gap: 0 12px;
 }
+.contents-bar .brand-links { display: inline-flex; align-items: center; }
 .contents-bar .byline {
   display: inline-flex;
   align-items: center;
@@ -127,6 +128,7 @@ body>header.contents-bar {
   padding-left: 12px;
   border-left: 1px solid #82949b;
   color: #d4e2e4;
+  text-decoration: none;
   font-size: 14px;
   font-weight: 500;
   letter-spacing: normal;
@@ -156,7 +158,7 @@ body>header.contents-bar {
 }
 #study-menu-toggle[aria-expanded="true"]::after { transform: translateY(2px) rotate(225deg); }
 #study-menu-toggle:hover { background: #25414c; border-radius: 6px; }
-.contents-bar .byline:focus-visible, #study-menu-toggle:focus-visible { outline: 2px solid white; outline-offset: 1px; }
+.contents-bar .brand-links a:focus-visible, #study-menu-toggle:focus-visible { outline: 2px solid white; outline-offset: 1px; }
 #study-menu { width: 100%; padding-block: 0 6px; }
 #study-menu a { display: flex; align-items: center; min-height: 44px; color: white; }
 #study-menu a[aria-current="page"] { border-color: #95cfca; }
@@ -225,7 +227,7 @@ body>header.contents-bar {
 @media print{body>header{position:static}[data-page][hidden]{display:block!important}header nav,.next-lesson{display:none}}
 </style></head><body>
 <a class="skip" href="#main-content">Skip to content</a>
-<header class="contents-bar"><div class="contents-inner"><a class="byline" href="#start"><span class="monogram" aria-hidden="true">AG</span><span>Andrew R. Goad</span><span class="subject">Credit decisioning</span></a><button type="button" id="study-menu-toggle" aria-controls="study-menu" aria-expanded="false" hidden>Contents</button><nav id="study-menu" aria-label="Contents"><a href="#start" data-page-nav="start">Start here</a><a href="#applicants" data-page-nav="applicants">Explore applicants</a><a href="#portfolio" data-page-nav="portfolio">Compare portfolios</a><a href="#findings" data-page-nav="findings">Findings and insights</a><a href="#evidence" data-page-nav="evidence">Evidence</a><a href="#artifacts" data-page-nav="artifacts">Project artifacts</a></nav></div></header>
+<header class="contents-bar"><div class="contents-inner"><div class="brand-links"><a class="byline" href="https://andrew-goad.github.io/" aria-label="Andrew R. Goad’s portfolio"><span class="monogram" aria-hidden="true">AG</span><span>Andrew R. Goad</span></a><a class="subject" href="#start">Credit decisioning</a></div><button type="button" id="study-menu-toggle" aria-controls="study-menu" aria-expanded="false" hidden>Contents</button><nav id="study-menu" aria-label="Contents"><a href="#start" data-page-nav="start">Start here</a><a href="#applicants" data-page-nav="applicants">Explore applicants</a><a href="#portfolio" data-page-nav="portfolio">Compare portfolios</a><a href="#findings" data-page-nav="findings">Findings and insights</a><a href="#evidence" data-page-nav="evidence">Evidence</a><a href="#artifacts" data-page-nav="artifacts">Project artifacts</a></nav></div></header>
 <main id="main-content" tabindex="-1">
 <div id="start" data-page="start">
 <section class="campaign-intro" aria-labelledby="campaign-title"><div><h1 id="campaign-title">Credit Decisioning Strategy Simulator</h1><p class="project-credit"><strong>Andrew R. Goad</strong> · Credit strategy, simulator design and analysis</p></div><p>Follow one synthetic borrower from a credit decision to its modeled loss. Compare recorded policies across 50,000 applicants, or <a href="#parameter-guides">run a new experiment in PostgreSQL with DBeaver</a>.</p></section>
