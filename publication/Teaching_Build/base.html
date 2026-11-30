@@ -41,6 +41,13 @@ html{scroll-padding-top:calc(var(--study-header-height, 4rem) + .5rem)}
 @media(max-width:760px){.campaign-intro{grid-template-columns:1fr;gap:.55rem}.campaign-intro h1{max-width:28ch}.campaign-intro p{font-size:1rem}}
 @media print{.dossier .credit-ratio small{color:var(--dim)}}
 .hero{padding-block:clamp(1.7rem,3.7vw,3.2rem)}.dossier{padding:clamp(1.1rem,2.2vw,1.7rem)}
+
+@media screen and (min-width:1200px){
+  .lesson-wrap.portfolio-view{padding-inline:0}
+  .lesson-wrap.portfolio-view>#portfolio{width:min(1440px,calc(100% - 80px));max-width:none}
+  #offer-flow details{max-width:1040px}
+  #portfolio p{max-width:75ch}
+}
 .start-lesson,.applicant-view,.portfolio-view{padding-block:clamp(1.4rem,3.2vw,2.65rem)}
 .start-lesson .strip{max-width:740px}
 .opening-policy-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem;max-width:34rem;margin:.9rem 0 1.2rem}
@@ -288,6 +295,6 @@ body>header.contents-bar {
 <details><summary>Inspect the inputs, policy settings and results</summary><p>Follow one comparison from the named pair, through its saved settings, to the resulting portfolio totals. The matching report identifies the fields checked before comparing policies.</p><p>@@LINKS@@</p></details>
 <details><summary>See what changed between the two Module 1 releases</summary><p>The Power BI report follows all 50,000 baseline applications from v1.0 to v2.0. Seven functional fields changed across 21,326 applications. The remaining 28,674 provide a useful cross-check when investigating a change in the input data.</p><p>@@BI@@</p><p>Use the v2.0 requirements and validation summary for the application generator behind this campaign. The release history includes the saved source for the historical mortgage averages.</p><p>@@RELEASE@@</p></details></section></div>
 @@ARTIFACTS@@
-</main><footer><a href="https://www.linkedin.com/in/andrewrgoad" rel="author">Andrew R. Goad on LinkedIn</a> &nbsp; · &nbsp; <a href="https://github.com/andrew-goad/credit_decisioning_strategy/blob/main/Chat_History/README.md">Development history</a> &nbsp; · &nbsp; <a href="#start">Return to the opening case</a></footer>
+</main><footer><a href="https://andrew-goad.github.io/">All six projects</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/andrewrgoad" rel="author">Andrew R. Goad on LinkedIn</a> &nbsp; · &nbsp; <a href="https://github.com/andrew-goad/credit_decisioning_strategy/blob/main/Chat_History/README.md">Development history</a> &nbsp; · &nbsp; <a href="#start">Return to the opening case</a></footer>
 @@PAGEJS@@
 </body></html>

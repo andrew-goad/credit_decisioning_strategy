@@ -1,6 +1,6 @@
 # Credit Decisioning Strategy Simulator
 
-**Andrew R. Goad** · Credit strategy, simulator design and analysis · [LinkedIn](https://www.linkedin.com/in/andrewrgoad)
+**Andrew R. Goad** · Credit strategy, simulator design and analysis · [LinkedIn](https://www.linkedin.com/in/andrewrgoad) · [All six projects](https://andrew-goad.github.io/)
 
 Would you approve a $12,839.56 auto loan for an applicant with a 654 credit score? Two lending policies evaluated that same synthetic application. With a modeled default probability of 7.9007%, the baseline sent it to manual review. The growth policy approved it and added $456.49 of modeled expected loss to the offer portfolio. Use the browser to trace those recorded decisions and compare offers across 50,000 applicants. To test a new policy, run the two SQL programs in PostgreSQL with DBeaver.
 
