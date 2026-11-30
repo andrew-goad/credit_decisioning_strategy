@@ -2,7 +2,9 @@
 
 **Andrew R. Goad** · Credit strategy, simulator design and analysis · [LinkedIn](https://www.linkedin.com/in/andrewrgoad) · [All six projects](https://andrew-goad.github.io/)
 
-Would you approve a $12,839.56 auto loan for an applicant with a 654 credit score? Two lending policies evaluated that same synthetic application. With a modeled default probability of 7.9007%, the baseline sent it to manual review. The growth policy approved it and added $456.49 of modeled expected loss to the offer portfolio. Use the browser to trace those recorded decisions and compare offers across 50,000 applicants. To test a new policy, run the two SQL programs in PostgreSQL with DBeaver.
+Build a synthetic consumer lending portfolio and test how changing policy changes the offers borrowers receive. In PostgreSQL, choose the application count, the mix of five lending products and the distribution of borrower credit scores. Hold those applications fixed within a comparison, then change the risk thresholds, affordability tests or counteroffer rules. When the original request does not qualify, the engine can size a smaller offer and test whether it still meets policy after rounding. Trace the binding rule for one applicant, then measure changes in offers, principal and modeled expected loss across the portfolio.
+
+The published campaign contains **1.95 million decisions across 39 runs**, with 50,000 applications per run. Start with a $12,839.56 auto loan. Baseline sent the applicant to manual review. Growth approved the request, adding $456.49 in modeled expected loss to the offer portfolio. [Design your own experiment in PostgreSQL with DBeaver](https://andrew-goad.github.io/credit_decisioning_strategy/#parameter-guides).
 
 **[Follow the auto applicant](https://andrew-goad.github.io/credit_decisioning_strategy/)** · [Compare the two policies across the portfolio](https://andrew-goad.github.io/credit_decisioning_strategy/?comparison=CG02#portfolio) · [Verify the decision and its inputs](https://andrew-goad.github.io/credit_decisioning_strategy/?trace=decisions.229#application-lesson)
 
