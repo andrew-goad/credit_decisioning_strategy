@@ -4,6 +4,7 @@ import base64
 import csv
 from html import escape
 import json
+import shutil
 from pathlib import Path
 from urllib.parse import quote
 
@@ -149,4 +150,5 @@ if __name__=='__main__':
         path.parent.mkdir(parents=True,exist_ok=True)
         path.write_bytes(result)
         (path.parent / 'auto-loan-comparison.png').write_bytes((WORK / 'auto-loan-comparison.png').read_bytes())
+        shutil.copytree(WORK / 'guides', path.parent / 'guides', dirs_exist_ok=True)
         print(f'{path}: {len(result):,} bytes')

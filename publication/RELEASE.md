@@ -1,30 +1,23 @@
-# How does a change in lending policy affect credit offers?
+# Credit Decisioning Strategy Simulator · December 2026 teaching edition
 
-Start with a $12,839.56 auto loan. Baseline sent the applicant to manual review. Growth made a full offer. Read both outcomes together, inspect each policy’s rule in the browser, follow the loss calculation and see how those policies affected offers across 50,000 synthetic applicants. [Read the opening case in your browser](https://andrew-goad.github.io/credit_decisioning_strategy/)
+Build a synthetic portfolio for five lending products. Compare policies on identical applications, inspect the rule behind an offer, and trace the portfolio result to individual applicants. The historical campaign contains 1.95 million simulated decisions across 39 runs. [Open the explorer](https://andrew-goad.github.io/credit_decisioning_strategy/)
 
-## Choose a way to explore
+## Design a policy test
 
-On a phone, the live explorer shows the borrower’s facts before **Compare the decisions**. The dated ZIP and standalone HTML show the button first.
+The visual map groups the population, pricing, underwriting and counteroffer settings. One home equity example follows the maximum offer from $175,000 to $150,000. Across all products, the same challenger offered $187.54 million less than baseline with standard requests and $62.23 million more with larger requests. The totals reflect the combined policy changes. [Explore both comparisons](https://andrew-goad.github.io/credit_decisioning_strategy/#findings)
 
-| Choose this | What you get |
+The five-page PDF pairs the map with an index of all 50 Module 1 fields and 91 Module 2 fields. Search a SQL field by name or select it in the PDF to open its online definition. The guide distinguishes adjustable inputs, run identifiers, fixed conventions and derived behavior. [Search the field key online](https://andrew-goad.github.io/credit_decisioning_strategy/#find-parameter)
+
+| Download | What it includes |
 | --- | --- |
-| [Complete explorer in your browser](https://andrew-goad.github.io/credit_decisioning_strategy/) | All 1,950,000 decisions. Search any of the 50,000 application IDs, compare 20 registered policy pairs, or inspect all 39 decisions for an ID. |
-| [Complete offline explorer · ZIP, 17.38 MiB](https://github.com/andrew-goad/credit_decisioning_strategy/releases/download/cds-teaching-2026-11/CDS_Teaching_Explorer.zip) | The dated teaching edition and all 500 lookup files. With Python 3 installed on Windows, extract the ZIP into a new folder and open `Open_Preview.cmd`. The launcher serves the files locally for the browser. |
-| [Standalone guided edition · HTML, 4.15 MiB](https://github.com/andrew-goad/credit_decisioning_strategy/releases/download/cds-teaching-2026-11/Credit_Strategy_Explorer.html) | Open the single file in a browser for the opening lesson, portfolio totals, and 940 saved case comparisons for 665 applicants. Choose the complete edition to look up an arbitrary ID. |
-| [Module 1 Power BI workbook · 15.49 MiB](https://raw.githubusercontent.com/andrew-goad/credit_decisioning_strategy/65e7cc84528008ea40c6f9bb70a02745df592f4c/Module_1_Synthetic_Application_%26_Risk_Modeling_Engine/v2.0/tests/Module1_V1_V2_Release_Validation.pbix) | Open in Power BI Desktop on Windows to compare v1.0 and v2.0 of the application generator. The [static image](https://github.com/andrew-goad/credit_decisioning_strategy/blob/65e7cc84528008ea40c6f9bb70a02745df592f4c/Module_1_Synthetic_Application_%26_Risk_Modeling_Engine/v2.0/tests/module1_v1_v2_release_impact_explorer.png) previews the report. |
+| [Visual parameter map · PNG](https://github.com/andrew-goad/credit_decisioning_strategy/releases/download/cds-teaching-2026-12/CDS-Credit-Policy-Parameter-Map.png) | Full-resolution 2,400 × 3,600 image. |
+| [Searchable field key · PDF](https://github.com/andrew-goad/credit_decisioning_strategy/releases/download/cds-teaching-2026-12/CDS-Parameter-Map-and-Field-Key.pdf) | Parameter map, field-by-field index and direct links to the published definitions. |
+| [Complete offline explorer · ZIP](https://github.com/andrew-goad/credit_decisioning_strategy/releases/download/cds-teaching-2026-12/CDS_Teaching_Explorer.zip) | All 500 campaign lookup files, teaching cases, source excerpts and both guides. Extract into a new folder. With Python 3 installed, use `Open_Preview.cmd` on Windows or `python3 serve_preview.py` on macOS or Linux. |
+| [Standalone guided edition · HTML](https://github.com/andrew-goad/credit_decisioning_strategy/releases/download/cds-teaching-2026-12/Credit_Strategy_Explorer.html) | Opening lesson, portfolio totals and 940 saved case comparisons for 665 applicants. This single file links to the online copies of the two downloadable guides. |
+| [SHA256SUMS.txt](https://github.com/andrew-goad/credit_decisioning_strategy/releases/download/cds-teaching-2026-12/SHA256SUMS.txt) | SHA-256 digests for all four downloads. |
 
-## Run the SQL or verify a result
+## Run a new experiment
 
-To run a new policy experiment, use PostgreSQL and DBeaver, as in the original campaign. The [DBeaver setup and parameter guide](https://andrew-goad.github.io/credit_decisioning_strategy/#parameter-guides) covers both modules, and [Project artifacts](https://andrew-goad.github.io/credit_decisioning_strategy/#artifacts) connects their design, requirements and validation to the code. The archived results measure simulated policy decisions and modeled losses. Repayment, take-up and profitability require observed performance.
+Use PostgreSQL and DBeaver to generate a population and run a baseline and challenger. The published browser explorer replays the recorded decisions. [DBeaver setup guide](https://andrew-goad.github.io/credit_decisioning_strategy/#set-parameters) · [Code, requirements and validation](https://andrew-goad.github.io/credit_decisioning_strategy/#artifacts) · [Module 1 Power BI validation](https://andrew-goad.github.io/credit_decisioning_strategy/#release-report)
 
-To verify either teaching download on Windows, use `Get-FileHash -Algorithm SHA256 -LiteralPath '.\CDS_Teaching_Explorer.zip'`, substituting the downloaded filename. Compare the value with the matching entry in [SHA256SUMS.txt](https://github.com/andrew-goad/credit_decisioning_strategy/releases/download/cds-teaching-2026-11/SHA256SUMS.txt).
-
-## Teaching edition update
-
-The opening now shows both policies for the same applicant, using the original archived decision rows. The complete ZIP includes the project’s MIT license. The 50,000 applications and 39 recorded runs retain their original evidence.
-
-For provenance, the preceding November teaching edition’s offline ZIP had SHA-256 `a2bbfef7c57daf4205e17f01422a13a52e876d3de3e1ab624ff8512b3d0657f0` and its standalone HTML had SHA-256 `508fc6b135abdb09232b9b505765b177e5ae7da04d10cce4ad73be5c01654fc2`. Use the attached checksum list for this update.
-
-### Source archive revision
-
-The dated edition now serves the privacy-reviewed source at `7680b3fb8736d91775908347035144475a0dfddc`. The original audited source commit was `304d3bb4306b5a4d943c17f432934851178c48e2`.
+The [November teaching edition](https://github.com/andrew-goad/credit_decisioning_strategy/releases/tag/cds-teaching-2026-11) remains available. New guides and packaging use the original campaign evidence.

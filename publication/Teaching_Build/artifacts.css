@@ -24,6 +24,11 @@
 @media(max-width:760px){.artifact-columns,.powerbi-release{grid-template-columns:1fr}.artifact-block{margin-top:1.5rem}.artifact-index{column-gap:1rem}.artifact-view>section{min-width:0}}
 @media print{.artifact-index{display:none}}
 .artifact-sources .source-download{font-size:.84rem}
+.policy-map-panel{display:grid;grid-template-columns:minmax(8.5rem,12rem) minmax(0,1fr);align-items:center;gap:clamp(1rem,3vw,2.3rem);margin:1rem 0;padding:clamp(1rem,2.4vw,1.65rem);background:#edf3ef;border:1px solid var(--line)}
+.policy-map-preview{display:block;width:100%;max-width:12rem}.policy-map-preview img{display:block;width:100%;height:auto}
+.policy-map-panel h3{font-size:clamp(1.45rem,2.7vw,2.05rem);line-height:1.18;margin:0 0 .6rem}
+.policy-map-panel p{margin:.5rem 0;max-width:64ch}.policy-map-links{display:grid;gap:.35rem;justify-items:start}.policy-map-links a{font-weight:650}
+@media(max-width:580px){.policy-map-panel{grid-template-columns:minmax(0,1fr)}.policy-map-preview{max-width:8.5rem}}
 .parameter-finder[hidden]{display:none}
 .parameter-finder{max-width:43rem;margin:.65rem 0 1rem}
 .parameter-finder label{display:block;font-weight:650;margin:0 0 .25rem}

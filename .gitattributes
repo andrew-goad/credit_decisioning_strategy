@@ -9,3 +9,5 @@ publication/Teaching_Build/*.html text eol=lf
 publication/Teaching_Build/*.js text eol=lf
 publication/Teaching_Build/*.css text eol=lf
 publication/serve_preview.py text eol=lf
+publication/Teaching_Build/guides/* binary
+site/guides/* binary

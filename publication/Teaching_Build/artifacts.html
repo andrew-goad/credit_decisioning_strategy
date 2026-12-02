@@ -26,10 +26,16 @@
 @@FLOW_CONTENT@@
 </section>
 <section id="parameter-guides" class="artifact-block" aria-labelledby="guide-title"><h2 id="guide-title">Set up a policy comparison</h2>
-<p>Follow the DBeaver guide for the run order and a worked comparison. The reference covers 50 Module 1 fields and 91 Module 2 fields, including editable inputs, fixed values and derived settings. Search for a field to see who sets it and how it affects the experiment.</p>
+<div class="policy-map-panel" id="parameter-map">
+<a class="policy-map-preview" data-guide-download href="guides/CDS-Credit-Policy-Parameter-Map.png" aria-label="Open the full-resolution credit policy parameter map"><img src="@@PARAMETER_PREVIEW@@" width="480" height="720" alt="Two policy paths, the settings for five lending products and the change in credit offered under standard and larger requests." loading="lazy"></a>
+<div><h3>Design a credit policy test for your portfolio</h3>
+<p>Choose who applies, set the lending rules and compare offers on the same synthetic applications. The visual map shows how one challenger changed three home equity limits and why larger requests reversed the change in total credit offered.</p>
+<p class="policy-map-links"><a data-guide-download href="guides/CDS-Credit-Policy-Parameter-Map.png">Open the full-resolution map (PNG)</a><a data-guide-download href="guides/CDS-Parameter-Map-and-Field-Key.pdf">Download the searchable field key (PDF)</a><a href="#find-parameter">Search the 141 documented fields online</a></p></div>
+</div>
+<p>Use the DBeaver guide below to run a new comparison. The field key covers 50 population and scenario fields and 91 policy and run fields. It identifies configurable inputs, record labels, fixed conventions and settings derived from a strategy profile.</p>
 <details id="set-parameters" class="artifact-fold"><summary>How to set parameters and run both programs in DBeaver</summary>@@OPERATING_CONTENT@@</details>
 <div id="parameter-reference" class="parameter-reference">
-<h3>Parameter reference</h3>
+<h3>Searchable parameter field key</h3>
 <div class="parameter-finder" hidden><label for="find-parameter">Find a parameter</label>
 <input type="search" id="find-parameter" placeholder="Try debt to income, rate_shift_bps or counteroffer" autocomplete="off">
 <div id="parameter-status" role="status"></div><ul id="parameter-matches"></ul></div>

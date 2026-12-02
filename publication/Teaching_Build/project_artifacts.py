@@ -57,6 +57,7 @@ def build_artifacts(repo, commit):
         'FLOW_CONTENT': component('code-flows.html'),
         'M1_FLOW_SOURCE': link(brd) + '#page=9',
         'M2_ORIGINAL': link(next((module2 / 'docs').glob('*Architecture.png'))),
+        'PARAMETER_PREVIEW': embedded(WORK / 'parameter-map-preview.webp', 'image/webp'),
         'OPERATING_CONTENT': component('setting-parameters.html'),
         'M1_REF': parameter_panel('m1-parameter-reference.html'),
         'M2_REF': parameter_panel('m2-parameter-reference.html'),

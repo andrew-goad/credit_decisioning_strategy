@@ -1,4 +1,10 @@
 (() => {
+  // The standalone HTML can be saved by itself. The complete ZIP serves these files locally.
+  if (location.protocol === 'file:') {
+    for (const link of document.querySelectorAll('[data-guide-download]')) {
+      link.href = new URL(link.getAttribute('href'), 'https://andrew-goad.github.io/credit_decisioning_strategy/').href;
+    }
+  }
   const form = document.querySelector('.parameter-finder');
   if (!form) return;
   const search = document.getElementById('find-parameter');

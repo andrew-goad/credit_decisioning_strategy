@@ -9,6 +9,7 @@ from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED, ZIP_STORED
 HERE = Path(__file__).resolve().parent
 FULL_SITE = 'CDS_Teaching_Explorer.zip'
 STANDALONE = 'Credit_Strategy_Explorer.html'
+PARAMETER_GUIDES = ('CDS-Credit-Policy-Parameter-Map.png', 'CDS-Parameter-Map-and-Field-Key.pdf')
 INSTRUCTIONS = """Credit Decisioning Strategy Simulator
 
 Extract the entire ZIP to a folder. On Windows, double-click Open_Preview.cmd.
@@ -19,7 +20,8 @@ The console displays the URL. Keep the console open while reading.
 Start with the auto loan. Switch from Baseline to Growth, then follow the
 same comparison to its 50,000 applications. Explore applicants also accepts
 any application ID from 1 through 50,000 across the 39 recorded runs.
-The saved decisions and source excerpts work locally. Links to GitHub
+Open the parameter map and searchable PDF field key from the DBeaver guide
+or the guides folder. The saved decisions and source excerpts work locally. Links to GitHub
 and other external sources require internet access.
 """
 
@@ -59,10 +61,13 @@ def package(site, output):
             bad = archive.testzip()
             if bad or archive.read('index.html') != (stage / STANDALONE).read_bytes():
                 raise ValueError(f'Archive verification failed: {bad or "index mismatch"}')
+        for name in PARAMETER_GUIDES:
+            shutil.copyfile(site / 'guides' / name, stage / name)
+        downloads = (FULL_SITE, STANDALONE, *PARAMETER_GUIDES)
         sums = ''.join(f'{hashlib.sha256((stage / name).read_bytes()).hexdigest()}  {name}\n'
-                       for name in (FULL_SITE, STANDALONE))
+                       for name in downloads)
         (stage / 'SHA256SUMS.txt').write_bytes(sums.encode('ascii'))
-        files = (FULL_SITE, STANDALONE, 'SHA256SUMS.txt')
+        files = (*downloads, 'SHA256SUMS.txt')
         for name in files:
             dest = output / name
             if dest.exists() and dest.read_bytes() != (stage / name).read_bytes():

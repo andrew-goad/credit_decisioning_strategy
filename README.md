@@ -16,6 +16,15 @@ Another experiment expanded entry into counteroffer testing and tightened offer 
 
 ## How the experiment works
 
+[Open the credit policy parameter map (PNG)](site/guides/CDS-Credit-Policy-Parameter-Map.png) · [Search the 141 fields online](https://andrew-goad.github.io/credit_decisioning_strategy/#find-parameter) · [Download the searchable field key (PDF)](site/guides/CDS-Parameter-Map-and-Field-Key.pdf)
+
+<details>
+<summary>Preview the portfolio and policy controls</summary>
+
+<a href="site/guides/CDS-Credit-Policy-Parameter-Map.png"><img src="publication/Teaching_Build/parameter-map-preview.webp" width="360" height="540" alt="Credit policy parameter map showing borrower settings, policy rules and the home equity limits behind two campaign results."></a>
+
+</details>
+
 | Stage | What you can learn |
 | --- | --- |
 | **1 · Generate applications** | Module 1 v2.0 generates products, borrower characteristics and requested terms. It estimates monthly payment, a synthetic default probability and product-specific loss severity. [Module 1 requirements](Module_1_Synthetic_Application_%26_Risk_Modeling_Engine/v2.0/docs/Enterprise_Credit_Decisioning_Simulator_Module1_Synthetic_Application_Risk_Engine_BRD_v2.0.pdf) |
@@ -27,7 +36,7 @@ The full explorer contains **1,950,000 simulated decisions**. You can follow any
 
 ## Saved results and validation
 
-- **Teaching explorer.** The [live explorer](https://andrew-goad.github.io/credit_decisioning_strategy/) shows the borrower’s facts before **Compare the decisions** on phones. The [dated downloads](https://github.com/andrew-goad/credit_decisioning_strategy/releases/tag/cds-teaching-2026-11) show the button first. The complete offline edition includes all 500 campaign data files.
+- **Teaching explorer.** The [live explorer](https://andrew-goad.github.io/credit_decisioning_strategy/) and the [December teaching release](https://github.com/andrew-goad/credit_decisioning_strategy/releases/tag/cds-teaching-2026-12) include the visual parameter map and searchable field key. The complete offline edition includes both guides and all 500 campaign data files.
 - **Power BI.** The Module 1 release-validation workbook compares v1.0 and v2.0 for the same 50,000 baseline applications. At least one of seven fields changed for 21,326. The web explorer above covers the Module 2 policy comparisons. [Static report preview](Module_1_Synthetic_Application_%26_Risk_Modeling_Engine/v2.0/tests/module1_v1_v2_release_impact_explorer.png) · [Power BI Desktop workbook · Windows, 15.49 MiB](https://raw.githubusercontent.com/andrew-goad/credit_decisioning_strategy/65e7cc84528008ea40c6f9bb70a02745df592f4c/Module_1_Synthetic_Application_%26_Risk_Modeling_Engine/v2.0/tests/Module1_V1_V2_Release_Validation.pbix)
 - **Evidence.** The implementation, parameter snapshots and saved campaign records support both module guides. The Module 2 requirements and validation are retrospective. [Design, SQL and validation records](PROJECT_ARTIFACT_MAP.md) · [Development history](Chat_History/README.md)
 
