@@ -21,6 +21,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install lxml==6.1.1
+      - name: Enforce the curated public conversation boundary
+        run: python3 -B publication/check_conversation_boundary.py --root .
       - name: Verify historical exports and teaching cases
         run: |
           python 'Module_2_Credit_Policy_Strategy_&_Decision_Outcome_Simulation_Engine/v1.0/tests/verify_campaign_exports.py' .
@@ -34,11 +36,15 @@ jobs:
         run: |
           node publication/Teaching_Build/test_full_lookup.js
           node publication/Teaching_Build/test_june_lookup.js site/index.html
+      - name: Assemble the reviewed portfolio with all listed historical URLs
+        run: python3 -B publication/assemble_portfolio_pages.py --checkout . --manifest publication/portfolio-P3-pages-allowlist.json --output ../cds-portfolio-pages --receipt ../cds-portfolio-pages-receipt.json
+      - name: Check the assembled publication conversation boundary
+        run: python3 -B publication/check_conversation_boundary.py --root . --artifact ../cds-portfolio-pages
       - name: Package the verified site
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v4
         with:
-          path: site
+          path: ../cds-portfolio-pages
 
   deploy:
     needs: verify

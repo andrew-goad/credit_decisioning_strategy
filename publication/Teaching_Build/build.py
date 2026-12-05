@@ -122,7 +122,7 @@ def build(repo, june_dir, returned_dir, evidence_folders=()):
         'SEVERITY_RUNS':source_links['Run results'],
         'ARTIFACTS':build_artifacts(repo, COMMIT),
         'LINKS':evidence_links, 'BI':links('Preview the Module 1 report (image)','Download Module 1 Power BI report · Windows, 15.49 MiB'),
-        'RELEASE':links('v2.0 requirements','v2.0 validation','Mortgage baseline source note'),
+        'RELEASE':links('v2.0 requirements','v2.0 validation','Selected leadership evidence'),
     }
     template = text(WORK/'base.html')
     parts.update(draw_findings(template))

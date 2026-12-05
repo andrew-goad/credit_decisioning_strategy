@@ -1444,8 +1444,8 @@
   "sources": {
     "default_configuration": "https://github.com/andrew-goad/credit_decisioning_strategy/blob/65e7cc84528008ea40c6f9bb70a02745df592f4c/Module_1_Synthetic_Application_%26_Risk_Modeling_Engine/v2.0/src/module1_synthetic_application_risk_engine_v2.0.sql#L1226-L1437",
     "preflight": "https://github.com/andrew-goad/credit_decisioning_strategy/blob/65e7cc84528008ea40c6f9bb70a02745df592f4c/Module_1_Synthetic_Application_%26_Risk_Modeling_Engine/v2.0/src/module1_synthetic_application_risk_engine_v2.0.sql#L1483-L1863",
-    "scenario_instructions": "https://github.com/andrew-goad/credit_decisioning_strategy/blob/65e7cc84528008ea40c6f9bb70a02745df592f4c/Chat_History/Conversations/C038/Part_64.md#c038-m01176",
-    "exposure_instructions": "https://github.com/andrew-goad/credit_decisioning_strategy/blob/65e7cc84528008ea40c6f9bb70a02745df592f4c/Chat_History/Conversations/C038/Part_64.md#c038-m01194",
+    "scenario_instructions": "https://andrew-goad.github.io/portfolio/ai-evidence.html#chat-ends",
+    "exposure_instructions": "https://andrew-goad.github.io/portfolio/ai-evidence.html#chat-ends",
     "scenario_identity": "https://github.com/andrew-goad/credit_decisioning_strategy/blob/65e7cc84528008ea40c6f9bb70a02745df592f4c/Module_1_Synthetic_Application_%26_Risk_Modeling_Engine/v2.0/tests/review_queries/campaign/module1_synthetic_application_risk_engine_v2.0_10.01_QA_scenario_archive_inventory_campaign.csv",
     "run_identity": "https://github.com/andrew-goad/credit_decisioning_strategy/blob/65e7cc84528008ea40c6f9bb70a02745df592f4c/Module_2_Credit_Policy_Strategy_%26_Decision_Outcome_Simulation_Engine/v1.0/outputs/module2_credit_policy_strategy_decision_outcome_simulation_engine_v1.0_OUTPUT_strategy_run_campaign_registry.csv"
   },
@@ -1453,5 +1453,6 @@
     "scope": "Temporary PostgreSQL replay of every archived sample ID; independent whole-population segment count check. Individual GUI campaigns retain their own separate verification.",
     "test": "../tests/verify_m1_presets.py",
     "result": "../tests/results/module1_preset_check.json"
-  }
+  },
+  "publicSourceDisclosure": "Conversation-source URLs identify selected leadership context, not the exact historical message. Complete working records are retained privately. Recorded values, quoted excerpts, file identities, SQL and output evidence remain unchanged."
 }

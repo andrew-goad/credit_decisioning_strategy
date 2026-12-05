@@ -1,0 +1,27 @@
+*{box-sizing:border-box}body{margin:0;background:#faf9f3;color:#173c3d;font:16px/1.52 system-ui,sans-serif}.topnav{position:static;background:#faf9f3;color:#173c3d;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;padding:15px max(4%,calc((100% - 1200px)/2));border-bottom:1px solid #c6d1c9}.topnav nav{position:static;background:transparent;display:flex;flex-wrap:wrap;gap:18px;padding:0}.topnav a,.wrap a{color:#085c52}.topnav a{font:600 14px system-ui;text-decoration:none}.topnav [aria-current]{border-bottom:2px solid #08705d}.wrap{width:min(1200px,94%);margin:auto;padding:24px 0 56px}.wrap h1,.wrap h2,.wrap h3{font:500 2.15rem/1.12 Georgia,serif}.wrap h1{font-size:clamp(2rem,4vw,3.7rem)}.wrap h3{font-size:1.35rem}.wrap p{max-width:87ch}.filters,.stage{display:flex;gap:16px;flex-wrap:wrap;align-items:end}.stage article{flex:1 1 42%;min-width:min(300px,100%)}label{font-weight:600}select,input,button{font:inherit}select,input{max-width:100%;padding:7px;border:1px solid #849b94;border-radius:3px;background:white}label select{display:block}button{cursor:pointer;color:#084d44;border:1px solid #99b7ae;border-radius:3px;background:#f5faf6;padding:7px 10px}button[aria-pressed=true]{outline:3px solid #b9751d;outline-offset:-3px}.scroll{max-width:100%;overflow:auto}table{border-collapse:collapse;width:100%;margin:12px 0}td,th{padding:7px;border-bottom:1px solid #d3dcd5;text-align:left}th{font-size:.85rem}#chart td{padding:2px}#chart button{width:100%;min-width:48px}#detail{background:#edf3ec;border-top:3px solid #176859;padding:10px 20px;margin-top:18px}summary{cursor:pointer;font-weight:650;padding:6px}.wrap video{width:min(100%,880px)}.wrap .key-section{margin-top:25px}.wrap small{font-weight:650}.wrap a:focus-visible,button:focus-visible{outline:3px solid #ab6911}#detail dl{display:grid;grid-template-columns:max-content auto;gap:4px 16px}#detail dd{margin:0}@media(max-width:650px){.filters label{width:100%}.topnav nav{gap:10px}.wrap h2{font-size:1.7rem}}
+
+/* The first keyboard action bypasses project navigation without changing the selected study. */
+.project-skip {
+  position: fixed;
+  z-index: 1200;
+  top: .65rem;
+  left: .65rem;
+  transform: translateY(-180%);
+  padding: .62rem 1rem;
+  border: 2px solid #155b5a;
+  border-radius: 3px;
+  background: white;
+  color: #123b41;
+  font: 650 1rem/1.35 system-ui, sans-serif;
+}
+.project-skip:focus { transform: none; outline: 3px solid #a75e17; outline-offset: 2px }
+@media print { .project-skip { display: none !important } }
+
+.project-tab-short { display: none; }
+@media screen and (max-width: 650px) {
+  .topnav { row-gap: .35rem; padding-block: .55rem; }
+  .topnav nav { width: 100%; column-gap: .88rem; row-gap: 0; padding: 0; border-bottom: 0; align-items: center; }
+  .topnav nav a { display: inline-flex; align-items: center; min-height: 30px; font-size: .84rem; }
+  .topnav .project-tab-full { display: none; }
+  .topnav .project-tab-short { display: inline; }
+}

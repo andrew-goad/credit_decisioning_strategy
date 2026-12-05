@@ -1,0 +1,36 @@
+.decision-basis{margin:1rem 0 1.25rem;padding:.9rem 1rem;border:1px solid #bbcec0;border-left:3px solid #397963;background:#f7faf2}
+.decision-basis .basis-heading{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.4rem 1rem}
+#detail .decision-basis h3,.decision-basis .basis-heading h3{margin:0;font-size:1.4rem}
+.decision-basis .basis-context{font-size:.88rem;color:#3b5c50;margin:.4rem 0 .7rem}
+.decision-basis .basis-comparison{width:100%;table-layout:fixed;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.decision-basis .basis-comparison th:first-child{width:40%}.decision-basis .basis-comparison th,.decision-basis .basis-comparison td{padding:.4rem .5rem;font-size:.87rem;vertical-align:top;white-space:normal;overflow-wrap:anywhere}
+.decision-basis .basis-comparison thead{background:#e3eee1}.decision-basis .basis-comparison td{text-align:right}
+.decision-basis .basis-comparison [data-basis-field="route"]{background:#e6eee2;font-weight:650}
+.decision-basis .basis-comparison [data-basis-field="reason"] td{font-size:.84rem}
+.decision-basis .boundary-receipt{padding:.75rem 0 0;margin:.75rem 0 0;border:0;border-top:1px solid #becfc1;background:transparent}
+.decision-basis .basis-unavailable{font-size:.86rem;color:#4d6257}.decision-basis .note{font-size:.83rem}
+.decision-basis [data-print-decision-basis]{background:#fffef8;color:#1d5e4e;border:1px solid #8ea99a;border-radius:3px;cursor:pointer;font:600 .82rem system-ui;padding:.4rem .6rem}
+#decision-basis-paper{width:min(54rem,94vw);max-height:90dvh;overflow:auto;padding:1.2rem;border:1px solid #86a08f;border-radius:4px;background:#fffef8;color:#173f36}
+#decision-basis-paper::backdrop{background:rgb(16 45 43 / 55%)}#decision-basis-paper h1{font:500 1.75rem Georgia,serif;margin:.7rem 0}
+.basis-paper-controls{display:flex;gap:.6rem;justify-content:flex-end}.basis-paper-controls button{padding:.5rem .7rem;color:#175541;background:#f3f7ec;border:1px solid #8ba497;border-radius:3px;cursor:pointer}
+#decision-basis-paper .decision-basis{margin:.7rem 0}#decision-basis-paper .note{font-size:.82rem}
+@media screen and (max-width:650px){
+ .decision-basis{padding:.7rem}.decision-basis .basis-comparison,.decision-basis .basis-comparison tbody,.decision-basis .basis-comparison tr{display:block;width:100%}
+ .decision-basis .basis-comparison thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .decision-basis .basis-comparison tr{border-bottom:1px solid #c5d2c6;padding:.3rem 0}
+ .decision-basis .basis-comparison th:first-child{display:block;width:auto;text-align:left;padding:.2rem 0;font-weight:650}
+ .decision-basis .basis-comparison td{display:grid;grid-template-columns:7.2rem minmax(0,1fr);gap:.4rem;text-align:right;padding:.3rem 0;border:0;font-size:.86rem}
+ .decision-basis .basis-comparison td::before{content:attr(data-label);text-align:left;font-size:.75rem;color:#4a6557}
+ .decision-basis .boundary-groups td{white-space:normal;text-align:right;overflow-wrap:anywhere}.decision-basis .boundary-groups td::before{flex:0 0 43%;text-align:left}
+ #decision-basis-paper{padding:.7rem}.basis-paper-controls{justify-content:space-between}
+}
+@media print{
+ body[data-cds-case-paper]{margin:0!important;background:white!important}
+ body[data-cds-case-paper]>:not(#decision-basis-paper),body[data-cds-case-paper]:has(#selection-brief)>:not(#decision-basis-paper),body[data-cds-case-paper]>#selection-brief{display:none!important}
+ body[data-cds-case-paper]>#decision-basis-paper,body[data-cds-case-paper]:has(#selection-brief)>#decision-basis-paper{display:block!important;position:static!important;inset:auto!important;width:100%!important;max-width:none!important;height:auto!important;max-height:none!important;overflow:visible!important;padding:0!important;margin:0!important;border:0!important;background:white!important;box-shadow:none!important}
+ #decision-basis-paper::backdrop,.basis-paper-controls,[data-print-decision-basis]{display:none!important}
+ #decision-basis-paper h1{font-size:18pt}.decision-basis{padding:0;border:0;background:white;margin:8pt 0}
+ .decision-basis h3{font-size:12pt}.decision-basis h4{font-size:10pt}.decision-basis p{font-size:8pt;line-height:1.3}
+ .decision-basis .basis-comparison th,.decision-basis .basis-comparison td,.decision-basis .boundary-groups th,.decision-basis .boundary-groups td{font-size:8pt;padding:3pt 4pt;white-space:normal}
+ .decision-basis thead{display:table-header-group}.decision-basis tr{break-inside:avoid}.decision-basis h3,.decision-basis h4{break-after:avoid}
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta name="referrer" content="no-referrer"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Module 1 improvements · Credit Decisioning Strategy Simulator</title>
+<link rel="stylesheet" href="ui.css"><link rel="stylesheet" href="assets/workstreams.css">
+<script defer src="assets/policy-navigation.js"></script><script defer src="assets/workstreams/reconciliation.js"></script><script defer src="assets/workstreams.js"></script><script defer src="assets/skip-navigation.js"></script>
+<style>.r10-source-footer{padding:1rem 3%;font:normal 0.82rem system-ui}.r10-source-footer a{color:inherit}@media print{.r10-source-footer{display:none!important}}</style></head>
+<body><a class="project-skip" href="#main-content">Skip to main content</a>
+<header class="topnav"><a href="../../portfolio/index.html">Andrew R. Goad</a><nav aria-label="Project"><a href="index.html">Overview</a><a href="portfolio.html">Portfolio explorer</a><a href="architecture.html" aria-label="Parameters &amp; architecture"><span class="project-tab-full">Parameters &amp; architecture</span><span class="project-tab-short" aria-hidden="true">Parameters</span></a><a aria-current="page" href="workstreams.html" aria-label="Module 1 improvements"><span class="project-tab-full">Module 1 improvements</span><span class="project-tab-short" aria-hidden="true">Module 1</span></a><a href="review.html" aria-label="Assumptions &amp; next steps"><span class="project-tab-full">Assumptions &amp; next steps</span><span class="project-tab-short" aria-hidden="true">Assumptions</span></a></nav></header>
+<main id="main-content" tabindex="-1">
+<section class="ws-hero"><div class="ws-width ws-hero-grid">
+<div><p class="ws-overline">Module 1 release validation · v1.0 and v2.0</p><h1>What changed in the borrower model?</h1><p>Compare the same synthetic borrower in both releases. Follow the change in requested principal, payment and modeled risk before a lending policy sets an offer.</p></div>
+<div class="ws-release-stat"><div class="ws-stat"><strong>21,326 <span>/ 50,000</span></strong><span>matched applications changed. Seven fields were compared and at most six changed on one application.</span></div>
+<div class="ws-bar" aria-hidden="true"><span></span></div><p class="ws-bar-label">42.65% changed <span>57.35% unchanged</span></p></div></div></section>
+<section id="workstream-examples" class="ws-width ws-main"><div class="ws-section-head"><h2>Inspect an application</h2></div>
+<form class="ws-controls" id="ws-form"><div class="ws-id-control"><label for="ws-lookup">Search by application ID</label>
+<div class="ws-search"><input id="ws-lookup" type="search" placeholder="APP-00047839 or 47839" spellcheck="false" autocomplete="off"><button type="submit">Find</button></div></div>
+<div><label for="ws-workstream">Workstream</label><select id="ws-workstream"><option value="">All workstreams</option>
+<optgroup label="Individual effects, including overlaps"><option value="A">A · Mortgage sizing</option><option value="B">B · Default risk</option><option value="D">D · Revolving payments</option></optgroup>
+<optgroup label="Exact combinations"><option value="AB">A + B · Mortgage sizing and risk</option><option value="BD">B + D · Revolving payments and risk</option></optgroup>
+<optgroup label="Scenario archive"><option value="C">C · Matched scenarios</option></optgroup></select></div>
+<div><label for="ws-changed">Changed fields</label><select id="ws-changed"><option value="">Any number</option></select></div>
+<button type="button" id="ws-clear">Clear filters</button>
+<p id="ws-workstream-help" hidden></p></form>
+<div class="ws-list-head"><p id="ws-count" role="status"></p><span>Featured cases first, then application ID</span></div>
+<div class="ws-result-frame"><table id="ws-results" aria-label="Matching release applications"><thead><tr><th scope="col">Application ID</th><th scope="col">Product</th><th scope="col">Changed fields</th><th scope="col">Workstream effect</th></tr></thead><tbody></tbody></table></div>
+<div class="ws-pager" id="ws-pager"><button type="button" id="ws-prev">Previous</button><form id="ws-page-form"><label for="ws-page">Page</label><input id="ws-page" type="number" inputmode="numeric" min="1" step="1" aria-describedby="ws-page-limit"><span id="ws-page-limit"></span><button type="submit">Go</button></form><button type="button" id="ws-next">Next</button></div>
+<p id="ws-message" role="status"></p>
+<section id="ws-case" aria-labelledby="ws-title" hidden>
+<div class="ws-receipt"><div class="ws-account"><p class="ws-overline" id="ws-identity"></p><h3 id="ws-title"></h3><p class="ws-narrative" id="ws-narrative"></p><dl id="ws-borrower"></dl></div>
+<div class="ws-evidence"><div class="ws-table-frame"><table id="ws-values"><caption>Matched application measures</caption><thead><tr><th scope="col">Measure</th><th scope="col">v1.0</th><th scope="col">v2.0</th><th scope="col">Change</th></tr></thead><tbody></tbody></table></div><p class="ws-table-note">Rate changes are in percentage points (pp). Expected loss is a model estimate on the requested principal.</p></div></div>
+<div id="ws-trace" class="ws-reasoning"></div>
+<figure class="ws-impact" id="ws-impact" hidden><button type="button" class="ws-image-button" data-capture="impact" aria-label="Enlarge the original Power BI evidence for APP-00047839"><img loading="lazy" src="assets/workstreams/impact-explorer.png" width="1295" height="725" alt="Original Power BI application release impact table for APP-00047839"></button><figcaption><span>Original Power BI application explorer · APP-00047839</span><button type="button" class="ws-text-button" data-capture="impact">Enlarge</button></figcaption></figure>
+</section>
+<noscript>Enable JavaScript to inspect the paired application records. The original Power BI summary below is available offline.</noscript>
+</section>
+<section class="ws-validation"><div class="ws-width"><h2>How the release was tested</h2><div class="ws-stage-grid">
+<article><p class="ws-overline">A · Mortgage sizing</p><h3>Govern the upper tail</h3><p>Across the mortgage validation iterations, maximum portfolio monthly payment fell from about $10,300 to $9,200. Median mortgage request held near $293,000. Size controls could also raise a small request to the product floor.</p></article>
+<article><p class="ws-overline">B · Default risk</p><h3>Separate high-risk borrowers</h3><p>In the matched release comparison, 9,985 of 50,000 applications reached the 45% default-probability cap in v1.0. That count fell to 6,451 in v2.0. More borrowers could be distinguished within the high-risk tail.</p></article>
+<article><p class="ws-overline">C · Matched scenarios</p><h3>Hold the borrower fixed</h3><p>The archive retained 50,000 applications in each rate scenario. Population and borrower keys stayed stable, allowing a rate shock to be traced through one borrower’s payment, affordability and loss estimate.</p></article>
+<article><p class="ws-overline">D · Revolving payments</p><h3>Transmit a rate shock</h3><p>Previously, a two-percentage-point rate increase left the super-prime revolving group’s average payment unchanged. The final formula raised its average payment by $15.84 per month under the same shock.</p></article>
+</div>
+<figure class="ws-summary-figure"><button class="ws-image-button" type="button" data-capture="summary" aria-label="Enlarge the original Power BI release summary"><img src="assets/workstreams/executive-summary.png" width="1297" height="725" alt="Original Power BI release summary showing affected applications and changes by field"></button><figcaption>Original Power BI release summary <button type="button" class="ws-text-button" data-capture="summary">Enlarge</button></figcaption></figure>
+<details class="ws-method"><summary>Reconciliation basis and evidence</summary>
+<p>The Power BI comparison table contains one v1.0 baseline and one v2.0 baseline record for each of the 50,000 matched synthetic applications. Its change-detail table contains 58,382 application–field records. The measures on this page retain source precision, so a small risk change can be visible here even when the original screenshot rounds it away.</p>
+<p>The workstream explanation uses the model’s product rules and each row’s recorded diagnostics. Mortgage sizing affects 3,686 applications, the final risk curve changes the modeled probability for 6,944, and the revolving payment formula changes 12,452. Two combinations account for all 1,756 shared cases. Mortgage sizing and default risk both changed on 58 applications. Revolving payments and default risk both changed on 1,698. Each shared case counts once in the release total. Workstream C supplies the controlled comparison itself. Its rate-shock example is labeled separately from the release comparison.</p>
+<p>Source files include <i>Module1_V1_V2_Release_Validation.pbix</i>, its two native report captures, the v1.0 and v2.0 population exports, and section 9 of the <i>Module 1 Validation Summary v2.0</i>. The scenario example uses the original C1 matched row-level delta export.</p></details>
+</div></section>
+</main>
+<dialog id="ws-dialog"><div class="ws-dialog-head"><strong id="ws-dialog-title"></strong><button type="button" id="ws-close">Close image</button></div><div class="ws-zoom"><img id="ws-dialog-image" alt=""></div><p>Scroll across the full-size image on small screens.</p></dialog>
+<footer class="r10-source-footer" aria-label="Sources and notices"><a href="SOURCE_NOTICE.md">Source notice</a> · <a href="../../FONT_NOTICES.txt">Font notices</a></footer></body></html>
